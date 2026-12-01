@@ -1,0 +1,4010 @@
+{
+  "questions": [
+    {
+      "id": "free_time",
+      "text": "Jak najchętniej spędzasz wolny czas?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Śpię"
+        },
+        {
+          "id": "a2",
+          "text": "Najczęściej spotykam się ze znajomymi albo idę na spacer."
+        },
+        {
+          "id": "a3",
+          "text": "gry, głównie wieczorami ze znajomymi na dc"
+        },
+        {
+          "id": "a4",
+          "text": "Lubię zaszyć się w domu z książką i herbatą. Ostatnio najczęściej czytam kryminały, chociaż potem boję się iść sama do kuchni 🙃"
+        },
+        {
+          "id": "a5",
+          "text": "silownia i potem dobre jedzonko"
+        },
+        {
+          "id": "a6",
+          "text": "Szczerze to po zajęciach zwykle nie mam już siły na nic, więc leżę i oglądam seriale."
+        },
+        {
+          "id": "a7",
+          "text": "spacery bez celu"
+        },
+        {
+          "id": "a8",
+          "text": "Zależy od dnia. Czasem wychodzę na miasto, a czasem chcę tylko pobyć sama i posłuchać muzyki."
+        },
+        {
+          "id": "a9",
+          "text": "gram w lola niestety"
+        },
+        {
+          "id": "a10",
+          "text": "Gotuję! Najlepiej dla kogoś, bo dla siebie to mi się średnio chce."
+        },
+        {
+          "id": "a11",
+          "text": "kawa, znajomi, plotki"
+        },
+        {
+          "id": "a12",
+          "text": "Chodzę na długie spacery z psem, zwłaszcza jak jest ładna pogoda."
+        },
+        {
+          "id": "a13",
+          "text": "seriale i leżenie pod kocem :))"
+        },
+        {
+          "id": "a14",
+          "text": "Lubię jeździć rowerem, a jak pada, to gram na kompie."
+        },
+        {
+          "id": "a15",
+          "text": "Czytanie"
+        },
+        {
+          "id": "a16",
+          "text": "w wolnym czasie? ostatnio głównie próbuje nadrobić sen i pranie"
+        },
+        {
+          "id": "a17",
+          "text": "Najchętniej gdzieś wyjeżdżam, choćby na jeden dzień. Pociąg, kawa na wynos i można zwiedzać."
+        },
+        {
+          "id": "a18",
+          "text": "na kanapie z kotem"
+        },
+        {
+          "id": "a19",
+          "text": "Często rysuję albo robię zdjęcia. Nie jestem w tym jakoś super dobra, po prostu mnie to uspokaja."
+        },
+        {
+          "id": "a20",
+          "text": "gram w planszówki ze znajomymi, im bardziej skomplikowane tym lepiej"
+        },
+        {
+          "id": "a21",
+          "text": "Siłownia, a później coś dobrego do jedzenia."
+        },
+        {
+          "id": "a22",
+          "text": "Słucham muzyki i chodzę po mieście, czasem tak po prostu bez słuchawek też."
+        },
+        {
+          "id": "a23",
+          "text": "spotkania ze znajomymi, kino, piwko"
+        },
+        {
+          "id": "a24",
+          "text": "Oglądam filmy, szczególnie stare horrory. Chętnie chodzę też do kina, nawet sam."
+        },
+        {
+          "id": "a25",
+          "text": "nie wiem w sumie, różnie. często scrolluje tiktoka dłużej niż planowałam"
+        },
+        {
+          "id": "a26",
+          "text": "Bieganie 🏃"
+        },
+        {
+          "id": "a27",
+          "text": "Najbardziej lubię spędzać czas z bliskimi. Wspólne gotowanie, rozmowy do późna albo zwykłe siedzenie razem zupełnie mi wystarczą."
+        },
+        {
+          "id": "a28",
+          "text": "gierki na ps5 i chill"
+        },
+        {
+          "id": "a29",
+          "text": "W wolne dni chodzę po górach, a w tygodniu raczej spaceruję po parku."
+        },
+        {
+          "id": "a30",
+          "text": "muzyka non stop, czasem coś pogram na gitarze"
+        },
+        {
+          "id": "a31",
+          "text": "Leżę i nic nie robię. Polecam."
+        },
+        {
+          "id": "a32",
+          "text": "zalezy ile mam czasu :) jak cały dzień to jakiś wypad za miasto, a po uczelni najczęściej obiad i serial"
+        },
+        {
+          "id": "a33",
+          "text": "Taniec, chodzę na zajęcia dwa razy w tygodniu."
+        },
+        {
+          "id": "a34",
+          "text": "kawa i książka, najlepiej w jakiejś małej kawiarni"
+        },
+        {
+          "id": "a35",
+          "text": "Gram ze znajomymi w różne gry online. Często bardziej gadamy niż gramy, ale o to chyba chodzi."
+        },
+        {
+          "id": "a36",
+          "text": "najlepiej poza domem! spacer, rower, cokolwiek byle sie troche ruszyc"
+        },
+        {
+          "id": "a37",
+          "text": "Ostatnio uczę się piec chleb. Wychodzi różnie, ale fajnie się przy tym odpoczywa."
+        },
+        {
+          "id": "a38",
+          "text": "drzemki"
+        },
+        {
+          "id": "a39",
+          "text": "Zwykle spotykam się z chłopakiem, oglądamy coś albo idziemy na jedzenie."
+        },
+        {
+          "id": "a40",
+          "text": "czytam mangi i oglądam anime, czasem też coś porysuję"
+        },
+        {
+          "id": "a41",
+          "text": "Różnie, ale najbardziej lubię wieczory ze znajomymi przy planszówkach. Nie musimy nawet grać do końca, byle było z kim pogadać."
+        },
+        {
+          "id": "a42",
+          "text": "chodze na spacery i robie zdjecia telefonem"
+        },
+        {
+          "id": "a43",
+          "text": "Na koncertach, chociaż budżet studencki nie zawsze pozwala 😅"
+        },
+        {
+          "id": "a44",
+          "text": "Najczęściej siedzę w domu, gram albo oglądam YouTube. Potrzebuję trochę ciszy po całym dniu na uczelni."
+        },
+        {
+          "id": "a45",
+          "text": "basen od czasu do czasu"
+        },
+        {
+          "id": "a46",
+          "text": "Kocham długie śniadania w weekend i rozmowy przy kawie."
+        },
+        {
+          "id": "a47",
+          "text": "w sumie wszystko po trochu, gry, filmy, wyjście na miasto jak ktoś mnie wyciągnie"
+        },
+        {
+          "id": "a48",
+          "text": "Robię na szydełku i słucham podcastów. Czasami zapraszam koleżankę i każda dłubie coś swojego."
+        },
+        {
+          "id": "a49",
+          "text": "spacer albo po prostu siedze ze znajomymi i gadamy o glupotach"
+        },
+        {
+          "id": "a50",
+          "text": "Najchętniej odpoczywam w domu, ale jak mam więcej energii, to wyskakuję gdzieś na rower."
+        },
+        {
+          "id": "a51",
+          "text": "śpię ile się da"
+        },
+        {
+          "id": "a52",
+          "text": "netflix i coś do jedzenia"
+        },
+        {
+          "id": "a53",
+          "text": "spacer ze słuchawkami"
+        },
+        {
+          "id": "a54",
+          "text": "Lubię spotykać się ze znajomymi i grać w planszówki."
+        },
+        {
+          "id": "a55",
+          "text": "książki, kawka, święty spokój"
+        },
+        {
+          "id": "a56",
+          "text": "Czasem po prostu siedzę w domu i odpoczywam po zajęciach."
+        },
+        {
+          "id": "a57",
+          "text": "gram na kompie"
+        },
+        {
+          "id": "a58",
+          "text": "oglądam seriale"
+        },
+        {
+          "id": "a59",
+          "text": "chodze na silke"
+        },
+        {
+          "id": "a60",
+          "text": "Najczęściej chodzę na spacery, szczególnie wieczorem."
+        },
+        {
+          "id": "a61",
+          "text": "wypad na kawę albo piwo ze znajomymi"
+        },
+        {
+          "id": "a62",
+          "text": "Zależy od humoru. Lubię zarówno wyjść do ludzi, jak i spędzić cały dzień pod kocem."
+        },
+        {
+          "id": "a63",
+          "text": "spanko 😴"
+        },
+        {
+          "id": "a64",
+          "text": "Muzyka."
+        },
+        {
+          "id": "a65",
+          "text": "Zazwyczaj gram w gry albo oglądam coś na YouTubie."
+        },
+        {
+          "id": "a66",
+          "text": "czytam, ostatnio głównie romanse"
+        },
+        {
+          "id": "a67",
+          "text": "siłownia 3 razy w tygodniu i spacerki"
+        },
+        {
+          "id": "a68",
+          "text": "z przyjaciółmi gdziekolwiek szczerze"
+        },
+        {
+          "id": "a69",
+          "text": "W weekendy wracam do domu i spędzam czas z rodziną."
+        },
+        {
+          "id": "a70",
+          "text": "czas wolny? nie znam"
+        },
+        {
+          "id": "a71",
+          "text": "siedze na telefonie i nagle jest 2 w nocy"
+        },
+        {
+          "id": "a72",
+          "text": "Lubię gotować, zwłaszcza jak mam dla kogo."
+        },
+        {
+          "id": "a73",
+          "text": "bieganie"
+        },
+        {
+          "id": "a74",
+          "text": "Kino i dobra kolacja."
+        },
+        {
+          "id": "a75",
+          "text": "lubię sobie wyjść sama na kawę i poczytać, a potem wrócić i nic nie robić. na co dzień mam dużo ludzi dookoła więc taka chwila ciszy dobrze mi robi."
+        },
+        {
+          "id": "a76",
+          "text": "spacery z psem"
+        },
+        {
+          "id": "a77",
+          "text": "Gry komputerowe i muzyka."
+        },
+        {
+          "id": "a78",
+          "text": "leżę"
+        },
+        {
+          "id": "a79",
+          "text": "Seriale, czasami książka, zależy ile mam energii."
+        },
+        {
+          "id": "a80",
+          "text": "ze znajomymi na mieście"
+        },
+        {
+          "id": "a81",
+          "text": "chill w domu"
+        },
+        {
+          "id": "a82",
+          "text": "Jeżdżę na rowerze albo idę gdzieś na długi spacer."
+        },
+        {
+          "id": "a83",
+          "text": "Oglądam filmy i zajadam się popcornem :)"
+        },
+        {
+          "id": "a84",
+          "text": "granie w minecrafta"
+        },
+        {
+          "id": "a85",
+          "text": "kawa, plotki, spacer"
+        },
+        {
+          "id": "a86",
+          "text": "Słucham muzyki, często przy tym sprzątam albo gotuję."
+        },
+        {
+          "id": "a87",
+          "text": "Po zajęciach najczęściej zasypiam, a wieczorem oglądam serial."
+        },
+        {
+          "id": "a88",
+          "text": "siatkówka"
+        },
+        {
+          "id": "a89",
+          "text": "spotykam się ze znajomymi i gadamy o wszystkim i o niczym"
+        },
+        {
+          "id": "a90",
+          "text": "czytanie książek"
+        },
+        {
+          "id": "a91",
+          "text": "głównie gry i discord"
+        },
+        {
+          "id": "a92",
+          "text": "Lubię chodzić na koncerty, ale równie dobrze bawię się na domówkach."
+        },
+        {
+          "id": "a93",
+          "text": "spacer albo drzemka zależy od pogody"
+        },
+        {
+          "id": "a94",
+          "text": "Dużo czytam. Najbardziej lubię fantastykę, ale sięgam też po reportaże."
+        },
+        {
+          "id": "a95",
+          "text": "w domu, z kotem i herbatą"
+        },
+        {
+          "id": "a96",
+          "text": "filmy i seriale"
+        },
+        {
+          "id": "a97",
+          "text": "gotowanie i próbowanie nowych przepisów"
+        },
+        {
+          "id": "a98",
+          "text": "robienie niczego bez wyrzutów sumienia"
+        },
+        {
+          "id": "a99",
+          "text": "Rower!"
+        },
+        {
+          "id": "a100",
+          "text": "Najchętniej wychodzę z przyjaciółmi coś zjeść."
+        },
+        {
+          "id": "a101",
+          "text": "Słucham muzyki i rysuję."
+        },
+        {
+          "id": "a102",
+          "text": "spanko, gry, jedzenie"
+        },
+        {
+          "id": "a103",
+          "text": "lubię jeździć pociągami do różnych miejsc, czasem nawet niedaleko. wysiadam, chodzę po okolicy i wracam wieczorem. nie potrzebuję jakiegoś wielkiego planu."
+        },
+        {
+          "id": "a104",
+          "text": "netflix"
+        },
+        {
+          "id": "a105",
+          "text": "często po prostu scrolluje insta"
+        },
+        {
+          "id": "a106",
+          "text": "Idę na trening albo spotykam się ze znajomymi."
+        },
+        {
+          "id": "a107",
+          "text": "kawa na mieście ☕"
+        },
+        {
+          "id": "a108",
+          "text": "Gram w gry planszowe i karciane."
+        },
+        {
+          "id": "a109",
+          "text": "książka i kocyk"
+        },
+        {
+          "id": "a110",
+          "text": "Zależy ile tego czasu mam, ale najczęściej spacer albo jakiś serial."
+        },
+        {
+          "id": "a111",
+          "text": "gram w gry, szczególnie wieczorem ze znajomymi"
+        },
+        {
+          "id": "a112",
+          "text": "muzyka w słuchawkach i odcięcie od świata"
+        },
+        {
+          "id": "a113",
+          "text": "Wolę zostać w domu i obejrzeć film niż iść na imprezę."
+        },
+        {
+          "id": "a114",
+          "text": "fitness i spacery"
+        },
+        {
+          "id": "a115",
+          "text": "Z przyjaciółką na kawie, możemy gadać godzinami."
+        },
+        {
+          "id": "a116",
+          "text": "po uczelni? zazwyczaj obiad i spanie xd"
+        },
+        {
+          "id": "a117",
+          "text": "Góry, kiedy tylko mam możliwość."
+        },
+        {
+          "id": "a118",
+          "text": "spacery"
+        },
+        {
+          "id": "a119",
+          "text": "spacery po krakowie, zwłaszcza wieczorem"
+        },
+        {
+          "id": "a120",
+          "text": "czytam albo oglądam coś na yt"
+        },
+        {
+          "id": "a121",
+          "text": "Bardzo lubię gotować dla znajomych. Zwykle umawiamy się u mnie, każdy przynosi coś do jedzenia i siedzimy do późna."
+        },
+        {
+          "id": "a122",
+          "text": "chodzę na siłownię, poza tym gry"
+        },
+        {
+          "id": "a123",
+          "text": "odpoczynek w łóżku"
+        },
+        {
+          "id": "a124",
+          "text": "Taniec."
+        },
+        {
+          "id": "a125",
+          "text": "Idę pobiegać, a później biorę długi prysznic i oglądam serial."
+        },
+        {
+          "id": "a126",
+          "text": "Wolny czas spędzam głównie z moim psem."
+        },
+        {
+          "id": "a127",
+          "text": "ogladam tiktoki i nawet nie wiem kiedy mija czas"
+        },
+        {
+          "id": "a128",
+          "text": "piwko ze znajomymi"
+        },
+        {
+          "id": "a129",
+          "text": "W domu przy dobrej książce."
+        },
+        {
+          "id": "a130",
+          "text": "lubię pływać, ale ostatnio rzadko mam okazję"
+        },
+        {
+          "id": "a131",
+          "text": "siedzę w domu, robię coś dobrego do jedzenia i włączam jakiś głupi serial. serio nic więcej mi nie trzeba po całym tygodniu."
+        },
+        {
+          "id": "a132",
+          "text": "Gry na konsoli."
+        },
+        {
+          "id": "a133",
+          "text": "koncerty, kino, czasem jakieś wystawy"
+        },
+        {
+          "id": "a134",
+          "text": "spacerek i kawusia"
+        },
+        {
+          "id": "a135",
+          "text": "Lubię grać w piłkę nożną i oglądać mecze."
+        },
+        {
+          "id": "a136",
+          "text": "spotkania z ludźmi, ale nie za często bo potem muszę odpocząć"
+        },
+        {
+          "id": "a137",
+          "text": "seriale na zmianę z drzemkami"
+        },
+        {
+          "id": "a138",
+          "text": "czytam książki i słucham muzyki"
+        },
+        {
+          "id": "a139",
+          "text": "Wychodzę ze znajomymi na miasto albo siedzimy u kogoś i gramy w planszówki."
+        },
+        {
+          "id": "a140",
+          "text": "malowanie i muzyka"
+        },
+        {
+          "id": "a141",
+          "text": "zwykle wracam zmęczona i leżę z telefonem"
+        },
+        {
+          "id": "a142",
+          "text": "Grać w gry i spać."
+        },
+        {
+          "id": "a143",
+          "text": "rower albo rolki"
+        },
+        {
+          "id": "a144",
+          "text": "Nadrabiam filmy, na które nie było czasu w tygodniu."
+        },
+        {
+          "id": "a145",
+          "text": "po prostu odpoczywam"
+        },
+        {
+          "id": "a146",
+          "text": "Wolę spędzać czas aktywnie, chodzić na basen lub na siłownię."
+        },
+        {
+          "id": "a147",
+          "text": "ze znajomymi na kawie"
+        },
+        {
+          "id": "a148",
+          "text": "czytam mangi"
+        },
+        {
+          "id": "a149",
+          "text": "Lubię chodzić po lumpeksach i szukać fajnych ubrań."
+        },
+        {
+          "id": "a150",
+          "text": "gram ze znajomymi na dc, najczęściej w jakieś głupoty"
+        },
+        {
+          "id": "a151",
+          "text": "Czasem piekę ciasta, a czasem cały dzień nie wychodzę z łóżka."
+        },
+        {
+          "id": "a152",
+          "text": "muzyka i spacer bez konkretnego celu"
+        },
+        {
+          "id": "a153",
+          "text": "Lubię wycieczki poza miasto. Nie muszą być dalekie, ważne żeby na chwilę zmienić otoczenie."
+        },
+        {
+          "id": "a154",
+          "text": "Drzemka."
+        },
+        {
+          "id": "a155",
+          "text": "Oglądam seriale z współlokatorką."
+        },
+        {
+          "id": "a156",
+          "text": "chodzę na spacery i słucham podcastów"
+        },
+        {
+          "id": "a157",
+          "text": "fifa z ziomkami"
+        },
+        {
+          "id": "a158",
+          "text": "siedzenie w domu z kotami 🐈"
+        },
+        {
+          "id": "a159",
+          "text": "Spotykam się ze znajomymi, najczęściej po prostu u kogoś w mieszkaniu."
+        },
+        {
+          "id": "a160",
+          "text": "siłka i potem spanie"
+        },
+        {
+          "id": "a161",
+          "text": "Czytam."
+        },
+        {
+          "id": "a162",
+          "text": "Lubię kino, kawę i rozmowy, które przeciągają się do wieczora."
+        },
+        {
+          "id": "a163",
+          "text": "gram na gitarze"
+        },
+        {
+          "id": "a164",
+          "text": "łóżko telefon i kawa"
+        },
+        {
+          "id": "a165",
+          "text": "W weekendy jeżdżę do rodziców, a na miejscu lubię chodzić na spacery."
+        },
+        {
+          "id": "a166",
+          "text": "chyba najbardziej lubię kiedy nie muszę nic planować. dzwonię do kogoś, idziemy na spacer albo robimy jedzenie. jak nikt nie ma czasu to zostaję w domu i oglądam filmy."
+        },
+        {
+          "id": "a167",
+          "text": "spacer z psem i słuchawki"
+        },
+        {
+          "id": "a168",
+          "text": "trening na siłowni"
+        },
+        {
+          "id": "a169",
+          "text": "słuchanie muzyki i nicnierobienie"
+        },
+        {
+          "id": "a170",
+          "text": "Książki, filmy, czas z bliskimi."
+        },
+        {
+          "id": "a171",
+          "text": "na kanapie"
+        },
+        {
+          "id": "a172",
+          "text": "Zwykle wychodzę ze znajomymi na kawę albo jakieś jedzenie."
+        },
+        {
+          "id": "a173",
+          "text": "podróże, chociaż jako studentka raczej te małe i tanie"
+        },
+        {
+          "id": "a174",
+          "text": "Oglądam anime i gram."
+        },
+        {
+          "id": "a175",
+          "text": "Pieczenie ciast!"
+        },
+        {
+          "id": "a176",
+          "text": "raczej spokojnie, książka albo serial"
+        },
+        {
+          "id": "a177",
+          "text": "śpię, a jak już wstanę to jem"
+        },
+        {
+          "id": "a178",
+          "text": "Lubię chodzić na długie spacery po lesie."
+        },
+        {
+          "id": "a179",
+          "text": "muzyka, muzyka i jeszcze raz muzyka"
+        },
+        {
+          "id": "a180",
+          "text": "Najczęściej gram na komputerze. Czasem wychodzę pobiegać, żeby trochę się poruszać."
+        },
+        {
+          "id": "a181",
+          "text": "kawa i ploteczki"
+        },
+        {
+          "id": "a182",
+          "text": "czytam, robię herbatę i zapominam o całym świecie"
+        },
+        {
+          "id": "a183",
+          "text": "siatka ze znajomymi"
+        },
+        {
+          "id": "a184",
+          "text": "Szczerze? Po zajęciach mam ochotę tylko leżeć i oglądać coś lekkiego."
+        },
+        {
+          "id": "a185",
+          "text": "ogladanie seriali"
+        },
+        {
+          "id": "a186",
+          "text": "Wychodzę na rower albo na spacer, zależy od pogody."
+        },
+        {
+          "id": "a187",
+          "text": "Spotkania ze znajomymi."
+        },
+        {
+          "id": "a188",
+          "text": "lubię robić zdjęcia, ale tak dla siebie, telefonem"
+        },
+        {
+          "id": "a189",
+          "text": "planszówki i dobre jedzenie"
+        },
+        {
+          "id": "a190",
+          "text": "w domu, najchętniej sama"
+        },
+        {
+          "id": "a191",
+          "text": "Gram w gry, słucham podcastów i czasem coś gotuję."
+        },
+        {
+          "id": "a192",
+          "text": "siłownia i spacery"
+        },
+        {
+          "id": "a193",
+          "text": "chodze po mieście i szukam nowych miejsc na kawę"
+        },
+        {
+          "id": "a194",
+          "text": "Najchętniej jeżdżę w góry. Niestety w semestrze nie zawsze się da, więc zwykle kończy się na spacerze po parku."
+        },
+        {
+          "id": "a195",
+          "text": "serial, herbata, koc"
+        },
+        {
+          "id": "a196",
+          "text": "spać"
+        },
+        {
+          "id": "a197",
+          "text": "czytam albo rysuje"
+        },
+        {
+          "id": "a198",
+          "text": "Ze znajomymi, nieważne co robimy."
+        },
+        {
+          "id": "a199",
+          "text": "gram sobie w simsy i zapominam o bożym świecie"
+        },
+        {
+          "id": "a200",
+          "text": "Słucham muzyki i układam puzzle."
+        },
+        {
+          "id": "a201",
+          "text": "wyjście na piwko, bilard albo spacer"
+        },
+        {
+          "id": "a202",
+          "text": "po studiach nie mam za dużo czasu, ale jak już mam to siedzę z książką. lubię też gotować coś powoli, bez pośpiechu i zerkania na zegarek."
+        },
+        {
+          "id": "a203",
+          "text": "Bieganie i rower."
+        },
+        {
+          "id": "a204",
+          "text": "Netflix."
+        },
+        {
+          "id": "a205",
+          "text": "chodzę na koncerty jak akurat mnie stać"
+        },
+        {
+          "id": "a206",
+          "text": "Wolne popołudnie najchętniej spędzam na kanapie z kotem."
+        },
+        {
+          "id": "a207",
+          "text": "gry, anime, jedzenie"
+        },
+        {
+          "id": "a208",
+          "text": "Kawa ze znajomymi i długie spacery."
+        },
+        {
+          "id": "a209",
+          "text": "czesto nic nie robie i jest mi z tym dobrze"
+        },
+        {
+          "id": "a210",
+          "text": "Lubię gotować i oglądać filmy z moją dziewczyną."
+        },
+        {
+          "id": "a211",
+          "text": "spacery po parku"
+        },
+        {
+          "id": "a212",
+          "text": "siłownia, a po niej dobry obiad"
+        },
+        {
+          "id": "a213",
+          "text": "Wieczorami czytam albo gram na konsoli."
+        },
+        {
+          "id": "a214",
+          "text": "zależy, czasem mam ochote wyjść do ludzi a czasem przez weekend nie wychodze z pokoju"
+        },
+        {
+          "id": "a215",
+          "text": "Wycieczki rowerowe."
+        },
+        {
+          "id": "a216",
+          "text": "gram w lola i niestety dalej mi sie chce"
+        },
+        {
+          "id": "a217",
+          "text": "Książka i kubek herbaty."
+        },
+        {
+          "id": "a218",
+          "text": "Muzyka, spacery, czasem siłownia."
+        },
+        {
+          "id": "a219",
+          "text": "oglądam youtube i odpoczywam"
+        },
+        {
+          "id": "a220",
+          "text": "Najchętniej spotykam się z przyjaciółmi. Robimy kolację albo wychodzimy gdzieś na miasto."
+        },
+        {
+          "id": "a221",
+          "text": "planszówki"
+        },
+        {
+          "id": "a222",
+          "text": "zwykle śpię albo próbuję się wyspać"
+        },
+        {
+          "id": "a223",
+          "text": "chodze na taniec, lubię też po prostu potańczyć sobie w pokoju"
+        },
+        {
+          "id": "a224",
+          "text": "Oglądam filmy, szczególnie komedie."
+        },
+        {
+          "id": "a225",
+          "text": "Gram na komputerze i rozmawiam ze znajomymi."
+        },
+        {
+          "id": "a226",
+          "text": "kawiarnie i spacery"
+        },
+        {
+          "id": "a227",
+          "text": "czytanie, słuchanie podcastów, spacery"
+        },
+        {
+          "id": "a228",
+          "text": "Nie mam jednego ulubionego sposobu. Czasem idę na imprezę, a czasem przez dwa dni siedzę w domu i oglądam seriale."
+        },
+        {
+          "id": "a229",
+          "text": "spacer ze słuchawkami, najlepiej jak już jest ciemno"
+        },
+        {
+          "id": "a230",
+          "text": "Długie spanie w weekend."
+        },
+        {
+          "id": "a231",
+          "text": "spotkania ze znajomymi, kino albo coś zjeść"
+        },
+        {
+          "id": "a232",
+          "text": "Gotuję albo piekę coś słodkiego."
+        },
+        {
+          "id": "a233",
+          "text": "lubię pobyć w domu i nie rozmawiać z nikim przez chwilę"
+        },
+        {
+          "id": "a234",
+          "text": "siłka"
+        },
+        {
+          "id": "a235",
+          "text": "chodze na basen jak się uda"
+        },
+        {
+          "id": "a236",
+          "text": "Gry planszowe ze znajomymi, najlepiej przy pizzy."
+        },
+        {
+          "id": "a237",
+          "text": "Słucham muzyki i szukam nowych wykonawców."
+        },
+        {
+          "id": "a238",
+          "text": "gry komputerowe"
+        },
+        {
+          "id": "a239",
+          "text": "oglądam seriale z kotem na kolanach"
+        },
+        {
+          "id": "a240",
+          "text": "Lubię spontaniczne wyjścia. Kawa, spacer albo siedzenie na ławce i rozmowa też są super."
+        },
+        {
+          "id": "a241",
+          "text": "spacery i dobre jedzenie"
+        },
+        {
+          "id": "a242",
+          "text": "Czasami jeżdżę na rowerze, ale najczęściej odpoczywam w domu."
+        },
+        {
+          "id": "a243",
+          "text": "z ziomkami na discordzie"
+        },
+        {
+          "id": "a244",
+          "text": "czytam książki, głównie fantasy"
+        },
+        {
+          "id": "a245",
+          "text": "Najchętniej śpię, bo ostatnio ciągle jestem niewyspana."
+        },
+        {
+          "id": "a246",
+          "text": "rysowanie"
+        },
+        {
+          "id": "a247",
+          "text": "Wolny czas spędzam aktywnie: biegam, spaceruję i chodzę na siłownię."
+        },
+        {
+          "id": "a248",
+          "text": "w domu z serialem i herbatą"
+        },
+        {
+          "id": "a249",
+          "text": "wychodzę z psem, a potem zazwyczaj gram albo oglądam coś na yt"
+        },
+        {
+          "id": "a250",
+          "text": "Kino, koncerty i spotkania ze znajomymi."
+        },
+        {
+          "id": "a251",
+          "text": "spać i jeść 😌"
+        },
+        {
+          "id": "a252",
+          "text": "Zależy od nastroju. Lubię zarówno ruch, jak i leniwe wieczory."
+        },
+        {
+          "id": "a253",
+          "text": "lubię pograć ze znajomymi, a jak nikogo nie ma to czytam albo oglądam jakieś głupotki. czasem cały wieczór schodzi mi na szukaniu filmu i nic nie wybieram."
+        },
+        {
+          "id": "a254",
+          "text": "spacerki i kawa"
+        },
+        {
+          "id": "a255",
+          "text": "Szydełkuję przy serialach."
+        },
+        {
+          "id": "a256",
+          "text": "chodzę na siłownię i gram w gry"
+        },
+        {
+          "id": "a257",
+          "text": "Czas z rodziną, szczególnie kiedy mogę wrócić na weekend do domu."
+        },
+        {
+          "id": "a258",
+          "text": "muzyka i drzemka"
+        },
+        {
+          "id": "a259",
+          "text": "czytam"
+        },
+        {
+          "id": "a260",
+          "text": "Lubię chodzić na mecze i grać w piłkę z kolegami."
+        },
+        {
+          "id": "a261",
+          "text": "Przeważnie spędzam czas z przyjaciółmi, nawet jeśli tylko siedzimy i gadamy."
+        },
+        {
+          "id": "a262",
+          "text": "seriale i przekąski"
+        },
+        {
+          "id": "a263",
+          "text": "robienie zdjęć na spacerach"
+        },
+        {
+          "id": "a264",
+          "text": "jak mam siłę to wychodzę, jak nie to leżę i nic nie robię"
+        },
+        {
+          "id": "a265",
+          "text": "Książki i filmy."
+        },
+        {
+          "id": "a266",
+          "text": "Gram w gry online ze znajomymi."
+        },
+        {
+          "id": "a267",
+          "text": "spacer z kawą w ręce"
+        },
+        {
+          "id": "a268",
+          "text": "lubie sobie ugotowac cos dobrego i obejrzec odcinek serialu"
+        },
+        {
+          "id": "a269",
+          "text": "Wyjeżdżam za miasto, gdy tylko mam wolny weekend."
+        },
+        {
+          "id": "a270",
+          "text": "Spanie, jedzenie i oglądanie seriali."
+        },
+        {
+          "id": "a271",
+          "text": "chodzę po górach ale niestety tylko od czasu do czasu"
+        },
+        {
+          "id": "a272",
+          "text": "muzyka i rysowanie"
+        },
+        {
+          "id": "a273",
+          "text": "Z psem na spacerze albo w domu z książką."
+        },
+        {
+          "id": "a274",
+          "text": "nie mam żadnego konkretnego hobby, najczęściej po prostu odpoczywam"
+        },
+        {
+          "id": "a275",
+          "text": "siatkówka ze znajomymi"
+        },
+        {
+          "id": "a276",
+          "text": "a ja to lubie posiedziec w domu i pograc"
+        },
+        {
+          "id": "a277",
+          "text": "Chodzę na spacery, czasami bez celu, żeby przewietrzyć głowę."
+        },
+        {
+          "id": "a278",
+          "text": "Kawiarnia i dobra książka."
+        },
+        {
+          "id": "a279",
+          "text": "seriale, kino i czasem teatr"
+        },
+        {
+          "id": "a280",
+          "text": "oglądam śmieszne filmiki na telefonie"
+        },
+        {
+          "id": "a281",
+          "text": "Lubię wyjść ze znajomymi, ale po całym dniu na uczelni najczęściej marzę o ciszy."
+        },
+        {
+          "id": "a282",
+          "text": "gotowanie ze znajomymi"
+        },
+        {
+          "id": "a283",
+          "text": "rower i muzyka"
+        },
+        {
+          "id": "a284",
+          "text": "Gram na gitarze, chociaż ostatnio brakuje mi regularności."
+        },
+        {
+          "id": "a285",
+          "text": "drinking coffee and chodzenie po miescie"
+        },
+        {
+          "id": "a286",
+          "text": "leniwe poranki, szczególnie w weekendy"
+        },
+        {
+          "id": "a287",
+          "text": "Czytam kryminały i oglądam filmy."
+        },
+        {
+          "id": "a288",
+          "text": "siedzenie ze znajomymi, gadanie i zamawianie jedzenia"
+        },
+        {
+          "id": "a289",
+          "text": "Chodzę na zajęcia taneczne. Poza tym lubię zwykłe wieczory w domu."
+        },
+        {
+          "id": "a290",
+          "text": "grę w gry planszowe albo na kompie"
+        },
+        {
+          "id": "a291",
+          "text": "spacer, czasem bieganie"
+        },
+        {
+          "id": "a292",
+          "text": "W domu, najlepiej z czymś dobrym do jedzenia."
+        },
+        {
+          "id": "a293",
+          "text": "Lubię robić małe wycieczki pociągiem. Biorę słuchawki i jadę tam, gdzie jeszcze nie byłam. Potem spaceruję i wracam przed wieczorem. To mój sposób na reset."
+        },
+        {
+          "id": "a294",
+          "text": "seriale"
+        },
+        {
+          "id": "a295",
+          "text": "kawa, znajomi"
+        },
+        {
+          "id": "a296",
+          "text": "siłownia albo basen"
+        },
+        {
+          "id": "a297",
+          "text": "Czytam książki, szczególnie przed snem."
+        },
+        {
+          "id": "a298",
+          "text": "Gram ze znajomymi albo oglądam streamy."
+        },
+        {
+          "id": "a299",
+          "text": "spacerki z pieskiem"
+        },
+        {
+          "id": "a300",
+          "text": "po zajęciach najczęściej nie mam już siły, więc siedzę w łóżku z telefonem. w weekend lubię wyjść na kawę, jeśli uda się zebrać znajomych."
+        },
+        {
+          "id": "a301",
+          "text": "Najczęściej odpoczywam w domu i oglądam jakiś serial."
+        },
+        {
+          "id": "a302",
+          "text": "gram ze znajomymi"
+        },
+        {
+          "id": "a303",
+          "text": "czytam książki i piję herbatę"
+        },
+        {
+          "id": "a304",
+          "text": "spacery, dużo spacerów"
+        },
+        {
+          "id": "a305",
+          "text": "Lubię wyjść na kawę albo po prostu pogadać z kimś bliskim."
+        },
+        {
+          "id": "a306",
+          "text": "śpię jak tylko mogę"
+        },
+        {
+          "id": "a307",
+          "text": "na siłowni lub na rowerze"
+        },
+        {
+          "id": "a308",
+          "text": "Słucham muzyki i rysuję."
+        },
+        {
+          "id": "a309",
+          "text": "czasami nic nie robię, po całym tygodniu bardzo tego potrzebuję"
+        },
+        {
+          "id": "a310",
+          "text": "planszówki ze znajomymi"
+        },
+        {
+          "id": "a311",
+          "text": "Netflix i kocyk"
+        },
+        {
+          "id": "a312",
+          "text": "chadzam na spacery ze słuchawkami, najlepiej wieczorem"
+        },
+        {
+          "id": "a313",
+          "text": "zazwyczaj siedzę z kotem i czytam, ewentualnie włączam serial"
+        },
+        {
+          "id": "a314",
+          "text": "Gram w gry na komputerze, najczęściej ze znajomymi z liceum."
+        },
+        {
+          "id": "a315",
+          "text": "bieganie"
+        },
+        {
+          "id": "a316",
+          "text": "kawa i plotki :)"
+        },
+        {
+          "id": "a317",
+          "text": "Spotkania ze znajomymi, kino albo wspólne gotowanie."
+        },
+        {
+          "id": "a318",
+          "text": "odsypiam zajęcia"
+        },
+        {
+          "id": "a319",
+          "text": "Chodzę na siatkówkę, a później zwykle idziemy coś zjeść."
+        },
+        {
+          "id": "a320",
+          "text": "czas na serial i cos dobrego"
+        },
+        {
+          "id": "a321",
+          "text": "czytanie, słuchanie muzyki"
+        },
+        {
+          "id": "a322",
+          "text": "Wychodzę z psem, potem robię obiad i odpoczywam."
+        },
+        {
+          "id": "a323",
+          "text": "spacerek po miescie"
+        },
+        {
+          "id": "a324",
+          "text": "Szczerze to różnie, czasem mam ochotę na imprezę, a czasem tylko leżę i patrzę w telefon."
+        },
+        {
+          "id": "a325",
+          "text": "rower"
+        },
+        {
+          "id": "a326",
+          "text": "Gry komputerowe."
+        },
+        {
+          "id": "a327",
+          "text": "w weekendy wyjeżdżam do rodziców i spotykam się ze starymi znajomymi"
+        },
+        {
+          "id": "a328",
+          "text": "Najbardziej lubię gotować dla innych. Potem siedzimy długo przy stole i rozmawiamy."
+        },
+        {
+          "id": "a329",
+          "text": "Siedzę w domu."
+        },
+        {
+          "id": "a330",
+          "text": "muzyka w sluchawkach i spokoj"
+        },
+        {
+          "id": "a331",
+          "text": "Chodzę na koncerty, kiedy pozwalają na to fundusze."
+        },
+        {
+          "id": "a332",
+          "text": "lubię sobie po prostu pospać po obiedzie"
+        },
+        {
+          "id": "a333",
+          "text": "kawiarnie ze znajomymi"
+        },
+        {
+          "id": "a334",
+          "text": "Filmy, a jak jest ładna pogoda to spacery."
+        },
+        {
+          "id": "a335",
+          "text": "silownia a wieczorem gierki"
+        },
+        {
+          "id": "a336",
+          "text": "książka i koc"
+        },
+        {
+          "id": "a337",
+          "text": "Czasem wychodzę pobiegać, ale na co dzień najchętniej oglądam YouTube."
+        },
+        {
+          "id": "a338",
+          "text": "oglądam seriale z moją dziewczyną"
+        },
+        {
+          "id": "a339",
+          "text": "spotkania z ludźmi, ale w małym gronie"
+        },
+        {
+          "id": "a340",
+          "text": "Spaceruję, szczególnie po parkach."
+        },
+        {
+          "id": "a341",
+          "text": "lubie robic zdjecia telefonem"
+        },
+        {
+          "id": "a342",
+          "text": "planszowki i piwko"
+        },
+        {
+          "id": "a343",
+          "text": "spać"
+        },
+        {
+          "id": "a344",
+          "text": "muzyka, koncerty, festiwale jeśli mam kasę"
+        },
+        {
+          "id": "a345",
+          "text": "Najchętniej spędzam czas z przyjaciółmi, nawet jeśli nic specjalnego nie robimy."
+        },
+        {
+          "id": "a346",
+          "text": "po uczelni wracam do domu i zazwyczaj padam. jak mam jeszcze energię to oglądam jakiś serial albo dzwonię do przyjaciółki."
+        },
+        {
+          "id": "a347",
+          "text": "Siłownia."
+        },
+        {
+          "id": "a348",
+          "text": "chodzę na basen"
+        },
+        {
+          "id": "a349",
+          "text": "Gry, filmy, odpoczynek."
+        },
+        {
+          "id": "a350",
+          "text": "kawa na mieście albo spacer nad rzeką"
+        },
+        {
+          "id": "a351",
+          "text": "czytam fantastykę"
+        },
+        {
+          "id": "a352",
+          "text": "oglądam tiktoki niestety"
+        },
+        {
+          "id": "a353",
+          "text": "Najczęściej gram w gry online i gadam na discordzie."
+        },
+        {
+          "id": "a354",
+          "text": "Lubię długie spacery z psem, szczególnie rano."
+        },
+        {
+          "id": "a355",
+          "text": "spotkania ze znajomymi i jedzenie na mieście"
+        },
+        {
+          "id": "a356",
+          "text": "siedze w domu i nic nie robie"
+        },
+        {
+          "id": "a357",
+          "text": "Oglądam filmy, najchętniej horrory."
+        },
+        {
+          "id": "a358",
+          "text": "rower i muzyka"
+        },
+        {
+          "id": "a359",
+          "text": "lubię gotować, ale tylko jak mam na to czas"
+        },
+        {
+          "id": "a360",
+          "text": "czas wolny? zazwyczaj nadrabiam sen 🙃"
+        },
+        {
+          "id": "a361",
+          "text": "Wycieczki w góry, choć nie zdarzają się zbyt często."
+        },
+        {
+          "id": "a362",
+          "text": "chill z kotem"
+        },
+        {
+          "id": "a363",
+          "text": "rysuję albo słucham podcastów"
+        },
+        {
+          "id": "a364",
+          "text": "Gram w planszówki i chodzę do kina."
+        },
+        {
+          "id": "a365",
+          "text": "czasem idziemy ze znajomymi na piwo, czasem siedzę sama z książką"
+        },
+        {
+          "id": "a366",
+          "text": "spacerki i kawa ☕"
+        },
+        {
+          "id": "a367",
+          "text": "Sport, głównie siatkówka."
+        },
+        {
+          "id": "a368",
+          "text": "śpię, jem, oglądam seriale"
+        },
+        {
+          "id": "a369",
+          "text": "Zależy od pogody. Latem chętnie jeżdżę na rowerze, zimą wolę zostać w domu."
+        },
+        {
+          "id": "a370",
+          "text": "Gry na konsoli."
+        },
+        {
+          "id": "a371",
+          "text": "na kanapie z herbatą"
+        },
+        {
+          "id": "a372",
+          "text": "Lubię fotografować i spacerować bez planu."
+        },
+        {
+          "id": "a373",
+          "text": "chodzę na taniec dwa razy w tygodniu"
+        },
+        {
+          "id": "a374",
+          "text": "czytanie mangi i anime"
+        },
+        {
+          "id": "a375",
+          "text": "na mieście z przyjaciółmi"
+        },
+        {
+          "id": "a376",
+          "text": "seriale na netflixie"
+        },
+        {
+          "id": "a377",
+          "text": "Biegam albo chodzę na długie spacery."
+        },
+        {
+          "id": "a378",
+          "text": "czasem nic nie robię i to też jest fajne"
+        },
+        {
+          "id": "a379",
+          "text": "przede wszystkim sen"
+        },
+        {
+          "id": "a380",
+          "text": "Odkrywam nowe kawiarnie i czytam w nich książki."
+        },
+        {
+          "id": "a381",
+          "text": "piłka nożna i spotkania ze znajomymi"
+        },
+        {
+          "id": "a382",
+          "text": "gotuję, słucham muzyki i odpoczywam"
+        },
+        {
+          "id": "a383",
+          "text": "Wolę zostać w domu niż gdzieś wychodzić."
+        },
+        {
+          "id": "a384",
+          "text": "lubię grać w simsy, szczególnie gdy mam wolny wieczór"
+        },
+        {
+          "id": "a385",
+          "text": "śmieszne filmiki na yt i drzemka"
+        },
+        {
+          "id": "a386",
+          "text": "spacery ze znajomymi"
+        },
+        {
+          "id": "a387",
+          "text": "a ja najchętniej robię sobie coś dobrego i oglądam film. żaden wielki plan, po prostu spokojny wieczór."
+        },
+        {
+          "id": "a388",
+          "text": "Książki."
+        },
+        {
+          "id": "a389",
+          "text": "chodzenie po górach"
+        },
+        {
+          "id": "a390",
+          "text": "siłownia i potem seriale"
+        },
+        {
+          "id": "a391",
+          "text": "W wolnym czasie najczęściej rozmawiam z przyjaciółmi albo spotykam się z nimi na mieście."
+        },
+        {
+          "id": "a392",
+          "text": "kawa kawa kawa"
+        },
+        {
+          "id": "a393",
+          "text": "Z psem na spacerze albo z kotem na kanapie."
+        },
+        {
+          "id": "a394",
+          "text": "muzyka i rysowanie"
+        },
+        {
+          "id": "a395",
+          "text": "Na graniu w gry i oglądaniu streamów."
+        },
+        {
+          "id": "a396",
+          "text": "Najchętniej śpię, ostatnio nie mam na nic siły."
+        },
+        {
+          "id": "a397",
+          "text": "planszówki, karty, pogaduchy"
+        },
+        {
+          "id": "a398",
+          "text": "bieganie po parku"
+        },
+        {
+          "id": "a399",
+          "text": "spotkanie z przyjaciółką przy kawie"
+        },
+        {
+          "id": "a400",
+          "text": "czytam albo oglądam filmy"
+        },
+        {
+          "id": "a401",
+          "text": "W tygodniu raczej odpoczywam w domu, w weekend staram się gdzieś wyjść."
+        },
+        {
+          "id": "a402",
+          "text": "Słucham muzyki i robię coś do jedzenia."
+        },
+        {
+          "id": "a403",
+          "text": "gram w gry na kompie"
+        },
+        {
+          "id": "a404",
+          "text": "spacery z pieskiem"
+        },
+        {
+          "id": "a405",
+          "text": "Lubię jeździć pociągiem na jednodniowe wycieczki. Wysiadam, spaceruję i próbuję czegoś dobrego. Bez napiętego planu."
+        },
+        {
+          "id": "a406",
+          "text": "Taniec!"
+        },
+        {
+          "id": "a407",
+          "text": "koc, herbata, serial"
+        },
+        {
+          "id": "a408",
+          "text": "najczęściej scrolluje insta"
+        },
+        {
+          "id": "a409",
+          "text": "Spotykam się z rodziną i przyjaciółmi."
+        },
+        {
+          "id": "a410",
+          "text": "spać i jesc"
+        },
+        {
+          "id": "a411",
+          "text": "Kino albo dobra książka."
+        },
+        {
+          "id": "a412",
+          "text": "chodzę na siłkę ze znajomym"
+        },
+        {
+          "id": "a413",
+          "text": "lubię posiedzieć w domu i pograć"
+        },
+        {
+          "id": "a414",
+          "text": "rozmowy, kawa, czasem piwo"
+        },
+        {
+          "id": "a415",
+          "text": "słucham muzyki i chodzę po mieście"
+        },
+        {
+          "id": "a416",
+          "text": "Ćwiczę, a potem nadrabiam seriale."
+        },
+        {
+          "id": "a417",
+          "text": "lubię gdy mam wolne i nie muszę nigdzie iść"
+        },
+        {
+          "id": "a418",
+          "text": "Oglądam anime i rysuję."
+        },
+        {
+          "id": "a419",
+          "text": "Nad wodą, najlepiej z książką."
+        },
+        {
+          "id": "a420",
+          "text": "nie wiem, ostatnio czas wolny to odpoczywanie po uczelni"
+        },
+        {
+          "id": "a421",
+          "text": "planszowki"
+        },
+        {
+          "id": "a422",
+          "text": "kawa i ciasto z przyjaciółką"
+        },
+        {
+          "id": "a423",
+          "text": "Gotuję albo piekę coś słodkiego."
+        },
+        {
+          "id": "a424",
+          "text": "Gram w piłkę i oglądam mecze."
+        },
+        {
+          "id": "a425",
+          "text": "Chodzę na spacery, czasem bez żadnego celu."
+        },
+        {
+          "id": "a426",
+          "text": "spanko 😴"
+        },
+        {
+          "id": "a427",
+          "text": "dużo czytam i słucham muzyki"
+        },
+        {
+          "id": "a428",
+          "text": "Spotykam się ze znajomymi w domu albo na mieście."
+        },
+        {
+          "id": "a429",
+          "text": "serial, przekąski i święty spokój"
+        },
+        {
+          "id": "a430",
+          "text": "gram w lola, ale nie polecam"
+        },
+        {
+          "id": "a431",
+          "text": "Lubię pływać, choć ostatnio rzadko mam okazję."
+        },
+        {
+          "id": "a432",
+          "text": "zwiedzam miasto, robię zdjęcia i potem piję kawę"
+        },
+        {
+          "id": "a433",
+          "text": "Najchętniej na kanapie z kotem."
+        },
+        {
+          "id": "a434",
+          "text": "spacery i podcasty"
+        },
+        {
+          "id": "a435",
+          "text": "wychodzę na piwo ze znajomymi"
+        },
+        {
+          "id": "a436",
+          "text": "Bardzo lubię gotować, szczególnie kuchnię włoską."
+        },
+        {
+          "id": "a437",
+          "text": "ogladam seriale"
+        },
+        {
+          "id": "a438",
+          "text": "Wieczorem gram na gitarze albo czytam."
+        },
+        {
+          "id": "a439",
+          "text": "siedzenie w domu, czasem spacer"
+        },
+        {
+          "id": "a440",
+          "text": "sen i regeneracja po całym tygodniu"
+        },
+        {
+          "id": "a441",
+          "text": "z bliskimi, nieważne co robimy"
+        },
+        {
+          "id": "a442",
+          "text": "Gry planszowe, szczególnie ze znajomymi."
+        },
+        {
+          "id": "a443",
+          "text": "Kawa i długa rozmowa."
+        },
+        {
+          "id": "a444",
+          "text": "chodze na silke i biegam"
+        },
+        {
+          "id": "a445",
+          "text": "Czytam książki albo oglądam filmy."
+        },
+        {
+          "id": "a446",
+          "text": "czasami przez pół dnia leżę z telefonem i nawet mi to nie przeszkadza"
+        },
+        {
+          "id": "a447",
+          "text": "Podróże, choć na studiach najczęściej te jednodniowe."
+        },
+        {
+          "id": "a448",
+          "text": "muzyka i spacer, najlepiej w lesie"
+        },
+        {
+          "id": "a449",
+          "text": "w domu, pod kocem"
+        },
+        {
+          "id": "a450",
+          "text": "Lubię wyjścia na koncerty i do kina."
+        },
+        {
+          "id": "a451",
+          "text": "gram na konsoli albo oglądam mecze"
+        },
+        {
+          "id": "a452",
+          "text": "ćwiczenia, kawa, spacer"
+        },
+        {
+          "id": "a453",
+          "text": "Jak mam siłę, spotykam się ze znajomymi. Jak nie mam, to śpię."
+        },
+        {
+          "id": "a454",
+          "text": "robie sobie jedzenie i ogladam youtube"
+        },
+        {
+          "id": "a455",
+          "text": "chodzę po lumpeksach"
+        },
+        {
+          "id": "a456",
+          "text": "Spacer z psem i coś dobrego po powrocie."
+        },
+        {
+          "id": "a457",
+          "text": "czytanie książek, szczególnie fantasy"
+        },
+        {
+          "id": "a458",
+          "text": "zazwyczaj netflix i scrollowanie telefonu"
+        },
+        {
+          "id": "a459",
+          "text": "Najbardziej lubię leniwe niedziele. Późne śniadanie, kawa i żadnych obowiązków."
+        },
+        {
+          "id": "a460",
+          "text": "Gry ze znajomymi."
+        },
+        {
+          "id": "a461",
+          "text": "lubię chodzić na basen"
+        },
+        {
+          "id": "a462",
+          "text": "spontaniczne wyjścia na miasto"
+        },
+        {
+          "id": "a463",
+          "text": "W wolnym czasie rysuję, chociaż ostatnio częściej po prostu odpoczywam."
+        },
+        {
+          "id": "a464",
+          "text": "spacery z muzyką"
+        },
+        {
+          "id": "a465",
+          "text": "spać jak najdłużej"
+        },
+        {
+          "id": "a466",
+          "text": "spotkania ze znajomymi, czasem planszówki"
+        },
+        {
+          "id": "a467",
+          "text": "Taniec i muzyka."
+        },
+        {
+          "id": "a468",
+          "text": "chill w mieszkaniu"
+        },
+        {
+          "id": "a469",
+          "text": "Gotuję coś nowego albo zamawiam pizzę, zależy od nastroju."
+        },
+        {
+          "id": "a470",
+          "text": "spędzam czas z chłopakiem, najczęściej oglądamy seriale albo gotujemy"
+        },
+        {
+          "id": "a471",
+          "text": "czasem wyjeżdżam na weekend do domu. tęsknię za psem i obiadem mamy, więc siedzimy razem i nic nie planujemy. po takim weekendzie łatwiej mi wrócić na uczelnię."
+        },
+        {
+          "id": "a472",
+          "text": "bieganie i siłownia"
+        },
+        {
+          "id": "a473",
+          "text": "czytanie, kawa"
+        },
+        {
+          "id": "a474",
+          "text": "na rolkach albo rowerze"
+        },
+        {
+          "id": "a475",
+          "text": "oglądam anime"
+        },
+        {
+          "id": "a476",
+          "text": "Najchętniej chodzę na spacery z przyjaciółką i gadamy o wszystkim."
+        },
+        {
+          "id": "a477",
+          "text": "Gry."
+        },
+        {
+          "id": "a478",
+          "text": "siedze w domu z kotem"
+        },
+        {
+          "id": "a479",
+          "text": "wyjście na piwo albo kawę"
+        },
+        {
+          "id": "a480",
+          "text": "muzyka i spanie"
+        },
+        {
+          "id": "a481",
+          "text": "po prostu leżę i odpoczywam po zajęciach"
+        },
+        {
+          "id": "a482",
+          "text": "Lubię kino, zwłaszcza jak potem można o filmie pogadać."
+        },
+        {
+          "id": "a483",
+          "text": "rowerem po okolicy"
+        },
+        {
+          "id": "a484",
+          "text": "szydełkowanie przy serialu"
+        },
+        {
+          "id": "a485",
+          "text": "trening na siłowni, a potem coś dobrego do jedzenia"
+        },
+        {
+          "id": "a486",
+          "text": "Najczęściej scrolluję telefon, chociaż chciałabym więcej czytać."
+        },
+        {
+          "id": "a487",
+          "text": "Muzyka."
+        },
+        {
+          "id": "a488",
+          "text": "Na spacerze, najlepiej z psem."
+        },
+        {
+          "id": "a489",
+          "text": "gram ze znajomymi na discordzie"
+        },
+        {
+          "id": "a490",
+          "text": "Wychodzę na miasto albo siedzę w domu z książką."
+        },
+        {
+          "id": "a491",
+          "text": "lubię gotować dla znajomych"
+        },
+        {
+          "id": "a492",
+          "text": "oglądam seriale i jem chipsy"
+        },
+        {
+          "id": "a493",
+          "text": "czytam książki"
+        },
+        {
+          "id": "a494",
+          "text": "Chodzę na basen i czasami biegam."
+        },
+        {
+          "id": "a495",
+          "text": "czas wolny spędzam z przyjaciółmi"
+        },
+        {
+          "id": "a496",
+          "text": "sen"
+        },
+        {
+          "id": "a497",
+          "text": "Zależy od humoru, czasem spacer, czasem cały dzień w łóżku."
+        },
+        {
+          "id": "a498",
+          "text": "wieczorne spacery po mieście"
+        },
+        {
+          "id": "a499",
+          "text": "Gry planszowe i rozmowy do późna."
+        },
+        {
+          "id": "a500",
+          "text": "podcast i porządki w mieszkaniu"
+        },
+        {
+          "id": "a501",
+          "text": "spotykam się z dziewczyną, idziemy gdzieś zjeść albo oglądamy film"
+        },
+        {
+          "id": "a502",
+          "text": "lubię odpoczywać w samotności"
+        },
+        {
+          "id": "a503",
+          "text": "na kanapie z herbatą i serialem"
+        },
+        {
+          "id": "a504",
+          "text": "piłka ze znajomymi"
+        },
+        {
+          "id": "a505",
+          "text": "Zwykle wychodzę na spacer albo oglądam coś na YouTubie."
+        },
+        {
+          "id": "a506",
+          "text": "podróżowanie, kiedy tylko mam trochę wolnego i pieniędzy"
+        },
+        {
+          "id": "a507",
+          "text": "czytam kryminały"
+        },
+        {
+          "id": "a508",
+          "text": "muzyka i spacer po lesie"
+        },
+        {
+          "id": "a509",
+          "text": "Czasem gotuję, czasem zamawiam jedzenie i gram."
+        },
+        {
+          "id": "a510",
+          "text": "Śpię, bo w tygodniu nigdy nie mam kiedy."
+        },
+        {
+          "id": "a511",
+          "text": "Kino i kawiarnie."
+        },
+        {
+          "id": "a512",
+          "text": "gram w gry i słucham muzyki"
+        },
+        {
+          "id": "a513",
+          "text": "spacer z psem"
+        },
+        {
+          "id": "a514",
+          "text": "spacery po krakowie i odkrywanie fajnych miejscówek"
+        },
+        {
+          "id": "a515",
+          "text": "Lubię siedzieć ze znajomymi i gadać o niczym."
+        },
+        {
+          "id": "a516",
+          "text": "chodze na koncerty jak akurat mogę"
+        },
+        {
+          "id": "a517",
+          "text": "ćwiczenia na siłowni"
+        },
+        {
+          "id": "a518",
+          "text": "serial i drzemka"
+        },
+        {
+          "id": "a519",
+          "text": "książka albo film, nic wymyślnego"
+        },
+        {
+          "id": "a520",
+          "text": "Czas ze znajomymi, najchętniej przy planszówkach."
+        },
+        {
+          "id": "a521",
+          "text": "spanie, jedzenie, gry"
+        },
+        {
+          "id": "a522",
+          "text": "wychodzę na kawę, czasem idę sama z książką"
+        },
+        {
+          "id": "a523",
+          "text": "oglądam mecze i gram w piłkę"
+        },
+        {
+          "id": "a524",
+          "text": "Chodzę po mieście ze słuchawkami, to mnie odpręża."
+        },
+        {
+          "id": "a525",
+          "text": "rysowanie i muzyka"
+        },
+        {
+          "id": "a526",
+          "text": "lubię pojeździć rowerem albo pospacerować"
+        },
+        {
+          "id": "a527",
+          "text": "W domu. Gotuję coś dobrego, włączam serial i odpoczywam."
+        },
+        {
+          "id": "a528",
+          "text": "muzyka, muzyka i jeszcze raz muzyka"
+        },
+        {
+          "id": "a529",
+          "text": "Na zajęciach tańca."
+        },
+        {
+          "id": "a530",
+          "text": "siedze na telefonie dłużej niż bym chciała"
+        },
+        {
+          "id": "a531",
+          "text": "jeśli mam wolne popołudnie, to lubię pojechać nad wodę. nie robię tam nic szczególnego, po prostu siedzę i słucham muzyki. czasem zabieram kogoś ze sobą."
+        },
+        {
+          "id": "a532",
+          "text": "Spotkania z przyjaciółmi."
+        },
+        {
+          "id": "a533",
+          "text": "spacer i kawa"
+        },
+        {
+          "id": "a534",
+          "text": "Książka i koc."
+        },
+        {
+          "id": "a535",
+          "text": "gotowanie i pieczenie"
+        },
+        {
+          "id": "a536",
+          "text": "Gram na komputerze, zwykle wieczorami."
+        },
+        {
+          "id": "a537",
+          "text": "spędzam czas z kotem, oglądam filmy"
+        },
+        {
+          "id": "a538",
+          "text": "Biegam albo jeżdżę na rowerze."
+        },
+        {
+          "id": "a539",
+          "text": "śpię, serio"
+        },
+        {
+          "id": "a540",
+          "text": "wyjazdy w góry kiedy się uda"
+        },
+        {
+          "id": "a541",
+          "text": "Najczęściej odpoczywam w domu, słuchając muzyki."
+        },
+        {
+          "id": "a542",
+          "text": "chodzę po galeriach handlowych ze znajomymi"
+        },
+        {
+          "id": "a543",
+          "text": "Spacery i podcasty."
+        },
+        {
+          "id": "a544",
+          "text": "pograć ze znajomymi albo wyjść na piwo"
+        },
+        {
+          "id": "a545",
+          "text": "czytam romanse"
+        },
+        {
+          "id": "a546",
+          "text": "gry, anime, jedzonko"
+        },
+        {
+          "id": "a547",
+          "text": "Lubię gotować i próbować nowych przepisów."
+        },
+        {
+          "id": "a548",
+          "text": "chill w domu"
+        },
+        {
+          "id": "a549",
+          "text": "Siłownia i basen."
+        },
+        {
+          "id": "a550",
+          "text": "siedze z przyjaciółmi na mieszkaniu i gadamy"
+        },
+        {
+          "id": "a551",
+          "text": "oglądam filmy, zwłaszcza komedie"
+        },
+        {
+          "id": "a552",
+          "text": "rower, długie spacery"
+        },
+        {
+          "id": "a553",
+          "text": "Najchętniej spędzam wolny czas z rodziną."
+        },
+        {
+          "id": "a554",
+          "text": "odpoczywam i nadrabiam sen"
+        },
+        {
+          "id": "a555",
+          "text": "chodzę na koncerty"
+        },
+        {
+          "id": "a556",
+          "text": "lubię planszówki ale trudno zebrać wszystkich w jednym terminie"
+        },
+        {
+          "id": "a557",
+          "text": "Gry komputerowe i YouTube."
+        },
+        {
+          "id": "a558",
+          "text": "na łonie natury, najlepiej gdzieś poza miastem"
+        },
+        {
+          "id": "a559",
+          "text": "czytam albo maluję"
+        },
+        {
+          "id": "a560",
+          "text": "spacer z kawą"
+        },
+        {
+          "id": "a561",
+          "text": "Lubię spotykać się ze znajomymi, ale potrzebuję też czasu tylko dla siebie."
+        },
+        {
+          "id": "a562",
+          "text": "Seriale i herbatka."
+        },
+        {
+          "id": "a563",
+          "text": "chodzę na siłkę"
+        },
+        {
+          "id": "a564",
+          "text": "wieczorem gram na gitarze"
+        },
+        {
+          "id": "a565",
+          "text": "Nie mam jednego ulubionego zajęcia, najczęściej po prostu odpoczywam."
+        },
+        {
+          "id": "a566",
+          "text": "spać i oglądać tiktoka"
+        },
+        {
+          "id": "a567",
+          "text": "film, pizza i znajomi"
+        },
+        {
+          "id": "a568",
+          "text": "Chodzę na długie spacery z psem."
+        },
+        {
+          "id": "a569",
+          "text": "piszę sobie do znajomych i włączam jakiś serial"
+        },
+        {
+          "id": "a570",
+          "text": "w wolnym czasie gotuję lub czytam"
+        },
+        {
+          "id": "a571",
+          "text": "Lubię wycieczki pociągiem, nawet niedaleko."
+        },
+        {
+          "id": "a572",
+          "text": "siatkówka i wyjścia ze znajomymi"
+        },
+        {
+          "id": "a573",
+          "text": "Słucham muzyki, często całymi godzinami."
+        },
+        {
+          "id": "a574",
+          "text": "spotkania w kawiarni"
+        },
+        {
+          "id": "a575",
+          "text": "czasem idę pobiegać, ale częściej leżę na kanapie"
+        },
+        {
+          "id": "a576",
+          "text": "Gry na playstation."
+        },
+        {
+          "id": "a577",
+          "text": "rozmowy z przyjaciółką do późna"
+        },
+        {
+          "id": "a578",
+          "text": "czytam książkę albo śpię, zależy jak ciężki był dzień"
+        },
+        {
+          "id": "a579",
+          "text": "Spędzam czas z chłopakiem, chodzimy na spacery i gotujemy."
+        },
+        {
+          "id": "a580",
+          "text": "muzyka i spacerek"
+        },
+        {
+          "id": "a581",
+          "text": "na treningu albo ze znajomymi"
+        },
+        {
+          "id": "a582",
+          "text": "oglądam filmy i jem coś dobrego"
+        },
+        {
+          "id": "a583",
+          "text": "w domu z psem"
+        },
+        {
+          "id": "a584",
+          "text": "Kocham długie, leniwe poranki z kawą."
+        },
+        {
+          "id": "a585",
+          "text": "planszówki i piwo"
+        },
+        {
+          "id": "a586",
+          "text": "sport, przede wszystkim bieganie"
+        },
+        {
+          "id": "a587",
+          "text": "zwykle po uczelni odpoczywam, a jak mam więcej energii to wychodzę do ludzi"
+        },
+        {
+          "id": "a588",
+          "text": "Czytanie i rysowanie."
+        },
+        {
+          "id": "a589",
+          "text": "chill ze słuchawkami"
+        },
+        {
+          "id": "a590",
+          "text": "Lubię chodzić do kina, ale równie chętnie oglądam filmy w domu."
+        },
+        {
+          "id": "a591",
+          "text": "odsypianie zaległości"
+        },
+        {
+          "id": "a592",
+          "text": "spotykam sie ze znajomymi i cos robimy, nie musi byc konkretny plan"
+        },
+        {
+          "id": "a593",
+          "text": "Na rowerze albo pieszo, byle trochę się poruszać."
+        },
+        {
+          "id": "a594",
+          "text": "kawa i seriale"
+        },
+        {
+          "id": "a595",
+          "text": "jestem domatorem, najczęściej gry i filmy"
+        },
+        {
+          "id": "a596",
+          "text": "chodzę na spacery, ostatnio głównie sama. zakładam słuchawki i po prostu idę przed siebie. pomaga mi się wyciszyć po zajęciach."
+        },
+        {
+          "id": "a597",
+          "text": "Góry."
+        },
+        {
+          "id": "a598",
+          "text": "leżę i scrolluję"
+        },
+        {
+          "id": "a599",
+          "text": "Czytam fantastykę i gram w planszówki."
+        },
+        {
+          "id": "a600",
+          "text": "spacery, muzyka, kawa"
+        },
+        {
+          "id": "a601",
+          "text": "Lubie wyjść coś zjeść ze znajomymi."
+        },
+        {
+          "id": "a602",
+          "text": "siłka i jedzenie"
+        },
+        {
+          "id": "a603",
+          "text": "z kotem na kanapie"
+        },
+        {
+          "id": "a604",
+          "text": "Czasem tańczę, czasem po prostu oglądam seriale."
+        },
+        {
+          "id": "a605",
+          "text": "spacery po parku"
+        },
+        {
+          "id": "a606",
+          "text": "Najczęściej gram w gry online z kolegami."
+        },
+        {
+          "id": "a607",
+          "text": "czytam mangę i oglądam anime"
+        },
+        {
+          "id": "a608",
+          "text": "kolacja z przyjaciółmi"
+        },
+        {
+          "id": "a609",
+          "text": "odpoczynek, po uczelni nie mam już siły na wiele"
+        },
+        {
+          "id": "a610",
+          "text": "Bieganie."
+        },
+        {
+          "id": "a611",
+          "text": "robienie zdjęć telefonem"
+        },
+        {
+          "id": "a612",
+          "text": "spotkania ze znajomymi albo domowy wieczór z serialem"
+        },
+        {
+          "id": "a613",
+          "text": "Lubię gotować. Najlepiej kiedy nikt mnie nie pogania i mogę puścić sobie muzykę."
+        },
+        {
+          "id": "a614",
+          "text": "Netflix i coś słodkiego"
+        },
+        {
+          "id": "a615",
+          "text": "chodze na basen raz w tygodniu"
+        },
+        {
+          "id": "a616",
+          "text": "sen 😴"
+        },
+        {
+          "id": "a617",
+          "text": "Rower i długie wycieczki."
+        },
+        {
+          "id": "a618",
+          "text": "rozmowy przy kawie"
+        },
+        {
+          "id": "a619",
+          "text": "muzyka i książka"
+        },
+        {
+          "id": "a620",
+          "text": "Piekę ciasta dla znajomych."
+        },
+        {
+          "id": "a621",
+          "text": "seriale i siedzenie na telefonie"
+        },
+        {
+          "id": "a622",
+          "text": "chodzenie po mieście bez celu"
+        },
+        {
+          "id": "a623",
+          "text": "Najchętniej gram w gry albo spotykam się z przyjaciółmi."
+        },
+        {
+          "id": "a624",
+          "text": "lubię wyjść na piwko po zajęciach"
+        },
+        {
+          "id": "a625",
+          "text": "gram w simsy"
+        },
+        {
+          "id": "a626",
+          "text": "śpię, jem, regeneruję się"
+        },
+        {
+          "id": "a627",
+          "text": "Wolny czas spędzam na świeżym powietrzu, najczęściej na spacerze."
+        },
+        {
+          "id": "a628",
+          "text": "w domu, z kotem i książką"
+        },
+        {
+          "id": "a629",
+          "text": "kino, koncerty, czasem wystawa"
+        },
+        {
+          "id": "a630",
+          "text": "Lubię planszówki i gry karciane."
+        },
+        {
+          "id": "a631",
+          "text": "po zajęciach marzy mi się tylko łóżko"
+        },
+        {
+          "id": "a632",
+          "text": "siłownia i spacery"
+        },
+        {
+          "id": "a633",
+          "text": "muzyka, podcasty"
+        },
+        {
+          "id": "a634",
+          "text": "Ze znajomymi, nawet jeśli tylko siedzimy i gadamy."
+        },
+        {
+          "id": "a635",
+          "text": "chodzę na jogę"
+        },
+        {
+          "id": "a636",
+          "text": "najchętniej nie nastawiam budzika i śpię ile chcę"
+        },
+        {
+          "id": "a637",
+          "text": "Seriale, czasem dobra książka."
+        },
+        {
+          "id": "a638",
+          "text": "gotuję coś z chłopakiem i oglądamy film"
+        },
+        {
+          "id": "a639",
+          "text": "Pies i spacery."
+        },
+        {
+          "id": "a640",
+          "text": "chodzę po kawiarniach albo po prostu odpoczywam w domu"
+        },
+        {
+          "id": "a641",
+          "text": "Lubię oglądać mecze i grać w piłkę."
+        },
+        {
+          "id": "a642",
+          "text": "przy kawie i rozmowie"
+        },
+        {
+          "id": "a643",
+          "text": "wieczór z grą na kompie"
+        },
+        {
+          "id": "a644",
+          "text": "Śpiewam, słucham muzyki i chodzę na koncerty."
+        },
+        {
+          "id": "a645",
+          "text": "spacer z przyjaciółką"
+        },
+        {
+          "id": "a646",
+          "text": "Nie robię nic specjalnego. Trochę czytam, trochę oglądam seriale, czasem wychodzę z domu."
+        },
+        {
+          "id": "a647",
+          "text": "silownia"
+        },
+        {
+          "id": "a648",
+          "text": "kino i coś dobrego do jedzenia"
+        },
+        {
+          "id": "a649",
+          "text": "w weekend odwiedzam rodzinę, a w tygodniu raczej siedzę w mieszkaniu"
+        },
+        {
+          "id": "a650",
+          "text": "Gry planszowe."
+        },
+        {
+          "id": "a651",
+          "text": "od czasu do czasu wyskakuję w góry"
+        },
+        {
+          "id": "a652",
+          "text": "leżę z telefonem"
+        },
+        {
+          "id": "a653",
+          "text": "czytam książki i piję kawę"
+        },
+        {
+          "id": "a654",
+          "text": "Spotkania ze znajomymi, a potem długi sen."
+        },
+        {
+          "id": "a655",
+          "text": "muzyka i granie na gitarze"
+        },
+        {
+          "id": "a656",
+          "text": "Lubię piec i częstować znajomych."
+        },
+        {
+          "id": "a657",
+          "text": "w domu z serialem, bez planów"
+        },
+        {
+          "id": "a658",
+          "text": "rower albo spacer"
+        },
+        {
+          "id": "a659",
+          "text": "kawa, plotki i ciasto"
+        },
+        {
+          "id": "a660",
+          "text": "Głównie gry na komputerze, czasem coś poczytam."
+        },
+        {
+          "id": "a661",
+          "text": "chodzę z psem na spacery i robię mu milion zdjęć"
+        },
+        {
+          "id": "a662",
+          "text": "Bardzo lubię pływać."
+        },
+        {
+          "id": "a663",
+          "text": "śpię"
+        },
+        {
+          "id": "a664",
+          "text": "rozmowy ze znajomymi przez discorda"
+        },
+        {
+          "id": "a665",
+          "text": "Wolę spokojne wieczory w domu, najlepiej z książką."
+        },
+        {
+          "id": "a666",
+          "text": "mecz, piwo i znajomi"
+        },
+        {
+          "id": "a667",
+          "text": "chodzę na taniec i słucham muzyki"
+        },
+        {
+          "id": "a668",
+          "text": "Seriale i filmy."
+        },
+        {
+          "id": "a669",
+          "text": "najbardziej lubię jak mam czas ugotować coś porządnego, a nie jeść byle co między zajęciami. potem siadam z talerzem i włączam serial."
+        },
+        {
+          "id": "a670",
+          "text": "pogaduchy przy kawie"
+        },
+        {
+          "id": "a671",
+          "text": "spacery i robienie zdjęć"
+        },
+        {
+          "id": "a672",
+          "text": "gram w gry albo idę na siłkę"
+        },
+        {
+          "id": "a673",
+          "text": "sen i jedzenie"
+        },
+        {
+          "id": "a674",
+          "text": "Wychodzę ze znajomymi na miasto, a czasem siedzimy u kogoś i gramy w karty."
+        },
+        {
+          "id": "a675",
+          "text": "czytanie romansów"
+        },
+        {
+          "id": "a676",
+          "text": "muzyka, słuchawki, spacer"
+        },
+        {
+          "id": "a677",
+          "text": "Lubię leżeć i nic nie robić."
+        },
+        {
+          "id": "a678",
+          "text": "na rowerze"
+        },
+        {
+          "id": "a679",
+          "text": "Gotowanie, zwłaszcza dla innych."
+        },
+        {
+          "id": "a680",
+          "text": "scrolluję tiktoka i nagle jest noc"
+        },
+        {
+          "id": "a681",
+          "text": "wypad do kina"
+        },
+        {
+          "id": "a682",
+          "text": "Lubię chodzić na koncerty, choć w trakcie sesji raczej nie mam na to czasu."
+        },
+        {
+          "id": "a683",
+          "text": "Śpię albo oglądam YouTube."
+        },
+        {
+          "id": "a684",
+          "text": "spacery ze znajomymi, kawka"
+        },
+        {
+          "id": "a685",
+          "text": "ćwiczę na siłowni"
+        },
+        {
+          "id": "a686",
+          "text": "Książka i herbata."
+        },
+        {
+          "id": "a687",
+          "text": "Lubię grać na konsoli i rozmawiać z przyjaciółmi."
+        },
+        {
+          "id": "a688",
+          "text": "w domu, z serialem i czymś do jedzenia"
+        },
+        {
+          "id": "a689",
+          "text": "chodzenie po lesie z psem"
+        },
+        {
+          "id": "a690",
+          "text": "na mieście z ludźmi"
+        },
+        {
+          "id": "a691",
+          "text": "oglądam anime i czytam mangi"
+        },
+        {
+          "id": "a692",
+          "text": "Lubię gotować i testować przepisy z internetu."
+        },
+        {
+          "id": "a693",
+          "text": "spacery po parku, najlepiej rano"
+        },
+        {
+          "id": "a694",
+          "text": "muzyka i odpoczynek"
+        },
+        {
+          "id": "a695",
+          "text": "Najchętniej wyjeżdżam gdzieś z przyjaciółmi, nawet na jeden dzień."
+        },
+        {
+          "id": "a696",
+          "text": "gry, dużo gier"
+        },
+        {
+          "id": "a697",
+          "text": "czasem tylko siedzę w łóżku i patrzę w sufit"
+        },
+        {
+          "id": "a698",
+          "text": "planszówki albo karty"
+        },
+        {
+          "id": "a699",
+          "text": "Bieganie, zwłaszcza wieczorem."
+        },
+        {
+          "id": "a700",
+          "text": "pieczenie ciast"
+        },
+        {
+          "id": "a701",
+          "text": "Czytam książki i oglądam filmy."
+        },
+        {
+          "id": "a702",
+          "text": "chodzę do kawiarni i plotkuję ze znajomymi"
+        },
+        {
+          "id": "a703",
+          "text": "rowerem nad rzekę"
+        },
+        {
+          "id": "a704",
+          "text": "Śpię, potem jem, a potem pewnie znowu śpię."
+        },
+        {
+          "id": "a705",
+          "text": "lubię sobie pograć na gitarze"
+        },
+        {
+          "id": "a706",
+          "text": "W weekendy spotykam się z rodziną albo przyjaciółmi."
+        },
+        {
+          "id": "a707",
+          "text": "fitness i spacery"
+        },
+        {
+          "id": "a708",
+          "text": "Wolny czas najczęściej spędzam w domu. Czasem zapraszam znajomych i gramy w planszówki. Lubię, kiedy nikt się nie spieszy."
+        },
+        {
+          "id": "a709",
+          "text": "seriale i drzemki"
+        },
+        {
+          "id": "a710",
+          "text": "spacer z psem 🐕"
+        },
+        {
+          "id": "a711",
+          "text": "wyjście na kawę"
+        },
+        {
+          "id": "a712",
+          "text": "siedzę ze słuchawkami i słucham muzyki"
+        },
+        {
+          "id": "a713",
+          "text": "Granie ze znajomymi przez internet."
+        },
+        {
+          "id": "a714",
+          "text": "rower, spacer, czasem góry"
+        },
+        {
+          "id": "a715",
+          "text": "oglądam filmy z dziewczyną"
+        },
+        {
+          "id": "a716",
+          "text": "Czytam, głównie fantastykę."
+        },
+        {
+          "id": "a717",
+          "text": "silownia i basen"
+        },
+        {
+          "id": "a718",
+          "text": "czas wolny = sen"
+        },
+        {
+          "id": "a719",
+          "text": "spotkania z przyjaciółmi"
+        },
+        {
+          "id": "a720",
+          "text": "Najczęściej gotuję, a później oglądam jakiś serial."
+        },
+        {
+          "id": "a721",
+          "text": "kawiarnie i długie rozmowy"
+        },
+        {
+          "id": "a722",
+          "text": "odpoczynek w łóżku"
+        },
+        {
+          "id": "a723",
+          "text": "muzyka na słuchawkach i spacer"
+        },
+        {
+          "id": "a724",
+          "text": "piłka nożna"
+        },
+        {
+          "id": "a725",
+          "text": "W domu z kotem i książką."
+        },
+        {
+          "id": "a726",
+          "text": "gry planszowe, najlepiej w większej grupie"
+        },
+        {
+          "id": "a727",
+          "text": "jak mam czas to lubię poleżeć i nic nie musieć"
+        },
+        {
+          "id": "a728",
+          "text": "chodzę na koncerty i słucham muzyki"
+        },
+        {
+          "id": "a729",
+          "text": "czytam książki, szczególnie kryminały"
+        },
+        {
+          "id": "a730",
+          "text": "Spędzam czas z rodziną i znajomymi."
+        },
+        {
+          "id": "a731",
+          "text": "spacery po mieście, czasem jakieś zdjęcia"
+        },
+        {
+          "id": "a732",
+          "text": "oglądam seriale, gram, śpię"
+        },
+        {
+          "id": "a733",
+          "text": "Rysuję i maluję."
+        },
+        {
+          "id": "a734",
+          "text": "piwko ze znajomymi po zajęciach"
+        },
+        {
+          "id": "a735",
+          "text": "gotowanie albo zamawianie jedzenia :D"
+        },
+        {
+          "id": "a736",
+          "text": "Lubię siedzieć w kawiarni z książką."
+        },
+        {
+          "id": "a737",
+          "text": "sport, zwłaszcza siłownia"
+        },
+        {
+          "id": "a738",
+          "text": "czasami po prostu scrolluję i nie wiem kiedy mija wieczór"
+        },
+        {
+          "id": "a739",
+          "text": "Pływanie."
+        },
+        {
+          "id": "a740",
+          "text": "wyjścia na miasto ze znajomymi"
+        },
+        {
+          "id": "a741",
+          "text": "pograć na kompie i pogadać na dc"
+        },
+        {
+          "id": "a742",
+          "text": "spokojny wieczór w domu"
+        },
+        {
+          "id": "a743",
+          "text": "Lubię wycieczki za miasto, nawet takie na kilka godzin."
+        },
+        {
+          "id": "a744",
+          "text": "herbata, koc i film"
+        },
+        {
+          "id": "a745",
+          "text": "chodzę do kina"
+        },
+        {
+          "id": "a746",
+          "text": "z psem na spacer i potem spanie"
+        },
+        {
+          "id": "a747",
+          "text": "Czytam, słucham podcastów albo idę na spacer."
+        },
+        {
+          "id": "a748",
+          "text": "pieczenie, ostatnio głównie ciasteczka"
+        },
+        {
+          "id": "a749",
+          "text": "siłka i później jedzenie"
+        },
+        {
+          "id": "a750",
+          "text": "Raczej w domu: książka, kot, kawa."
+        },
+        {
+          "id": "a751",
+          "text": "spotkania z przyjaciółką i dłuuuugie rozmowy"
+        },
+        {
+          "id": "a752",
+          "text": "jeżdżę na rowerze"
+        },
+        {
+          "id": "a753",
+          "text": "oglądam seriale"
+        },
+        {
+          "id": "a754",
+          "text": "wychodzę na spacer żeby odpocząć od ekranu"
+        },
+        {
+          "id": "a755",
+          "text": "Gram w siatkówkę i spotykam się ze znajomymi."
+        },
+        {
+          "id": "a756",
+          "text": "spanie i seriale"
+        },
+        {
+          "id": "a757",
+          "text": "Lubię słuchać muzyki i leżeć na łóżku."
+        },
+        {
+          "id": "a758",
+          "text": "czasem piwo na mieście, czasem planszówki u znajomych"
+        },
+        {
+          "id": "a759",
+          "text": "Czytanie."
+        },
+        {
+          "id": "a760",
+          "text": "Szczerze? Najczęściej odpoczywam po pracy i uczelni. Włączam coś lekkiego i zasypiam na kanapie. W weekend próbuję spotkać się z kimś bliskim."
+        },
+        {
+          "id": "a761",
+          "text": "rysowanie, muzyka"
+        },
+        {
+          "id": "a762",
+          "text": "lubię długie spacery bez planu"
+        },
+        {
+          "id": "a763",
+          "text": "gram na konsoli"
+        },
+        {
+          "id": "a764",
+          "text": "gotowanie i jedzenie z przyjaciółmi"
+        },
+        {
+          "id": "a765",
+          "text": "na basenie albo na rowerze"
+        },
+        {
+          "id": "a766",
+          "text": "śpię kiedy tylko mogę"
+        },
+        {
+          "id": "a767",
+          "text": "Chodzę po górach, a gdy nie ma czasu to chociaż do parku."
+        },
+        {
+          "id": "a768",
+          "text": "netflix i coś słodkiego"
+        },
+        {
+          "id": "a769",
+          "text": "kawa z koleżankami"
+        },
+        {
+          "id": "a770",
+          "text": "Najchętniej spędzam czas z moim psem."
+        },
+        {
+          "id": "a771",
+          "text": "muzyka, książki, filmy"
+        },
+        {
+          "id": "a772",
+          "text": "spotkania ze znajomymi i dużo śmiechu"
+        },
+        {
+          "id": "a773",
+          "text": "czasem zostaję w domu cały weekend i mi to nie przeszkadza"
+        },
+        {
+          "id": "a774",
+          "text": "siłownia"
+        },
+        {
+          "id": "a775",
+          "text": "spacery z podcastem"
+        },
+        {
+          "id": "a776",
+          "text": "Najczęściej gram w gry komputerowe lub oglądam streamy."
+        },
+        {
+          "id": "a777",
+          "text": "chodzę na taniec"
+        },
+        {
+          "id": "a778",
+          "text": "koc, herbatka, książka"
+        },
+        {
+          "id": "a779",
+          "text": "Lubię gotować, tylko nie lubię potem zmywać."
+        },
+        {
+          "id": "a780",
+          "text": "Wychodzę pobiegać albo jeżdżę rowerem."
+        },
+        {
+          "id": "a781",
+          "text": "piwko i planszówki"
+        },
+        {
+          "id": "a782",
+          "text": "oglądanie głupich filmików"
+        },
+        {
+          "id": "a783",
+          "text": "zwiedzam nowe miejsca, nawet we własnym mieście"
+        },
+        {
+          "id": "a784",
+          "text": "Leżę i odpoczywam."
+        },
+        {
+          "id": "a785",
+          "text": "spacer po uczelni, potem obiad i serial"
+        },
+        {
+          "id": "a786",
+          "text": "lubię posiedzieć z przyjaciółmi przy kawie"
+        },
+        {
+          "id": "a787",
+          "text": "Kino i koncerty."
+        },
+        {
+          "id": "a788",
+          "text": "gram na gitarze i słucham muzyki"
+        },
+        {
+          "id": "a789",
+          "text": "śpię, zwłaszcza po nocnych naukach"
+        },
+        {
+          "id": "a790",
+          "text": "czytam albo gram, zależy od humoru"
+        },
+        {
+          "id": "a791",
+          "text": "Lubię spędzać czas z bliskimi, nawet jeśli nic konkretnego nie robimy."
+        },
+        {
+          "id": "a792",
+          "text": "w domu z kotami"
+        },
+        {
+          "id": "a793",
+          "text": "siatka ze znajomymi"
+        },
+        {
+          "id": "a794",
+          "text": "rower i słuchawki"
+        },
+        {
+          "id": "a795",
+          "text": "włączam serial, robię herbatę i odpoczywam"
+        },
+        {
+          "id": "a796",
+          "text": "Wycieczki, spacery, czasem basen."
+        },
+        {
+          "id": "a797",
+          "text": "lubię siedzieć w domu i grać w simsy"
+        },
+        {
+          "id": "a798",
+          "text": "kawiarnia, kawa i książka"
+        },
+        {
+          "id": "a799",
+          "text": "Spotykam się ze znajomymi, gramy w karty albo idziemy na jedzenie."
+        },
+        {
+          "id": "a800",
+          "text": "podcasty i sprzątanie mieszkania"
+        },
+        {
+          "id": "a801",
+          "text": "spacery z psem"
+        },
+        {
+          "id": "a802",
+          "text": "Na siłowni albo w domu przy grze."
+        },
+        {
+          "id": "a803",
+          "text": "muzyka i rysowanie"
+        },
+        {
+          "id": "a804",
+          "text": "spanie, jedzenie, scrollowanie"
+        },
+        {
+          "id": "a805",
+          "text": "Czytam książki. Najczęściej wieczorem, kiedy już wszystko mam z głowy."
+        },
+        {
+          "id": "a806",
+          "text": "chodze po miescie bez celu"
+        },
+        {
+          "id": "a807",
+          "text": "imprezy, koncerty i ludzie"
+        },
+        {
+          "id": "a808",
+          "text": "odpoczynek pod kocem"
+        },
+        {
+          "id": "a809",
+          "text": "Lubię pójść do kina i później pogadać o filmie."
+        },
+        {
+          "id": "a810",
+          "text": "na kawce ze znajomymi"
+        },
+        {
+          "id": "a811",
+          "text": "Gry na komputerze."
+        },
+        {
+          "id": "a812",
+          "text": "chodzę biegać, ale zupełnie amatorsko"
+        },
+        {
+          "id": "a813",
+          "text": "lubię gotować i eksperymentować z przyprawami"
+        },
+        {
+          "id": "a814",
+          "text": "seriale na kanapie"
+        },
+        {
+          "id": "a815",
+          "text": "W weekendy staram się wyjechać gdzieś poza miasto."
+        },
+        {
+          "id": "a816",
+          "text": "z chłopakiem, zwykle spacer albo film"
+        },
+        {
+          "id": "a817",
+          "text": "spanko"
+        },
+        {
+          "id": "a818",
+          "text": "Słucham muzyki albo czytam."
+        },
+        {
+          "id": "a819",
+          "text": "spotkania ze znajomymi, najczęściej u kogoś w domu"
+        },
+        {
+          "id": "a820",
+          "text": "pływanie i siłownia"
+        },
+        {
+          "id": "a821",
+          "text": "nie mam jakiegoś stałego hobby, po prostu lubię spokojne wieczory"
+        },
+        {
+          "id": "a822",
+          "text": "na spacerze z kawą na wynos"
+        },
+        {
+          "id": "a823",
+          "text": "Gram w gry i rozmawiam na discordzie."
+        },
+        {
+          "id": "a824",
+          "text": "Lubię chodzić po lumpeksach."
+        },
+        {
+          "id": "a825",
+          "text": "muzyka i długi prysznic po zajęciach"
+        },
+        {
+          "id": "a826",
+          "text": "planszówki z ekipą"
+        },
+        {
+          "id": "a827",
+          "text": "czasem gram, czasem czytam, czasem nie robię zupełnie nic"
+        },
+        {
+          "id": "a828",
+          "text": "Najchętniej siedzę z kotem i oglądam serial."
+        },
+        {
+          "id": "a829",
+          "text": "rowerem przed siebie"
+        },
+        {
+          "id": "a830",
+          "text": "spotkania z rodziną"
+        },
+        {
+          "id": "a831",
+          "text": "chodzę na koncerty, głównie małe i lokalne"
+        },
+        {
+          "id": "a832",
+          "text": "Śpię lub oglądam filmy."
+        },
+        {
+          "id": "a833",
+          "text": "kawa, książka, spokój"
+        },
+        {
+          "id": "a834",
+          "text": "Gotowanie i pieczenie dla znajomych."
+        },
+        {
+          "id": "a835",
+          "text": "siłownia, a potem obiad"
+        },
+        {
+          "id": "a836",
+          "text": "gry i discord"
+        },
+        {
+          "id": "a837",
+          "text": "Lubię spacerować po parku i słuchać podcastów."
+        },
+        {
+          "id": "a838",
+          "text": "w domu, pod kocem z herbatą"
+        },
+        {
+          "id": "a839",
+          "text": "Oglądam anime albo gram na konsoli."
+        },
+        {
+          "id": "a840",
+          "text": "wyjścia na kawę i spacer"
+        },
+        {
+          "id": "a841",
+          "text": "chodzenie po górach gdy tylko się da"
+        },
+        {
+          "id": "a842",
+          "text": "Siedzę z przyjaciółmi i rozmawiamy o wszystkim."
+        },
+        {
+          "id": "a843",
+          "text": "czytam, ostatnio sporo reportaży"
+        },
+        {
+          "id": "a844",
+          "text": "śpię aż się wyśpię"
+        },
+        {
+          "id": "a845",
+          "text": "kino albo wieczór filmowy w domu"
+        },
+        {
+          "id": "a846",
+          "text": "spacery po lesie z psem"
+        },
+        {
+          "id": "a847",
+          "text": "ćwiczę jogę i słucham muzyki"
+        },
+        {
+          "id": "a848",
+          "text": "wieczorem najchętniej odpalam grę, ale jak ktoś zaproponuje wyjście to też chętnie idę. zależy jak bardzo jestem zmęczony."
+        },
+        {
+          "id": "a849",
+          "text": "Kawa ze znajomymi."
+        },
+        {
+          "id": "a850",
+          "text": "siatkówka i rower"
+        },
+        {
+          "id": "a851",
+          "text": "oglądam seriale, a czasami je tylko włączam i zasypiam"
+        },
+        {
+          "id": "a852",
+          "text": "gotuję i słucham podcastów"
+        },
+        {
+          "id": "a853",
+          "text": "Lubię wycieczki pociągiem i spacery w nowych miejscach."
+        },
+        {
+          "id": "a854",
+          "text": "Siedzę w domu."
+        },
+        {
+          "id": "a855",
+          "text": "film, chipsy, koc"
+        },
+        {
+          "id": "a856",
+          "text": "czytam i rysuję"
+        },
+        {
+          "id": "a857",
+          "text": "spotkania przy planszówkach"
+        },
+        {
+          "id": "a858",
+          "text": "chodzę na siłkę z koleżanką"
+        },
+        {
+          "id": "a859",
+          "text": "muzyka na full i sprzątanie pokoju"
+        },
+        {
+          "id": "a860",
+          "text": "Zależy od dnia. Najczęściej odpoczywam albo spotykam się ze znajomymi."
+        },
+        {
+          "id": "a861",
+          "text": "spacerki, kawka, ploteczki"
+        },
+        {
+          "id": "a862",
+          "text": "Bieganie i basen."
+        },
+        {
+          "id": "a863",
+          "text": "ogladam youtube"
+        },
+        {
+          "id": "a864",
+          "text": "przebywam z moim psem"
+        },
+        {
+          "id": "a865",
+          "text": "Gry online ze znajomymi, zwłaszcza wieczorem."
+        },
+        {
+          "id": "a866",
+          "text": "książki, seriale i sen"
+        },
+        {
+          "id": "a867",
+          "text": "Lubię zwiedzać i próbować nowego jedzenia."
+        },
+        {
+          "id": "a868",
+          "text": "leżę z kotem na kanapie"
+        },
+        {
+          "id": "a869",
+          "text": "wychodzę na piwo lub kawę"
+        },
+        {
+          "id": "a870",
+          "text": "muzyka i rower"
+        },
+        {
+          "id": "a871",
+          "text": "spacery po mieście, najlepiej bez pośpiechu"
+        },
+        {
+          "id": "a872",
+          "text": "Chodzę na taniec albo spotykam się ze znajomymi."
+        },
+        {
+          "id": "a873",
+          "text": "seriale i herbata"
+        },
+        {
+          "id": "a874",
+          "text": "Czytam fantastykę."
+        },
+        {
+          "id": "a875",
+          "text": "chodzę na siłownię, poza tym lubię grać"
+        },
+        {
+          "id": "a876",
+          "text": "najchętniej nic nie planuję i robię co mi przyjdzie do głowy"
+        },
+        {
+          "id": "a877",
+          "text": "W domu, oglądając filmy z chłopakiem."
+        },
+        {
+          "id": "a878",
+          "text": "pizza i planszówki ze znajomymi"
+        },
+        {
+          "id": "a879",
+          "text": "spać"
+        },
+        {
+          "id": "a880",
+          "text": "Lubię piec, szczególnie gdy mogę się z kimś podzielić."
+        },
+        {
+          "id": "a881",
+          "text": "muzyka i spacery z psem"
+        },
+        {
+          "id": "a882",
+          "text": "gram w gry i oglądam mecze"
+        },
+        {
+          "id": "a883",
+          "text": "W weekendy odwiedzam rodziców i odpoczywam."
+        },
+        {
+          "id": "a884",
+          "text": "kawa i ploteczki z przyjaciółką"
+        },
+        {
+          "id": "a885",
+          "text": "spacer albo bieganie"
+        },
+        {
+          "id": "a886",
+          "text": "siedze na telefonie i jem"
+        },
+        {
+          "id": "a887",
+          "text": "Najlepiej w górach albo nad wodą."
+        },
+        {
+          "id": "a888",
+          "text": "Książka, herbata i cisza."
+        },
+        {
+          "id": "a889",
+          "text": "chodzę do kina albo oglądam seriale w domu"
+        },
+        {
+          "id": "a890",
+          "text": "grę w planszówki i siedzenie ze znajomymi"
+        },
+        {
+          "id": "a891",
+          "text": "na rowerze albo spacerze"
+        },
+        {
+          "id": "a892",
+          "text": "lubię gotować sobie dobre śniadania w weekend. potem kawa i książka. jak jest ładnie to wychodzę na miasto albo do parku."
+        },
+        {
+          "id": "a893",
+          "text": "Gry komputerowe."
+        },
+        {
+          "id": "a894",
+          "text": "muzyka, sen i święty spokój"
+        },
+        {
+          "id": "a895",
+          "text": "spacer z koleżanką po zajęciach"
+        },
+        {
+          "id": "a896",
+          "text": "siłownia i basen"
+        },
+        {
+          "id": "a897",
+          "text": "Oglądam seriale i leżę z kotem."
+        },
+        {
+          "id": "a898",
+          "text": "czytam książki, czasem mangę"
+        },
+        {
+          "id": "a899",
+          "text": "spotkania ze znajomymi, jedzenie na mieście"
+        },
+        {
+          "id": "a900",
+          "text": "Wolny czas spędzam głównie na odpoczynku."
+        },
+        {
+          "id": "a901",
+          "text": "chodzenie na koncerty"
+        },
+        {
+          "id": "a902",
+          "text": "rysuję albo gram na gitarze"
+        },
+        {
+          "id": "a903",
+          "text": "spacery i kawa"
+        },
+        {
+          "id": "a904",
+          "text": "Lubię gotować z przyjaciółmi i potem długo siedzieć przy stole."
+        },
+        {
+          "id": "a905",
+          "text": "śpię po zajęciach"
+        },
+        {
+          "id": "a906",
+          "text": "piłka nożna z kolegami"
+        },
+        {
+          "id": "a907",
+          "text": "muzyka i scrollowanie tiktoka"
+        },
+        {
+          "id": "a908",
+          "text": "W domu, z serialem albo dobrą książką."
+        },
+        {
+          "id": "a909",
+          "text": "planszówki"
+        },
+        {
+          "id": "a910",
+          "text": "lubię jeździć rowerem po okolicy"
+        },
+        {
+          "id": "a911",
+          "text": "wyjść na kawę, spacer, cokolwiek byle z dobrym towarzystwem"
+        },
+        {
+          "id": "a912",
+          "text": "Najczęściej gram na komputerze, ale lubię też wyskoczyć na piwo."
+        },
+        {
+          "id": "a913",
+          "text": "spacery z psem i podcasty"
+        },
+        {
+          "id": "a914",
+          "text": "czytanie przed snem"
+        },
+        {
+          "id": "a915",
+          "text": "Siedzę na kanapie i nic nie robię."
+        },
+        {
+          "id": "a916",
+          "text": "kino i kolacja"
+        },
+        {
+          "id": "a917",
+          "text": "Chodzę na siłownię i spotykam się ze znajomymi."
+        },
+        {
+          "id": "a918",
+          "text": "muzyka, dużo muzyki"
+        },
+        {
+          "id": "a919",
+          "text": "czasem po prostu odsypiam cały tydzień"
+        },
+        {
+          "id": "a920",
+          "text": "lubię rysować w szkicowniku"
+        },
+        {
+          "id": "a921",
+          "text": "Kawa z przyjaciółmi."
+        },
+        {
+          "id": "a922",
+          "text": "filmy, seriale i gry"
+        },
+        {
+          "id": "a923",
+          "text": "chodzę na spacery bez celu"
+        },
+        {
+          "id": "a924",
+          "text": "Gotuję coś dobrego, włączam muzykę i odpoczywam."
+        },
+        {
+          "id": "a925",
+          "text": "wycieczki w góry, kiedy mam czas"
+        },
+        {
+          "id": "a926",
+          "text": "odpoczynek w domu z kotem"
+        },
+        {
+          "id": "a927",
+          "text": "spędzam czas z rodziną i psem"
+        },
+        {
+          "id": "a928",
+          "text": "bieganie albo rower"
+        },
+        {
+          "id": "a929",
+          "text": "W weekendy spotykam się ze znajomymi na planszówki."
+        },
+        {
+          "id": "a930",
+          "text": "śpię i oglądam youtube"
+        },
+        {
+          "id": "a931",
+          "text": "kawa i książka w kawiarni"
+        },
+        {
+          "id": "a932",
+          "text": "lubię tańczyć"
+        },
+        {
+          "id": "a933",
+          "text": "Najczęściej leżę z telefonem. Czasem uda mi się wyjść na spacer."
+        },
+        {
+          "id": "a934",
+          "text": "gierki na kompie ze znajomymi"
+        },
+        {
+          "id": "a935",
+          "text": "spacery i słuchanie muzyki"
+        },
+        {
+          "id": "a936",
+          "text": "Gotowanie i pieczenie."
+        },
+        {
+          "id": "a937",
+          "text": "przyjaciółka, kawa i dużo gadania"
+        },
+        {
+          "id": "a938",
+          "text": "na siłowni albo w domu"
+        },
+        {
+          "id": "a939",
+          "text": "czytam fantastykę i chodzę do kina"
+        },
+        {
+          "id": "a940",
+          "text": "seriale pod kocem"
+        },
+        {
+          "id": "a941",
+          "text": "rower, las i cisza"
+        },
+        {
+          "id": "a942",
+          "text": "Zależy, czasami mam ochotę na ludzi, a czasami wolę siedzieć sam."
+        },
+        {
+          "id": "a943",
+          "text": "śpię ile się da po tygodniu zajęć"
+        },
+        {
+          "id": "a944",
+          "text": "lubię odkrywać nowe kawiarnie"
+        },
+        {
+          "id": "a945",
+          "text": "Muzyka i rysowanie."
+        },
+        {
+          "id": "a946",
+          "text": "wychodzę ze znajomymi na piwo"
+        },
+        {
+          "id": "a947",
+          "text": "gram na konsoli, szczególnie wieczorami"
+        },
+        {
+          "id": "a948",
+          "text": "książki i herbatka"
+        },
+        {
+          "id": "a949",
+          "text": "spacery z psem"
+        },
+        {
+          "id": "a950",
+          "text": "Wieczór filmowy ze znajomymi albo samemu."
+        },
+        {
+          "id": "a951",
+          "text": "chodzę na basen"
+        },
+        {
+          "id": "a952",
+          "text": "siedzę w domu i scrolluję"
+        },
+        {
+          "id": "a953",
+          "text": "Najchętniej wyjeżdżam na weekend poza miasto."
+        },
+        {
+          "id": "a954",
+          "text": "planszówki, gry, rozmowy"
+        },
+        {
+          "id": "a955",
+          "text": "siłownia i gotowanie"
+        },
+        {
+          "id": "a956",
+          "text": "Oglądam seriale z moją współlokatorką."
+        },
+        {
+          "id": "a957",
+          "text": "spacer do parku i kawa na wynos"
+        },
+        {
+          "id": "a958",
+          "text": "czytam albo śpię"
+        },
+        {
+          "id": "a959",
+          "text": "Gram w siatkówkę i chodzę na mecze."
+        },
+        {
+          "id": "a960",
+          "text": "lubię siedzieć w kuchni i piec coś słodkiego"
+        },
+        {
+          "id": "a961",
+          "text": "w domu z kotem"
+        },
+        {
+          "id": "a962",
+          "text": "spotkania z przyjaciółmi, nawet zwykłe posiedzenie na ławce jest fajne"
+        },
+        {
+          "id": "a963",
+          "text": "muzyka i długa kąpiel"
+        },
+        {
+          "id": "a964",
+          "text": "Biegam, a jak pada to zostaję z książką w domu."
+        },
+        {
+          "id": "a965",
+          "text": "Netflix i jedzenie."
+        },
+        {
+          "id": "a966",
+          "text": "jeżdżę rowerem albo chodzę po górach"
+        },
+        {
+          "id": "a967",
+          "text": "śpię, serio, to moje ulubione zajęcie"
+        },
+        {
+          "id": "a968",
+          "text": "Gry planszowe z ekipą."
+        },
+        {
+          "id": "a969",
+          "text": "chodzę na koncerty i do kina"
+        },
+        {
+          "id": "a970",
+          "text": "czytam i piję kawę"
+        },
+        {
+          "id": "a971",
+          "text": "siedzę z psem, oglądam filmy albo wychodzimy na spacer"
+        },
+        {
+          "id": "a972",
+          "text": "Lubię spędzać czas sama, najczęściej słucham muzyki i rysuję."
+        },
+        {
+          "id": "a973",
+          "text": "siłka, potem coś zjeść"
+        },
+        {
+          "id": "a974",
+          "text": "wypad ze znajomymi na miasto"
+        },
+        {
+          "id": "a975",
+          "text": "Odpoczywam po zajęciach, zazwyczaj przy serialu."
+        },
+        {
+          "id": "a976",
+          "text": "spacery ze słuchawkami"
+        },
+        {
+          "id": "a977",
+          "text": "kawa i plotki"
+        },
+        {
+          "id": "a978",
+          "text": "lubię pograć na komputerze albo obejrzeć jakiś stream"
+        },
+        {
+          "id": "a979",
+          "text": "gotowanie, szczególnie dla znajomych"
+        },
+        {
+          "id": "a980",
+          "text": "Książki."
+        },
+        {
+          "id": "a981",
+          "text": "podróże, nawet te całkiem niedalekie"
+        },
+        {
+          "id": "a982",
+          "text": "wieczorem oglądam filmy, a w weekendy staram się kogoś spotkać"
+        },
+        {
+          "id": "a983",
+          "text": "na kanapie z psem"
+        },
+        {
+          "id": "a984",
+          "text": "spacer i podcast"
+        },
+        {
+          "id": "a985",
+          "text": "Chodzę na taniec."
+        },
+        {
+          "id": "a986",
+          "text": "śpię, gram, jem"
+        },
+        {
+          "id": "a987",
+          "text": "Wolny czas spędzam z rodziną, znajomymi albo książką."
+        },
+        {
+          "id": "a988",
+          "text": "muzyka i drzemka"
+        },
+        {
+          "id": "a989",
+          "text": "lubię pojechać na rowerze za miasto"
+        },
+        {
+          "id": "a990",
+          "text": "kawiarnie, kino, spacery"
+        },
+        {
+          "id": "a991",
+          "text": "Gry online i rozmowy ze znajomymi."
+        },
+        {
+          "id": "a992",
+          "text": "po prostu odpoczywam, ostatnio niewiele więcej mi się chce"
+        },
+        {
+          "id": "a993",
+          "text": "czytanie i rysowanie"
+        },
+        {
+          "id": "a994",
+          "text": "chodzę na siłownię i lubię gotować"
+        },
+        {
+          "id": "a995",
+          "text": "planszowki i dobre jedzenie"
+        },
+        {
+          "id": "a996",
+          "text": "Najchętniej spaceruję po lesie z psem."
+        },
+        {
+          "id": "a997",
+          "text": "filmy i seriale"
+        },
+        {
+          "id": "a998",
+          "text": "z przyjaciółką na kawie"
+        },
+        {
+          "id": "a999",
+          "text": "biegam, ale bez jakiejś presji"
+        },
+        {
+          "id": "a1000",
+          "text": "lubię zostać w domu, zrobić sobie kolację i obejrzeć coś głupiego. po całym dniu rozmawiania z ludźmi potrzebuję ciszy."
+        }
+      ]
+    }
+  ]
+}
