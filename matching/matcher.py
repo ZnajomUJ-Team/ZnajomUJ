@@ -1,5 +1,8 @@
 from dataclasses import dataclass
 from itertools import combinations
+import rustworkx as rx
+
+SCORE_SCALE = 1000000
 
 @dataclass(frozen=True)
 class Pair:
@@ -47,11 +50,32 @@ def allowed_pairs(participants):
 
 
 def select_pairs(scored_pairs):
-    """Choose pairs so that the sum of their scores is as high as possible.
+    """Choose pairs: first as many participants as possible,
+    then the highest sum of scores.
 
     Returns a list of Pair objects. Each participant appears in at most one pair.
     """
-    raise NotImplementedError
+    graph = rx.PyGraph()
+    node_of = {}  # participant id -> node index in the graph
+    for pair in scored_pairs:
+        for person_id in (pair.a_id, pair.b_id):
+            if person_id not in node_of:
+                node_of[person_id] = graph.add_node(person_id)
+        graph.add_edge(node_of[pair.a_id], node_of[pair.b_id], pair)
+
+    matching = rx.max_weight_matching(
+        graph,
+        max_cardinality=True,
+        weight_fn=lambda pair: int(pair.score * SCORE_SCALE),
+    )
+
+    chosen = []
+    for u, v in matching:
+        pair = graph.get_edge_data(u, v)
+        chosen.append(Pair(a_id=min(pair.a_id, pair.b_id),
+                           b_id=max(pair.a_id, pair.b_id),
+                           score=pair.score))
+    return chosen
 
 
 def match(participants, scorer, scorer_name=None):
