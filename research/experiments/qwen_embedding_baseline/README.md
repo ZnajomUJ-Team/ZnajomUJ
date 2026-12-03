@@ -16,8 +16,7 @@ We wrote 52 expected rankings for synthetic answers. Each ranking starts with on
 | [Informal style](results/informal_style_v1_res.xlsx) | Slang, spelling and different ways to describe an activity | 5/15      | 7/15      | 8/15                 |
 | **Total**                                            |                                                            | **23/52** | **23/52** | **24/52**            |
 
-
-
+With two choices per comparison, random guessing would get 26 out of 52 right on average. The three configurations scored lower than that.
 
 ## What stood out
 
