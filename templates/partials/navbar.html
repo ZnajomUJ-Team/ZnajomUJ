@@ -9,9 +9,9 @@
         <li class="nav-item"><a class="nav-link" href="{% url 'core:home' %}">Strona główna</a></li>
       </ul>
       <ul class="navbar-nav">
-        {# TODO(T13, T15): replace "#" with real login and registration URLs once the accounts app exists #}
+        {# TODO(T15): replace "#" with the real login URL #}
         <li class="nav-item"><a class="nav-link" href="#">Zaloguj się</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Zarejestruj się</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'accounts:register' %}">Zarejestruj się</a></li>
       </ul>
     </div>
   </div>
