@@ -4,10 +4,10 @@ This directory contains experiments on how to score survey answers for participa
 
 ## Getting started
 
-The research environment is separate from the Django app. The current setup uses Python 3.14. Run these commands from the repository root.
+The research environment is separate from the Django app and uses Python 3.13. Run these commands from the repository root.
 
 ```sh
-python3 -m venv research/.venv
+python3.13 -m venv research/.venv
 research/.venv/bin/python -m pip install -r research/requirements.txt
 ```
 
