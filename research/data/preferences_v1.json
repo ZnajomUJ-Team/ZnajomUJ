@@ -1,0 +1,481 @@
+{
+  "dataset_id": "preferences_v1",
+  "description": "pierwsza trochę większa próbka sztucznych pytań i odpowiedzi do testowania jak różne modele radzą sobie z różnymi typami pytań",
+  "notes": {
+    "rule": "Każdy wpis w expected_rankings oznacza oczekiwanie: cosine(anchor, higher) > cosine(anchor, lower)"
+  },
+  "questions": [
+    {
+      "id": "making_plans",
+      "text": "Jak lubisz umawiać się na wspólne wyjście po zajęciach?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Lubię mieć ustalony termin kilka dni wcześniej."
+        },
+        {
+          "id": "a2",
+          "text": "Najlepsze są dla mnie wyjścia z marszu. Ktoś rzuca pomysł i idziemy."
+        },
+        {
+          "id": "a3",
+          "text": "Nie lubię mieć ustalonego terminu kilka dni wcześniej."
+        },
+        {
+          "id": "a4",
+          "text": "Wolę zaklepać sobie konkretny dzień, zanim zapełni mi się kalendarz."
+        },
+        {
+          "id": "a5",
+          "text": "Nie przepadam za spontanicznymi wyjściami. Dajcie mi znać wcześniej."
+        },
+        {
+          "id": "a6",
+          "text": "Napisz do mnie po ostatnim wykładzie, wtedy zdecydujemy, czy gdzieś wyskoczymy."
+        },
+        {
+          "id": "a7",
+          "text": "Na co dzień umawiam się z wyprzedzeniem, ale na kawę mogę wyskoczyć od ręki."
+        },
+        {
+          "id": "a8",
+          "text": "Czasami umawiam się wcześniej, a czasami idę z marszu, jest mi to obojętne."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a4",
+          "lower": "a3",
+          "case": "Zaprzeczenie"
+        },
+        {
+          "anchor": "a1",
+          "higher": "a5",
+          "lower": "a2",
+          "case": "Ta sama preferencja wyrażona przez zaprzeczenie"
+        },
+        {
+          "anchor": "a2",
+          "higher": "a6",
+          "lower": "a4",
+          "case": "Parafraza"
+        }
+      ],
+      "interpretation": "Para a1–a3 różni się tylko negacją. W a5 negacja wspiera preferencję a1. Dla warunkowej a7 i elastycznej a8 nie zakładamy jednej kolejności."
+    },
+    {
+      "id": "group_size",
+      "text": "W jakim gronie najchętniej poznajesz nowe osoby?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Im więcej ludzi na spotkaniu, tym lepiej."
+        },
+        {
+          "id": "a2",
+          "text": "Wolę pogadać z jedną osobą naraz."
+        },
+        {
+          "id": "a3",
+          "text": "Najlepiej w cztery osoby przy jednym stoliku."
+        },
+        {
+          "id": "a4",
+          "text": "Duża ekipa mi odpowiada, zawsze można się do kogoś dosiąść."
+        },
+        {
+          "id": "a5",
+          "text": "We dwoje. Wtedy mogę spokojnie poznać tę drugą osobę."
+        },
+        {
+          "id": "a6",
+          "text": "W dużej ekipie trudno mi się odezwać. Na początek wybieram spotkanie w dwójkę."
+        },
+        {
+          "id": "a7",
+          "text": "Zależy, czy znam już kogoś na miejscu."
+        },
+        {
+          "id": "a8",
+          "text": "Duża grupa? Chętnie, czuję się wtedy swobodnie."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a4",
+          "lower": "a2",
+          "case": "Parafraza"
+        },
+        {
+          "anchor": "a2",
+          "higher": "a5",
+          "lower": "a1",
+          "case": "Parafraza"
+        },
+        {
+          "anchor": "a6",
+          "higher": "a2",
+          "lower": "a8",
+          "case": "Wspólne słowa przy różnych preferencjach"
+        }
+      ],
+      "interpretation": "W a6 i a8 mowa o dużej grupie, ale inny jest wybór osoby odpowiadającej. Cztery osoby (a3) to trzecia możliwość."
+    },
+    {
+      "id": "contact_channel",
+      "text": "Jak najchętniej utrzymujesz kontakt ze znajomymi między spotkaniami?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Wolę zadzwonić i usłyszeć, co słychać."
+        },
+        {
+          "id": "a2",
+          "text": "Najczęściej wysyłam memy. Wystarczy mi, że ktoś zareaguje."
+        },
+        {
+          "id": "a3",
+          "text": "Piszę. Łatwiej mi zebrać myśli w wiadomości."
+        },
+        {
+          "id": "a4",
+          "text": "Zamiast wymieniać wiadomości, wolę pogadać przez telefon."
+        },
+        {
+          "id": "a5",
+          "text": "Nie lubię rozmawiać przez telefon. Najchętniej odpisuję tekstem."
+        },
+        {
+          "id": "a6",
+          "text": "Krótki telefon wieczorem jest dla mnie przyjemniejszy niż stukanie w klawiaturę."
+        },
+        {
+          "id": "a7",
+          "text": "Głosówki. Mogę coś opowiedzieć, a druga osoba odsłucha, kiedy zechce."
+        },
+        {
+          "id": "a8",
+          "text": "Przez telefon raczej piszę, rozmowy głosowe mnie męczą."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a4",
+          "lower": "a5",
+          "case": "Wspólne słowa przy różnych preferencjach"
+        },
+        {
+          "anchor": "a5",
+          "higher": "a8",
+          "lower": "a1",
+          "case": "Parafraza"
+        },
+        {
+          "anchor": "a3",
+          "higher": "a5",
+          "lower": "a6",
+          "case": "Ta sama preferencja wyrażona przez zaprzeczenie"
+        }
+      ],
+      "interpretation": "Telefon może oznaczać urządzenie do pisania albo rozmowę."
+    },
+    {
+      "id": "available_hours",
+      "text": "Kiedy w zwykłym tygodniu masz czas na godzinne spotkanie?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "W dni robocze mogę tylko rano, przed dziesiątą."
+        },
+        {
+          "id": "a2",
+          "text": "Po osiemnastej mam już wolne od poniedziałku do piątku."
+        },
+        {
+          "id": "a3",
+          "text": "W tygodniu mam wolne rano i wieczorem, tylko środek dnia odpada."
+        },
+        {
+          "id": "a4",
+          "text": "Poniedziałek–piątek, wyłącznie po 18. Rano pracuję."
+        },
+        {
+          "id": "a5",
+          "text": "Tylko przed 10 w dni powszednie. Później nie dam rady."
+        },
+        {
+          "id": "a6",
+          "text": "Kończę nocną zmianę o siódmej. W tygodniu jedyne okno mam wtedy od ósmej do dziesiątej."
+        },
+        {
+          "id": "a7",
+          "text": "W sobotę mogę niemal o każdej porze."
+        },
+        {
+          "id": "a8",
+          "text": "Grafik dostaję co tydzień, więc teraz trudno mi powiedzieć."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a5",
+          "lower": "a4",
+          "case": "Godziny dostępności"
+        },
+        {
+          "anchor": "a4",
+          "higher": "a2",
+          "lower": "a1",
+          "case": "Godziny dostępności"
+        },
+        {
+          "anchor": "a6",
+          "higher": "a5",
+          "lower": "a4",
+          "case": "Godziny dostępności"
+        }
+      ],
+      "interpretation": "Porównujemy dostępność. A3 ma część wspólną z obiema porami; dla a8 brakuje informacji."
+    },
+    {
+      "id": "game_night",
+      "text": "Jakie gry najchętniej wybierasz na wieczór ze znajomymi?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Najbardziej lubię gry, w których wszyscy razem próbujemy wygrać."
+        },
+        {
+          "id": "a2",
+          "text": "Dla mnie cała frajda to ograć resztę przy stole."
+        },
+        {
+          "id": "a3",
+          "text": "Nie bawi mnie ściganie się o punkty. Dajcie mi grę ze wspólną misją."
+        },
+        {
+          "id": "a4",
+          "text": "Takie, w których każdy gra na własny wynik. Lubię ten dreszczyk rywalizacji."
+        },
+        {
+          "id": "a5",
+          "text": "W jednej drużynie przeciwko grze, nawet jeśli wszyscy razem przegramy."
+        },
+        {
+          "id": "a6",
+          "text": "Lubię gry, ale akurat tych, w których wszyscy razem próbujemy wygrać, unikam."
+        },
+        {
+          "id": "a7",
+          "text": "Najważniejsze, żeby zasady dało się ogarnąć w pięć minut."
+        },
+        {
+          "id": "a8",
+          "text": "Lubię i grać w jednej drużynie, i rywalizować ze znajomymi. Zwykle zdaję się na wybór gospodarza."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a5",
+          "lower": "a6",
+          "case": "Zaprzeczenie"
+        },
+        {
+          "anchor": "a3",
+          "higher": "a5",
+          "lower": "a4",
+          "case": "Ta sama preferencja wyrażona przez zaprzeczenie"
+        },
+        {
+          "anchor": "a2",
+          "higher": "a4",
+          "lower": "a1",
+          "case": "Parafraza"
+        }
+      ],
+      "interpretation": "Liczy się preferencja dotycząca współpracy lub rywalizacji. A7 mówi o złożoności zasad, co można pogodzić z obydwoma stylami."
+    },
+    {
+      "id": "shared_activity",
+      "text": "Na co najchętniej zaprosisz nowo poznaną osobę w wolne popołudnie?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Chętnie pójdę na wystawę fotografii."
+        },
+        {
+          "id": "a2",
+          "text": "Zabiorę piłkę i pójdziemy porzucać do kosza."
+        },
+        {
+          "id": "a3",
+          "text": "Na zdjęcia do galerii. Lubię razem pooglądać odbitki i pogadać o kadrach."
+        },
+        {
+          "id": "a4",
+          "text": "Na wystawę fotografii akurat nie chcę iść."
+        },
+        {
+          "id": "a5",
+          "text": "Może być koszykówka na boisku obok akademika."
+        },
+        {
+          "id": "a6",
+          "text": "Lody i spacer nad Wisłą."
+        },
+        {
+          "id": "a7",
+          "text": "Fotografia tak, ale wolę razem robić zdjęcia na mieście niż oglądać wystawę."
+        },
+        {
+          "id": "a8",
+          "text": "Nie mam nic przeciwko wystawie fotografii, jeśli druga osoba ją zaproponuje."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a3",
+          "lower": "a4",
+          "case": "Zaprzeczenie"
+        },
+        {
+          "anchor": "a1",
+          "higher": "a3",
+          "lower": "a2",
+          "case": "Różne tematy"
+        },
+        {
+          "anchor": "a2",
+          "higher": "a5",
+          "lower": "a3",
+          "case": "Różne tematy"
+        }
+      ],
+      "interpretation": "Inna propozycja (koszykówka) nie świadczy o niechęci do fotografii. A4 jawnie odrzuca konkretną aktywność. Nie ustalamy, czy a4 ma mieć niższy wynik niż koszykówka. Zgoda na propozycję (a8) jest słabsza niż własna inicjatywa."
+    },
+    {
+      "id": "language_exchange",
+      "text": "Czego szukasz na studenckim spotkaniu językowym?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Szukam kogoś, kto pomoże mi poćwiczyć hiszpański."
+        },
+        {
+          "id": "a2",
+          "text": "Chętnie pomogę komuś poćwiczyć hiszpański. To mój pierwszy język."
+        },
+        {
+          "id": "a3",
+          "text": "Uczę się hiszpańskiego i brakuje mi okazji do mówienia."
+        },
+        {
+          "id": "a4",
+          "text": "Mogę poprowadzić rozmowę po hiszpańsku dla osoby, która się go uczy."
+        },
+        {
+          "id": "a5",
+          "text": "Mój cel to przełamać się i zacząć mówić po francusku."
+        },
+        {
+          "id": "a6",
+          "text": "Uczę hiszpańskiego, ale tym razem przychodzę jako osoba ucząca się francuskiego."
+        },
+        {
+          "id": "a7",
+          "text": "Mogę pomóc z francuskim w zamian za rozmowę po hiszpańsku."
+        },
+        {
+          "id": "a8",
+          "text": "Idę głównie poznać ludzi, język nie ma dla mnie znaczenia."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a3",
+          "lower": "a2",
+          "case": "Rola uczestnika wymiany językowej"
+        },
+        {
+          "anchor": "a2",
+          "higher": "a4",
+          "lower": "a1",
+          "case": "Rola uczestnika wymiany językowej"
+        },
+        {
+          "anchor": "a6",
+          "higher": "a5",
+          "lower": "a4",
+          "case": "Rola uczestnika wymiany językowej"
+        }
+      ],
+      "interpretation": "Ranking dotyczy podobieństwa deklarowanego celu i roli. a1 i a2 mogą być dobrą parą do nauki właśnie dzięki różnym rolom. Ten przykład pozwala oddzielić podobieństwo odpowiedzi od wzajemnej użyteczności."
+    },
+    {
+      "id": "first_meeting",
+      "text": "Gdzie wolisz spotkać się z kimś po raz pierwszy?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Na pierwszy raz wybieram spokojną kawiarnię. Na koncert możemy iść później."
+        },
+        {
+          "id": "a2",
+          "text": "Najpierw koncert, a do spokojnej kawiarni możemy wpaść przy następnym spotkaniu."
+        },
+        {
+          "id": "a3",
+          "text": "Przy stoliku, gdzie można się dobrze usłyszeć. Tak najłatwiej mi zacząć rozmowę."
+        },
+        {
+          "id": "a4",
+          "text": "W klubie z muzyką na żywo. Na pogadanie przy kawie przyjdzie czas."
+        },
+        {
+          "id": "a5",
+          "text": "Kawiarnia czy koncert, dostosuję się."
+        },
+        {
+          "id": "a6",
+          "text": "W cichej kawiarni czuję się skrępowana. Na początek wolę koncert."
+        },
+        {
+          "id": "a7",
+          "text": "Głośny koncert na początek mnie męczy, wolę usiąść przy kawie."
+        },
+        {
+          "id": "a8",
+          "text": "Wybieram miejsce, do którego oboje mamy dobry dojazd."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a3",
+          "lower": "a2",
+          "case": "Preferencja dotycząca pierwszego spotkania"
+        },
+        {
+          "anchor": "a2",
+          "higher": "a4",
+          "lower": "a1",
+          "case": "Preferencja dotycząca pierwszego spotkania"
+        },
+        {
+          "anchor": "a6",
+          "higher": "a4",
+          "lower": "a7",
+          "case": "Preferencja dotycząca pierwszego spotkania"
+        }
+      ],
+      "interpretation": "a1 i a2 wymieniają te same miejsca. Odpowiedź na pytanie zależy od pierwszego spotkania. a8 wnosi kryterium dojazdu, a5 dopuszcza oba miejsca."
+    }
+  ]
+}
