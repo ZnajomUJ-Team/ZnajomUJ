@@ -1,16 +1,16 @@
 /* Site styles, loaded after Bootstrap. */
 
 :root {
-  /* Palette from logo variant 9 (indigo and violet). */
-  --zn-primary: #1E1B4A;
-  --zn-primary-rgb: 30, 27, 74;
-  --zn-primary-dark: #151338;
-  --zn-primary-dark-rgb: 21, 19, 56;
-  --zn-accent: #7B3AEC;        /* violet, 5.2:1 on the page background */
-  --zn-accent-light: #A78BFA;  /* for dark backgrounds, 5.9:1 on indigo */
-  --zn-accent-text: #7B3AEC;   /* for text on light backgrounds */
-  --zn-bg: #F4F2FE;
-  --zn-surface: #E9E6F8;
+  /* Palette: saturated navy and pink. */
+  --zn-primary: #092767;
+  --zn-primary-rgb: 9, 39, 103;
+  --zn-primary-dark: #061C4A;
+  --zn-primary-dark-rgb: 6, 28, 74;
+  --zn-accent: #E06387;        /* pink, 3:1 on the page background (focus outline) */
+  --zn-accent-light: #FF7099;  /* "UJ" and pink buttons with navy text, 5.4:1 on navy */
+  --zn-accent-text: #B24E6B;   /* pink text on light backgrounds, 4.6:1 */
+  --zn-bg: #F4F5F8;
+  --zn-surface: #E6E9F0;
   --zn-text: #1F2330;
 
   --bs-primary: var(--zn-primary);
@@ -36,7 +36,7 @@
   --bs-btn-active-border-color: var(--zn-primary-dark);
   --bs-btn-disabled-bg: var(--zn-primary);
   --bs-btn-disabled-border-color: var(--zn-primary);
-  --bs-btn-focus-shadow-rgb: 30, 27, 74;
+  --bs-btn-focus-shadow-rgb: 9, 39, 103;
 }
 
 /* Touch targets of at least 44 px (mobile first). */
@@ -53,7 +53,7 @@
   align-items: center;
 }
 
-/* Visible keyboard focus: violet on light, light violet on the dark navbar. */
+/* Visible keyboard focus: pink on light, light pink on the dark navbar. */
 :focus-visible {
   outline: 3px solid var(--zn-accent);
   outline-offset: 2px;
