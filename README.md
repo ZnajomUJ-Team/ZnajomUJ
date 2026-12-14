@@ -56,6 +56,8 @@ docker compose exec web python manage.py test
 - Passwords are hashed with Argon2.
 - New accounts are inactive until the e-mail address is confirmed (T14). Superusers are active.
 - `createsuperuser` asks for an e-mail address instead of a username.
+- Registration is available at [http://localhost:8000/konto/rejestracja/](http://localhost:8000/konto/rejestracja/).
+  Only addresses in the domain set in `REGISTRATION_EMAIL_DOMAIN` (`student.uj.edu.pl`) are accepted.
 
 If you ran `migrate` before the custom user model was added, reset your local database once:
 
