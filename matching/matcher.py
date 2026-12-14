@@ -9,7 +9,6 @@ class Pair:
     score: float
 
 ALGORITHM = "max_weight_matching v1"
-DEFAULT_MAX_CANDIDATES = 200
 
 @dataclass(frozen=True)
 class MatchResult:
@@ -47,22 +46,6 @@ def allowed_pairs(participants):
             pairs.append((a.id,b.id))
     return pairs
 
-def limit_candidates(scored_pairs, k):
-    """Keep only the k best-scored candidates of each person.
-
-    A pair is kept if it is among the k best pairs of at least one
-    of its two people. Returns the kept pairs in their original order.
-    """
-    by_person = {}
-    for pair in scored_pairs:
-        by_person.setdefault(pair.a_id, []).append(pair)
-        by_person.setdefault(pair.b_id, []).append(pair)
-    kept = set()
-    for person_pairs in by_person.values():
-        best = sorted(person_pairs, key=lambda p: p.score, reverse=True)[:k]
-        kept.update(best)
-    return [pair for pair in scored_pairs if pair in kept]
-
 
 def select_pairs(scored_pairs):
     """Choose pairs: first as many participants as possible, then the highest sum of scores.
@@ -80,7 +63,7 @@ def select_pairs(scored_pairs):
     return chosen
 
 
-def match(participants, scorer, scorer_name=None, max_candidates=DEFAULT_MAX_CANDIDATES):
+def match(participants, scorer, scorer_name=None):
     """Match participants into pairs.
 
     participants: list of Participant
@@ -88,11 +71,6 @@ def match(participants, scorer, scorer_name=None, max_candidates=DEFAULT_MAX_CAN
         one score per pair, in the same order as pairs.
         It is provided from outside (random scorer in tests, language model later).
     scorer_name: text describing the scorer, e.g. model name and revision
-        max_candidates: number of best candidates kept per person before
-        matching (see limit_candidates), or None for the full graph.
-        The full graph is slow: about 50 minutes for
-        3000 participants even with an instant scorer
-        (experiments/wyniki_pelny_graf.txt), so a limit is the default.
 
     Returns MatchResult with the chosen pairs and the ids of unmatched participants.
     """
@@ -101,11 +79,6 @@ def match(participants, scorer, scorer_name=None, max_candidates=DEFAULT_MAX_CAN
     
     pairs = allowed_pairs(participants)
     scored_pairs = scorer(participants, pairs)
-    if max_candidates is not None:
-        scored_pairs = limit_candidates(scored_pairs, max_candidates)
-        algorithm = f"{ALGORITHM}, top {max_candidates} candidates"
-    else:
-        algorithm = ALGORITHM
     chosen = select_pairs(scored_pairs)
 
     matched_ids = set()
@@ -114,4 +87,4 @@ def match(participants, scorer, scorer_name=None, max_candidates=DEFAULT_MAX_CAN
         matched_ids.add(pair.b_id)
     unmatched = [p.id for p in participants if p.id not in matched_ids]
 
-    return MatchResult(pairs=chosen, unmatched=unmatched, scorer=scorer_name, algorithm=algorithm)
+    return MatchResult(pairs=chosen, unmatched=unmatched, scorer=scorer_name, algorithm=ALGORITHM)
