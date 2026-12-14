@@ -1,8 +1,24 @@
 import time
 
 from matching.generator import generate_participants
-from matching.matcher import allowed_pairs, limit_candidates, select_pairs
+from matching.matcher import allowed_pairs, select_pairs
 from matching.scoring import random_scorer
+
+def limit_candidates(scored_pairs, k):
+    """Keep only the k best-scored candidates of each person.
+
+    A pair is kept if it is among the k best pairs of at least one
+    of its two people. Returns the kept pairs in their original order.
+    """
+    by_person = {}
+    for pair in scored_pairs:
+        by_person.setdefault(pair.a_id, []).append(pair)
+        by_person.setdefault(pair.b_id, []).append(pair)
+    kept = set()
+    for person_pairs in by_person.values():
+        best = sorted(person_pairs, key=lambda p: p.score, reverse=True)[:k]
+        kept.update(best)
+    return [pair for pair in scored_pairs if pair in kept]
 
 QUALITY_SIZE = 1000
 TIME_SIZE = 3000
