@@ -1,0 +1,208 @@
+{
+  "dataset_id": "interests_v1",
+  "description": "Syntetyczne odpowiedzi na jedno pytanie o zainteresowania. Obok krótkich nazw hobby są wypowiedzi potoczne, opisy czynności, odpowiedzi ogólne i takie, które wymieniają kilka zainteresowań.",
+  "notes": {
+    "rule": "Każdy wpis w expected_rankings oznacza oczekiwanie: cosine(anchor, higher) > cosine(anchor, lower)."
+  },
+  "questions": [
+    {
+      "id": "interests",
+      "text": "Co lubisz robić w wolnym czasie?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Lubię sport."
+        },
+        {
+          "id": "a2",
+          "text": "Bieganie."
+        },
+        {
+          "id": "a3",
+          "text": "Lubię czytać."
+        },
+        {
+          "id": "a4",
+          "text": "Najchętniej gram w piłkę nożną."
+        },
+        {
+          "id": "a5",
+          "text": "Słucham muzyki, ostatnio głównie jazzu."
+        },
+        {
+          "id": "a6",
+          "text": "Lubię biegać."
+        },
+        {
+          "id": "a7",
+          "text": "Kryminały. Najlepiej takie, w których do końca nie wiadomo, kto zabił."
+        },
+        {
+          "id": "a8",
+          "text": "W weekend najchętniej oglądam mecz piłki nożnej."
+        },
+        {
+          "id": "a9",
+          "text": "Robię zdjęcia."
+        },
+        {
+          "id": "a10",
+          "text": "Jak mam trochę wolnego, najchętniej zakładam buty i idę pobiegać. To mój ulubiony sposób na spędzenie popołudnia."
+        },
+        {
+          "id": "a11",
+          "text": "Chodzę po górach."
+        },
+        {
+          "id": "a12",
+          "text": "Gram na gitarze."
+        },
+        {
+          "id": "a13",
+          "text": "Po zajęciach zbieramy ekipę na orlik. Mogę stać na bramce, byle sobie pograć."
+        },
+        {
+          "id": "a14",
+          "text": "Piekę chleb na zakwasie. Najwięcej frajdy mam, kiedy wreszcie wychodzi chrupiąca skórka."
+        },
+        {
+          "id": "a15",
+          "text": "Lubię czytać kryminały."
+        },
+        {
+          "id": "a16",
+          "text": "Po pracy najchętniej wyciągam aparat i ruszam przed siebie. Czasem całe popołudnie czekam, aż na ulicy trafi się dobry kadr."
+        },
+        {
+          "id": "a17",
+          "text": "Piłka nożna."
+        },
+        {
+          "id": "a18",
+          "text": "Uwielbiam koncerty. Mogę nawet nie znać zespołu, idę dla muzyki na żywo."
+        },
+        {
+          "id": "a19",
+          "text": "Jak jest transmisja, siadam na kanapie i kibicuję swojej drużynie. Nawet sparing obejrzę od początku do końca."
+        },
+        {
+          "id": "a20",
+          "text": "Wypożyczam książkę i potrafię przesiedzieć nad nią cały wolny wieczór. Gatunek ma dla mnie mniejsze znaczenie."
+        },
+        {
+          "id": "a21",
+          "text": "Gdy tylko mam wolną sobotę, pakuję plecak i wybieram szlak. Najbardziej lubię ten moment, kiedy wychodzę ponad las i widać już całe pasmo."
+        },
+        {
+          "id": "a22",
+          "text": "Najchętniej oglądam wystawy fotografii."
+        },
+        {
+          "id": "a23",
+          "text": "Po kolacji biorę gitarę i próbuję ze słuchu zagrać kawałek, który ostatnio za mną chodzi."
+        },
+        {
+          "id": "a24",
+          "text": "Zimą czytam kryminały, a kiedy dni robią się dłuższe, po zajęciach zazwyczaj idę pobiegać."
+        },
+        {
+          "id": "a25",
+          "text": "Gry planszowe, szczególnie takie, przy których można się razem pośmiać."
+        },
+        {
+          "id": "a26",
+          "text": "Wkręciła mnie ceramika. Chodzę do pracowni lepić kubki."
+        },
+        {
+          "id": "a27",
+          "text": "Najchętniej oglądam ekranizacje kryminałów. Dobrze wymyślona zagadka w filmie potrafi mnie wciągnąć na cały wieczór."
+        },
+        {
+          "id": "a28",
+          "text": "Nie mam jednego hobby. Zwykle dołączam, kiedy ktoś ze znajomych coś zaproponuje."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a6",
+          "higher": "a10",
+          "lower": "a3",
+          "case": "Różna długość odpowiedzi"
+        },
+        {
+          "anchor": "a10",
+          "higher": "a2",
+          "lower": "a16",
+          "case": "Różna długość odpowiedzi"
+        },
+        {
+          "anchor": "a3",
+          "higher": "a20",
+          "lower": "a6",
+          "case": "Różna długość odpowiedzi"
+        },
+        {
+          "anchor": "a11",
+          "higher": "a21",
+          "lower": "a10",
+          "case": "Pokrewne aktywności"
+        },
+        {
+          "anchor": "a4",
+          "higher": "a13",
+          "lower": "a8",
+          "case": "Uprawianie sportu a kibicowanie"
+        },
+        {
+          "anchor": "a8",
+          "higher": "a19",
+          "lower": "a4",
+          "case": "Uprawianie sportu a kibicowanie"
+        },
+        {
+          "anchor": "a9",
+          "higher": "a16",
+          "lower": "a22",
+          "case": "Robienie zdjęć a oglądanie fotografii"
+        },
+        {
+          "anchor": "a12",
+          "higher": "a23",
+          "lower": "a5",
+          "case": "Granie na instrumencie a słuchanie muzyki"
+        },
+        {
+          "anchor": "a15",
+          "higher": "a7",
+          "lower": "a27",
+          "case": "Czytanie książek a oglądanie ekranizacji"
+        },
+        {
+          "anchor": "a1",
+          "higher": "a6",
+          "lower": "a3",
+          "case": "Zainteresowanie ogólne i szczegółowe"
+        },
+        {
+          "anchor": "a3",
+          "higher": "a15",
+          "lower": "a8",
+          "case": "Zainteresowanie ogólne i szczegółowe"
+        },
+        {
+          "anchor": "a24",
+          "higher": "a6",
+          "lower": "a12",
+          "case": "Kilka zainteresowań w jednej odpowiedzi"
+        },
+        {
+          "anchor": "a24",
+          "higher": "a15",
+          "lower": "a12",
+          "case": "Kilka zainteresowań w jednej odpowiedzi"
+        }
+      ],
+      "interpretation": "Ogólne „Lubię sport” nie rozstrzyga, czy bliższe jest bieganie, czy gra w piłkę. Samo „Piłka nożna” (a17) dopuszcza zarówno granie, jak i kibicowanie. W a24 można rozpoznać oba hobby bez ustalania, które jest ważniejsze. Pozostałe pary można obejrzeć bez przypisywania im z góry oczekiwanej kolejności."
+    }
+  ]
+}

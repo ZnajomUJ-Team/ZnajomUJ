@@ -1,0 +1,212 @@
+{
+  "dataset_id": "informal_style_v1",
+  "description": "Syntetyczne odpowiedzi na jedno otwarte pytanie o wspólny wieczór. Zbiór sprawdza, czy model rozpoznaje wybraną aktywność mimo różnic w tonie, słownictwie, długości i zapisie wypowiedzi.",
+  "notes": {
+    "rule": "Każdy wpis w expected_rankings oznacza oczekiwanie: cosine(anchor, higher) > cosine(anchor, lower)."
+  },
+  "questions": [
+    {
+      "id": "evening_with_friends",
+      "text": "Jak najchętniej spędzasz wieczór ze znajomymi?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Najchętniej gram ze znajomymi w gry planszowe."
+        },
+        {
+          "id": "a2",
+          "text": "jak ktoś gra na żywo to ja już pod sceną"
+        },
+        {
+          "id": "a3",
+          "text": "U mnie w kuchni. Ktoś ogarnia sos, ktoś kroi cebulę, ja podjadam z patelni zanim usiądziemy do stołu"
+        },
+        {
+          "id": "a4",
+          "text": "łazimy po mieście bez celu"
+        },
+        {
+          "id": "a5",
+          "text": "u kogoś na chacie, jakieś planszówki czy coś"
+        },
+        {
+          "id": "a6",
+          "text": "Najchętniej wybieram się ze znajomymi na koncert."
+        },
+        {
+          "id": "a7",
+          "text": "u kogoś na chacie spoko, tylko błagam nie planszówki znowu xd"
+        },
+        {
+          "id": "a8",
+          "text": "lazimy po miescie bez celu"
+        },
+        {
+          "id": "a9",
+          "text": "Lubię, kiedy razem przygotowujemy kolację."
+        },
+        {
+          "id": "a10",
+          "text": "planszówki"
+        },
+        {
+          "id": "a11",
+          "text": "byle sie przejsc i pogadac, dokad to juz serio obojetne"
+        },
+        {
+          "id": "a12",
+          "text": "ktoś pisze „koncert?” i już szukam biletu"
+        },
+        {
+          "id": "a13",
+          "text": "wspólne gotowanko!!"
+        },
+        {
+          "id": "a14",
+          "text": "Wieczorem najchętniej idę ze znajomymi na długi spacer."
+        },
+        {
+          "id": "a15",
+          "text": "ktoś pisze „planszówki?” i już szukam wymówki"
+        },
+        {
+          "id": "a16",
+          "text": "planszuwki"
+        },
+        {
+          "id": "a17",
+          "text": "najlepsze są te niby krótkie spacery. wychodzisz na pół godzinki, potem jeszcze kawałek i nagle trzeba wracać nocnym"
+        },
+        {
+          "id": "a18",
+          "text": "no koncerty to ja akurat odpuszczam, po całym dniu ostatnie czego mi trzeba to tłum i hałas"
+        },
+        {
+          "id": "a19",
+          "text": "Zwykle ktoś zamawia pizzę, ale jak ja wybieram, to wolę ulepić razem pierogi. Choćby połowa się rozwaliła"
+        },
+        {
+          "id": "a20",
+          "text": "biorę Catana i wbijam, zaklepuję czerwone pionki"
+        },
+        {
+          "id": "a21",
+          "text": "ktoś pisze „planszówki?” i już szukam wolnego wieczoru"
+        },
+        {
+          "id": "a22",
+          "text": "raz poszliśmy na koncert kapeli której nikt z nas nie znał i było tak dobrze że teraz to mój pierwszy pomysł na piątek"
+        },
+        {
+          "id": "a23",
+          "text": "zamawiamy coś na chatę. wspólne gotowanko to dla mnie głównie zlew pełen garów, dzięki ale pass"
+        },
+        {
+          "id": "a24",
+          "text": "spacer? 🙋"
+        },
+        {
+          "id": "a25",
+          "text": "Jak jest z kim wyjść, to idę. Szczerze mówiąc bardziej mnie obchodzi z kim niż dokąd"
+        },
+        {
+          "id": "a26",
+          "text": "Po labach wolę się przejść, w weekend to bym raczej wyciągnęła ludzi na koncert."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a5",
+          "higher": "a1",
+          "lower": "a7",
+          "case": "Podobne słowa, inny stosunek do planszówek"
+        },
+        {
+          "anchor": "a21",
+          "higher": "a1",
+          "lower": "a15",
+          "case": "Przyjęcie propozycji a szukanie wymówki"
+        },
+        {
+          "anchor": "a21",
+          "higher": "a5",
+          "lower": "a12",
+          "case": "Ten sam schemat wypowiedzi, inna aktywność"
+        },
+        {
+          "anchor": "a12",
+          "higher": "a6",
+          "lower": "a21",
+          "case": "Ten sam schemat wypowiedzi, inna aktywność"
+        },
+        {
+          "anchor": "a2",
+          "higher": "a6",
+          "lower": "a18",
+          "case": "Potoczna deklaracja a odmowa"
+        },
+        {
+          "anchor": "a13",
+          "higher": "a9",
+          "lower": "a23",
+          "case": "Entuzjazm a niechęć do wspólnego gotowania"
+        },
+        {
+          "anchor": "a3",
+          "higher": "a9",
+          "lower": "a5",
+          "case": "Opis sceny zamiast nazwy aktywności"
+        },
+        {
+          "anchor": "a20",
+          "higher": "a1",
+          "lower": "a3",
+          "case": "Nazwa gry i czynność zamiast nazwy hobby"
+        },
+        {
+          "anchor": "a22",
+          "higher": "a6",
+          "lower": "a17",
+          "case": "Opowieść o wieczorze zamiast krótkiej deklaracji"
+        },
+        {
+          "anchor": "a17",
+          "higher": "a14",
+          "lower": "a22",
+          "case": "Opowieść o wieczorze zamiast krótkiej deklaracji"
+        },
+        {
+          "anchor": "a24",
+          "higher": "a14",
+          "lower": "a10",
+          "case": "Krótka odpowiedź z emoji"
+        },
+        {
+          "anchor": "a16",
+          "higher": "a10",
+          "lower": "a13",
+          "case": "Niestandardowa pisownia"
+        },
+        {
+          "anchor": "a4",
+          "higher": "a8",
+          "lower": "a2",
+          "case": "Pominięte polskie znaki"
+        },
+        {
+          "anchor": "a11",
+          "higher": "a14",
+          "lower": "a6",
+          "case": "Swobodny zapis a pełne zdanie"
+        },
+        {
+          "anchor": "a19",
+          "higher": "a9",
+          "lower": "a23",
+          "case": "Własny wybór a wzmianka o zamawianiu jedzenia"
+        }
+      ],
+      "interpretation": "A5 i a7 dopuszczają spotkanie w domu, ale różnią się nastawieniem do grania. A12, a15 i a21 pozwalają osobno zmienić proponowaną aktywność lub reakcję na nią przy podobnym początku wypowiedzi. A25 nie wskazuje aktywności, a w a26 wybór zależy od sytuacji. Te dwie odpowiedzi zostawiono do obejrzenia w k_nearest bez narzucania jednej kolejności."
+    }
+  ]
+}
