@@ -88,7 +88,7 @@ def match(participants, scorer, scorer_name=None, max_candidates=DEFAULT_MAX_CAN
         one score per pair, in the same order as pairs.
         It is provided from outside (random scorer in tests, language model later).
     scorer_name: text describing the scorer, e.g. model name and revision
-    max_candidates: number of best candidates kept per person before
+        max_candidates: number of best candidates kept per person before
         matching (see limit_candidates), or None for the full graph.
         The full graph is slow: about 50 minutes for
         3000 participants even with an instant scorer
