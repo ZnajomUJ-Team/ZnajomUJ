@@ -38,6 +38,19 @@ def shuffle_and_number(pairs, rng):
     return [{"id": f"p{i:03}", **pair} for i, pair in enumerate(pairs, start=1)]
 
 
+def pair_key(pair):
+    ids = sorted((pair["answer_a_id"], pair["answer_b_id"]))
+    return pair["dataset"], pair["question_id"], *ids
+
+
+def agreed_pairs():
+    pairs = []
+    for split in ("calibration", "validation"):
+        source = json.loads((RATINGS / f"{split}.json").read_text(encoding="utf-8"))
+        pairs.extend(source["pairs"])
+    return pairs
+
+
 def example_key(pair):
     return pair["question"], *sorted((pair["answer_a"], pair["answer_b"]))
 

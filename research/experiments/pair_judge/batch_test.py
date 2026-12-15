@@ -1,4 +1,3 @@
-import json
 import random
 from itertools import combinations
 
@@ -14,21 +13,12 @@ BATCH_SIZES = [25, 50, 100]
 SAMPLE_SIZE = 100
 
 
-def pair_key(pair):
-    ids = sorted((pair["answer_a_id"], pair["answer_b_id"]))
-    return pair["dataset"], pair["question_id"], *ids
-
-
 def sample_pairs():
     rng = random.Random(prepare.SEED)
-    excluded = set()
-    for split in ("calibration", "validation"):
-        source = json.loads((prepare.RATINGS / f"{split}.json").read_text(encoding="utf-8"))
-        excluded.update(pair_key(pair) for pair in source["pairs"])
-
+    excluded = {prepare.pair_key(pair) for pair in prepare.agreed_pairs()}
     groups = []
     for group in prepare.pair_groups():
-        groups.append([pair for pair in group if pair_key(pair) not in excluded])
+        groups.append([pair for pair in group if prepare.pair_key(pair) not in excluded])
 
     # Spread the sample evenly across questions, then mix their order.
     rng.shuffle(groups)

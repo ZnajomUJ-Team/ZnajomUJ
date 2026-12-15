@@ -32,6 +32,24 @@ ignores. Each run starts from the first batch and creates a new file such as
 `all_v2_DD-MM-YYYY_HH-MM-SS.json`. After each successful batch, the script saves
 the ratings, answer texts, settings, timing and token usage to that file.
 
+## Sample review
+
+After the initial grades were compared with Sol's ratings and disagreements
+were reviewed, the final grades matched Sol's on **45 of 47 pairs (95.7%)**.
+
+The sample covers 47 pairs drawn uniformly without replacement from the 937
+outside calibration and validation. Sampling uses seed 42 and ignores model
+grades and uncertainty flags.
+
+### Review a run
+
+1. After rating all pairs, run `python3 research/experiments/pair_judge/review.py --prepare FILENAME`
+   with the filename from your run in `results/`.
+2. Open the sample at the path printed by the script. Fill in `grade` and
+   `uncertain` using the [rating guidelines](../../pair_ratings/guidelines.md).
+3. Run `python3 research/experiments/pair_judge/review.py` to compare your grades
+   with the model's ratings.
+
 ## Reproducing the pilot
 
 The default split is `calibration`. Both pilot splits default to

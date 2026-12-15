@@ -1,2 +1,3 @@
-# Raw pair ratings stay local.
+# Raw pair ratings and the review sample stay local.
 /experiments/pair_judge/results/
+/pair_ratings/review/
