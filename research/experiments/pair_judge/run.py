@@ -11,9 +11,9 @@ if __package__:
 else:
     import prepare
 
-# default
 RESULTS_DIR = prepare.HERE / "results"
-MODEL_NAME = "gpt-6.1-terra"
+PILOT_MODEL = "gpt-6.1-terra"
+FULL_MODEL = "gpt-6.1-sol"
 REASONING_EFFORT = "high"
 TIMEOUT_SECONDS = 600
 
@@ -119,6 +119,9 @@ def run_experiment(rubric, pairs, *, split, prompt, batch_size, model, effort, r
         "reasoning_effort": effort,
         "codex_version": version,
     }
+    if split in ("all", "batch_test"):
+        run["seed"] = prepare.SEED
+        run["datasets"] = prepare.DATASETS
     results = {"rubric": rubric, "run": run, "batches": [], "pairs": []}
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     name = f"{split}_{prompt}_{datetime.now():%d-%m-%Y_%H-%M-%S}"
@@ -156,14 +159,14 @@ def run_experiment(rubric, pairs, *, split, prompt, batch_size, model, effort, r
 
 def main():
     parser = prepare.create_parser()
-    parser.description = "Rate all batches in a pilot split using Codex CLI with ChatGPT login."
-    parser.add_argument("--model", default=MODEL_NAME)
+    parser.description = "Rate survey answer pairs using Codex CLI with ChatGPT login."
+    parser.add_argument("--model", help=f"Defaults to {FULL_MODEL} for all and {PILOT_MODEL} for pilot splits")
     parser.add_argument("--effort", choices=["low", "medium", "high", "xhigh"], default=REASONING_EFFORT)
-    args = parser.parse_args()
-    if args.batch_size < 1:
-        parser.error("--batch-size must be positive")
+    args = prepare.parse_args(parser)
+    if args.model is None:
+        args.model = FULL_MODEL if args.split == "all" else PILOT_MODEL
 
-    rubric, pairs = prepare.load_pilot(args.split)
+    rubric, pairs = prepare.load_pairs(args.split)
     run_experiment(rubric, pairs, **vars(args))
 
 

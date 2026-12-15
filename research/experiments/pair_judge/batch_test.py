@@ -3,46 +3,32 @@ import random
 from itertools import combinations
 
 if __package__:
-    from .prepare import RATINGS
+    from . import prepare
     from .run import run_experiment
 else:
-    from prepare import RATINGS
+    import prepare
     from run import run_experiment
 
 
-DATASETS = ["preferences_v1", "interests_v1", "informal_style_v1", "preferences_check_v1"]
 BATCH_SIZES = [25, 50, 100]
 SAMPLE_SIZE = 100
-SEED = 2137
+
+
+def pair_key(pair):
+    ids = sorted((pair["answer_a_id"], pair["answer_b_id"]))
+    return pair["dataset"], pair["question_id"], *ids
 
 
 def sample_pairs():
-    rng = random.Random(SEED)
+    rng = random.Random(prepare.SEED)
     excluded = set()
     for split in ("calibration", "validation"):
-        source = json.loads((RATINGS / f"{split}.json").read_text(encoding="utf-8"))
-        for pair in source["pairs"]:
-            ids = sorted((pair["answer_a_id"], pair["answer_b_id"]))
-            excluded.add((pair["dataset"], pair["question_id"], *ids))
+        source = json.loads((prepare.RATINGS / f"{split}.json").read_text(encoding="utf-8"))
+        excluded.update(pair_key(pair) for pair in source["pairs"])
 
     groups = []
-    for dataset in DATASETS:
-        path = RATINGS.parent / "data" / f"{dataset}.json"
-        for question in json.loads(path.read_text(encoding="utf-8"))["questions"]:
-            pairs = []
-            for a, b in combinations(question["answers"], 2):
-                key = (dataset, question["id"], *sorted((a["id"], b["id"])))
-                if key not in excluded:
-                    pairs.append({
-                        "dataset": dataset,
-                        "question_id": question["id"],
-                        "question": question["text"],
-                        "answer_a_id": a["id"],
-                        "answer_a": a["text"],
-                        "answer_b_id": b["id"],
-                        "answer_b": b["text"],
-                    })
-            groups.append(pairs)
+    for group in prepare.pair_groups():
+        groups.append([pair for pair in group if pair_key(pair) not in excluded])
 
     # Spread the sample evenly across questions, then mix their order.
     rng.shuffle(groups)
@@ -50,8 +36,7 @@ def sample_pairs():
     sample = []
     for i, group in enumerate(groups):
         sample.extend(rng.sample(group, count + (i < extra)))
-    rng.shuffle(sample)
-    return [{"id": f"p{i:03}", **pair} for i, pair in enumerate(sample, start=1)]
+    return prepare.shuffle_and_number(sample, rng)
 
 
 def main():

@@ -1,4 +1,4 @@
-# Pair judge pilot
+# Pair judge
 
 The pilot compared agreement with reference grades and consistency across batch sizes.
 The selected configuration uses **`gpt-6.1-sol` with high reasoning effort, the
@@ -9,9 +9,32 @@ The CLI must be signed in through ChatGPT. Each batch starts a separate session
 and counts toward the account's usage limits. `prepare.py` can preview batches
 locally without Codex.
 
+## Rate all pairs
+
+Run from the repository root.
+
+```sh
+# Preview the first batch locally
+python3 research/experiments/pair_judge/prepare.py --split all --batch 1
+
+# Rate all 987 pairs in 10 calls
+python3 research/experiments/pair_judge/run.py --split all
+```
+
+The full run uses the selected configuration by default. It pairs answers to each
+question once, shuffles all pairs with seed 2137 and assigns IDs in that order.
+The first nine batches contain 100 pairs each and the last contains 87.
+The run scores all pairs from scratch, including the 50 agreed pairs and the
+100 pairs from the batch size test. Pilot grades stay out of the input.
+
+Raw results stay local in `research/experiments/pair_judge/results/`, which Git
+ignores. Each run starts from the first batch and creates a new file such as
+`all_v2_DD-MM-YYYY_HH-MM-SS.json`. After each successful batch, the script saves
+the ratings, answer texts, settings, timing and token usage to that file.
+
 ## Reproducing the pilot
 
-Run the commands below from the repository root. The default settings are
+The default split is `calibration`. Both pilot splits default to
 `--model gpt-6.1-terra --effort high --prompt v2 --batch-size 25`.
 
 ```sh
@@ -82,8 +105,7 @@ All three runs agreed on 95/100 grades. This measures consistency across batch
 sizes. It does not establish how often the grades are correct. A single batch
 of 100 used 59% fewer reported tokens than four batches of 25.
 
-The reference set keeps the grades from the batch of 100 for all five cases
-below. These pairs allow more than one reasonable interpretation. For example,
+The five disagreements below allow more than one reasonable interpretation. For example,
 the theatre answers share an interest but express opposite preferences about
 performing and watching.
 
@@ -94,13 +116,3 @@ performing and watching.
 | p053 | contact_channel | −1 | 0 | 0 |
 | p058 | theatre | −1 | 1 | 1 |
 | p083 | evening_with_friends | 2 | 2 | 1 |
-
-## Saved results
-
-The [100-pair run](results/batch_test_v2_15-12-2026_03-32-24.json)
-supplies the 100 new ratings for the reference set. The original 50 agreed grades
-stay in the calibration and validation files. Other pilot runs are summarized above.
-
-Each run starts from the first batch and writes a new timestamped JSON file in
-[`results/`](results/). After each successful batch, `run.py` saves ratings,
-full answer texts, settings, timing and token usage.
