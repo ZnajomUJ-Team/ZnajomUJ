@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Logowanie – ZnajomUJ{% endblock %}
+
+{% block content %}
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-6">
+      <h1 class="h2 mb-3">Zaloguj się</h1>
+
+      <form method="post" action="{% url 'accounts:login' %}" novalidate>
+        {% csrf_token %}
+        {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+        {% include "accounts/partials/form_fields.html" %}
+        <button type="submit" class="btn btn-primary w-100">Zaloguj się</button>
+      </form>
+
+      <p class="mt-3">Nowe konto trzeba najpierw aktywować linkiem wysłanym na adres e-mail.</p>
+      <p class="mb-0">Nie masz konta? <a href="{% url 'accounts:register' %}">Zarejestruj się</a></p>
+    </div>
+  </div>
+{% endblock %}

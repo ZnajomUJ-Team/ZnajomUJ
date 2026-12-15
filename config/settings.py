@@ -88,6 +88,11 @@ AUTH_USER_MODEL = "accounts.User"
 # Konto można założyć wyłącznie adresem e-mail w tej domenie (RB-01, T13).
 REGISTRATION_EMAIL_DOMAIN = "student.uj.edu.pl"
 
+# Logowanie i wylogowanie (T15).
+LOGIN_URL = "accounts:login"
+LOGIN_REDIRECT_URL = "core:home"
+LOGOUT_REDIRECT_URL = "core:home"
+
 # Hasła haszujemy algorytmem Argon2 (NF-01).
 PASSWORD_HASHERS = [
     "django.contrib.auth.hashers.Argon2PasswordHasher",
