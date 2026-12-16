@@ -15,7 +15,7 @@ SAMPLE_SIZE = 100
 
 def sample_pairs():
     rng = random.Random(prepare.SEED)
-    excluded = {prepare.pair_key(pair) for pair in prepare.agreed_pairs()}
+    excluded = {prepare.pair_key(pair) for pair in prepare.base_pairs()}
     groups = []
     for group in prepare.pair_groups():
         groups.append([pair for pair in group if prepare.pair_key(pair) not in excluded])

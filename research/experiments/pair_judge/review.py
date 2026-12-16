@@ -28,7 +28,7 @@ def load_run(filename):
 
 def create_sample(filename):
     rubric, ratings = load_run(filename)
-    excluded = {prepare.pair_key(pair) for pair in prepare.agreed_pairs()}
+    excluded = {prepare.pair_key(pair) for pair in prepare.base_pairs()}
     pool = sorted(ratings.keys() - excluded)
     selected = random.Random(SEED).sample(pool, SAMPLE_SIZE)
     pairs = []
@@ -95,13 +95,13 @@ def compare():
         return
 
     _, ratings = load_run(sample["source_run"])
-    agreed = {prepare.pair_key(p): p["grade"] for p in prepare.agreed_pairs()}
+    base_grades = {prepare.pair_key(p): p["grade"] for p in prepare.base_pairs()}
     for pair in pairs:
         key = prepare.pair_key(pair)
-        if key in agreed or any(pair[field] != ratings[key][field] for field in FIELDS):
+        if key in base_grades or any(pair[field] != ratings[key][field] for field in FIELDS):
             raise ValueError(f"Unexpected review pair: {pair['id']}")
-    matches = sum(ratings[key]["grade"] == grade for key, grade in agreed.items())
-    print(f"Calibration and validation: {matches}/{len(agreed)}")
+    matches = sum(ratings[key]["grade"] == grade for key, grade in base_grades.items())
+    print(f"Calibration and validation: {matches}/{len(base_grades)}")
     print("\nRandom sample")
     report(pairs, ratings)
 

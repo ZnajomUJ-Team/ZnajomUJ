@@ -25,4 +25,4 @@ Compare each person’s stated preferences in the context of the question. Frien
 
 **Negation.** Check what the person rejects. “I don’t like studying in silence. Let’s talk through the material” and “I prefer talking while studying” earn 2.
 
-**Uncertainty.** Set `uncertain: true` when another grade is plausible, even after agreement. Use `grade: null` for a missing grade.
+**Uncertainty.** Set `uncertain: true` when more than one grade seems reasonable. Use `grade: null` for a missing grade.

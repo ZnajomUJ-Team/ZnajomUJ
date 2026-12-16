@@ -43,7 +43,7 @@ def pair_key(pair):
     return pair["dataset"], pair["question_id"], *ids
 
 
-def agreed_pairs():
+def base_pairs():
     pairs = []
     for split in ("calibration", "validation"):
         source = json.loads((RATINGS / f"{split}.json").read_text(encoding="utf-8"))

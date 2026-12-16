@@ -24,8 +24,8 @@ python3 research/experiments/pair_judge/run.py --split all
 The full run uses the selected configuration by default. It pairs answers to each
 question once, shuffles all pairs with seed 2137 and assigns IDs in that order.
 The first nine batches contain 100 pairs each and the last contains 87.
-The run scores all pairs from scratch, including the 50 agreed pairs and the
-100 pairs from the batch size test. Pilot grades stay out of the input.
+The run scores all pairs from scratch, including the 50 pairs with base ratings
+and the 100 pairs from the batch size test. Pilot grades stay out of the input.
 
 Raw results stay local in `research/experiments/pair_judge/results/`, which Git
 ignores. Each run starts from the first batch and creates a new file such as
@@ -119,7 +119,7 @@ question, excluding all 50 calibration and validation pairs.
 | 50 | 2 | 37,266 | 90.5 s |
 | 100 | 1 | 25,194 | 89.7 s |
 
-All three runs agreed on 95/100 grades. This measures consistency across batch
+All three runs produced identical grades for 95 of 100 pairs. This measures consistency across batch
 sizes. It does not establish how often the grades are correct. A single batch
 of 100 used 59% fewer reported tokens than four batches of 25.
 
