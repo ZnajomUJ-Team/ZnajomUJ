@@ -4,8 +4,8 @@ from django.db import IntegrityError
 from django.test import TestCase, override_settings
 from django.urls import reverse
 
-from .forms import RegistrationForm
-from .models import User
+from accounts.forms import RegistrationForm
+from accounts.models import User
 
 PASSWORD = "Bezpieczne-haslo-123"
 

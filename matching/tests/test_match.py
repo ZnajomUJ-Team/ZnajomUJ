@@ -1,7 +1,7 @@
 from matching.generator import generate_participants
 from matching.matcher import ALGORITHM, is_allowed, match
 from matching.scoring import random_scorer
-from tests.test_filter import person
+from .test_filter import person
 
 
 def test_every_participant_exactly_once():
