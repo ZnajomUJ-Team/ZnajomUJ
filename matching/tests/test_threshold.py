@@ -1,5 +1,5 @@
 from matching.matcher import Pair, match
-from tests.test_filter import person
+from .test_filter import person
 
 
 def fixed_scorer(scores, default=0.1):
