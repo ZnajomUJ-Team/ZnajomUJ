@@ -1,6 +1,6 @@
 from django import forms
 from django.conf import settings
-from django.contrib.auth.forms import BaseUserCreationForm
+from django.contrib.auth.forms import AuthenticationForm, BaseUserCreationForm
 
 from .models import User, normalize_email
 
@@ -48,3 +48,22 @@ class RegistrationForm(BaseUserCreationForm):
         if commit:
             user.save()
         return user
+
+
+class LoginForm(AuthenticationForm):
+    """Logowanie adresem e-mail i hasłem (US-03).
+
+    Pole nadal nazywa się "username", bo tego oczekuje Django; trafia do niego adres e-mail.
+    """
+
+    username = forms.EmailField(
+        label="Adres e-mail",
+        widget=forms.EmailInput(attrs={"autofocus": True, "autocomplete": "email"}),
+    )
+
+    error_messages = {
+        # Ten sam komunikat dla złego hasła, nieistniejącego i nieaktywnego konta,
+        # żeby nie zdradzać, czy dany adres jest zarejestrowany.
+        "invalid_login": "Nieprawidłowy adres e-mail lub hasło.",
+        "inactive": "Nieprawidłowy adres e-mail lub hasło.",
+    }
