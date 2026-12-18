@@ -1,0 +1,80 @@
+{
+  "dataset": "preferences_check_v1",
+  "rubric": "v2",
+  "model": "gpt-6.1-sol",
+  "prompt": "v2",
+  "questions": {
+    "outing_order": [
+      {"a": "a1", "b": "a2", "grade": -1},
+      {"a": "a1", "b": "a3", "grade": 2},
+      {"a": "a1", "b": "a4", "grade": -1},
+      {"a": "a1", "b": "a5", "grade": 2},
+      {"a": "a2", "b": "a3", "grade": -1},
+      {"a": "a2", "b": "a4", "grade": 2, "source": "base"},
+      {"a": "a2", "b": "a5", "grade": -1},
+      {"a": "a3", "b": "a4", "grade": -1},
+      {"a": "a3", "b": "a5", "grade": 2, "source": "base"},
+      {"a": "a4", "b": "a5", "grade": -1}
+    ],
+    "friendship_advice": [
+      {"a": "a1", "b": "a2", "grade": -1, "source": "base"},
+      {"a": "a1", "b": "a3", "grade": 2},
+      {"a": "a1", "b": "a4", "grade": -1},
+      {"a": "a1", "b": "a5", "grade": 2},
+      {"a": "a2", "b": "a3", "grade": -1},
+      {"a": "a2", "b": "a4", "grade": 2},
+      {"a": "a2", "b": "a5", "grade": -1},
+      {"a": "a3", "b": "a4", "grade": -1, "source": "base"},
+      {"a": "a3", "b": "a5", "grade": 2},
+      {"a": "a4", "b": "a5", "grade": -1, "source": "review"}
+    ],
+    "theatre": [
+      {"a": "a1", "b": "a2", "grade": 1},
+      {"a": "a1", "b": "a3", "grade": 2, "source": "base"},
+      {"a": "a1", "b": "a4", "grade": 1},
+      {"a": "a1", "b": "a5", "grade": 2},
+      {"a": "a2", "b": "a3", "grade": 1},
+      {"a": "a2", "b": "a4", "grade": 2, "source": "base"},
+      {"a": "a2", "b": "a5", "grade": -1},
+      {"a": "a3", "b": "a4", "grade": -1, "uncertain": true},
+      {"a": "a3", "b": "a5", "grade": 2},
+      {"a": "a4", "b": "a5", "grade": 1}
+    ],
+    "repair_club": [
+      {"a": "a1", "b": "a2", "grade": 0, "source": "base", "tag": "different_role"},
+      {"a": "a1", "b": "a3", "grade": 2},
+      {"a": "a1", "b": "a4", "grade": 0, "source": "review", "uncertain": true, "tag": "different_role"},
+      {"a": "a1", "b": "a5", "grade": 2},
+      {"a": "a2", "b": "a3", "grade": 0, "tag": "different_role"},
+      {"a": "a2", "b": "a4", "grade": 2},
+      {"a": "a2", "b": "a5", "grade": 0, "tag": "different_role"},
+      {"a": "a3", "b": "a4", "grade": 0, "source": "base", "tag": "different_role"},
+      {"a": "a3", "b": "a5", "grade": 2},
+      {"a": "a4", "b": "a5", "grade": 0, "tag": "different_role"}
+    ],
+    "karaoke": [
+      {"a": "a1", "b": "a2", "grade": -1},
+      {"a": "a1", "b": "a3", "grade": 2},
+      {"a": "a1", "b": "a4", "grade": -1, "source": "base"},
+      {"a": "a1", "b": "a5", "grade": 2},
+      {"a": "a2", "b": "a3", "grade": -1, "source": "base"},
+      {"a": "a2", "b": "a4", "grade": 2},
+      {"a": "a2", "b": "a5", "grade": -1},
+      {"a": "a3", "b": "a4", "grade": -1},
+      {"a": "a3", "b": "a5", "grade": 2},
+      {"a": "a4", "b": "a5", "grade": -1}
+    ],
+    "quiet_study": [
+      {"a": "a1", "b": "a2", "grade": -1},
+      {"a": "a1", "b": "a3", "grade": 2, "source": "base"},
+      {"a": "a1", "b": "a4", "grade": -1},
+      {"a": "a1", "b": "a5", "grade": 2},
+      {"a": "a2", "b": "a3", "grade": -1},
+      {"a": "a2", "b": "a4", "grade": 2, "source": "base"},
+      {"a": "a2", "b": "a5", "grade": -1},
+      {"a": "a3", "b": "a4", "grade": -1, "source": "review"},
+      {"a": "a3", "b": "a5", "grade": 2},
+      {"a": "a4", "b": "a5", "grade": -1}
+    ]
+  }
+}

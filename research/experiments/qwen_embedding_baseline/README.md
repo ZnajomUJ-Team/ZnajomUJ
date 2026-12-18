@@ -1,13 +1,12 @@
 # Qwen3-Embedding baseline
 
-Can we use the similarity between two Polish survey answers to tell whether two people want the same thing? In our first test, all three Qwen models ranked a hiking answer closest to a version of the same sentence with “nie” added. We built three small datasets to see when this happens and what the models get right. [First test results](results/batch_size_8.xlsx)
+In the [first test](results/batch_size_8.xlsx), all three Qwen models ranked a hiking answer closest to the same sentence with “nie” added. The baseline experiment tested how often the models ranked a shared preference above similar wording across three synthetic datasets in Polish.
 
-## How we tested it
+## Method
 
-Each model encoded the answer text alone, with an empty prompt. We normalized the embeddings and calculated cosine similarity for every pair of answers to the same question. We used batch size 8. The 0.6B and 4B models used their default precision. The 8B model used INT8 quantization except for the `gate_proj`, `up_proj` and `down_proj` projections in each block.
+Each model encoded the answer text alone, with an empty prompt and a batch size of 8. The script normalized the embeddings and calculated cosine similarity for every pair of answers to the same question. The 0.6B and 4B models used their default precision. The 8B model used INT8 quantization except for the `gate_proj`, `up_proj` and `down_proj` projections in each block.
 
-We wrote 52 expected rankings for synthetic answers. Each ranking starts with one answer and two alternatives. It counts as correct if the model gives a higher score to the alternative we expect to be closer. Other answers to the question can still score above both.
-
+The three datasets contain 52 expected rankings. Each compares one answer with two alternatives. A ranking counts as correct when the alternative marked as closer scores higher than the other. Other answers to the question can still score above both.
 
 | Dataset                                              | What it tests                                              | 0.6B      | 4B        | 8B (mixed precision) |
 | ---------------------------------------------------- | ---------------------------------------------------------- | --------- | --------- | -------------------- |
@@ -24,7 +23,7 @@ With two choices per comparison, random guessing would get 26 out of 52 right on
 - **Short answers sometimes clustered across topics.** For “spacer? 🙋”, the three nearest answers for 8B were “planszuwki”, “planszówki” and “wspólne gotowanko!!”. All three models ranked “planszówki” above a full sentence about going for a walk. Length may play a part, but this example also changes the wording and style. In another case, all three correctly linked a long story about a walk to a shorter answer about walking.
 - **The models could pick up more than one interest.** One person wrote about reading crime novels in winter and going running when the days get longer. All three models ranked both reading crime novels and running above playing guitar. All three also ranked “łazimy po mieście bez celu” closer to the same phrase without Polish characters than to an answer about live music.
 
-These results give us a baseline for comparing answers. A high score alone is weak evidence that two people would choose the same activity. A good match can also have different goals. Someone who wants to practise Spanish might be well matched with someone offering to teach it. Our rankings measure the preferences we specified. We have no feedback from actual pairs in this experiment.
+A high score alone is weak evidence that two people would choose the same activity. The rankings measure similarity of stated preferences and roles. People with complementary goals may also be a good match. For example, someone who wants to practise Spanish might benefit from meeting someone offering to teach it. The experiment included no feedback from actual participants.
 
 Next, we want to try adding the survey question, a short instruction, and then both, keeping the model and rankings fixed. After that we can test a reranker that reads both answers together.
 
