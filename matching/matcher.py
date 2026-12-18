@@ -18,6 +18,7 @@ class MatchResult:
     unmatched: list[int]
     scorer: str
     algorithm: str
+    min_score: float | None
 
 def is_allowed(a, b):
     """Return True if a and b meet each other's hard criteria."""
@@ -78,7 +79,7 @@ def select_pairs(scored_pairs):
     return chosen
 
 
-def match(participants, scorer, scorer_name=None):
+def match(participants, scorer, scorer_name=None, min_score=None):
     """Match participants into pairs.
 
     participants: list of Participant
@@ -87,6 +88,7 @@ def match(participants, scorer, scorer_name=None):
         that passed the hard filter.
         It is provided from outside (random scorer in tests, language model later).
     scorer_name: text describing the scorer, e.g. model name and revision
+        min_score: pairs with a lower score are not created, or None for no threshold
 
     Returns MatchResult with the chosen pairs, the ids of unmatched participants
     and the names of the scorer and the algorithm used.
@@ -96,6 +98,8 @@ def match(participants, scorer, scorer_name=None):
     
     pairs = allowed_pairs(participants)
     scored_pairs = scorer(participants, pairs)
+    if min_score is not None:
+        scored_pairs = [pair for pair in scored_pairs if pair.score >= min_score]
     chosen = select_pairs(scored_pairs)
 
     matched_ids = set()
@@ -104,4 +108,4 @@ def match(participants, scorer, scorer_name=None):
         matched_ids.add(pair.b_id)
     unmatched = [p.id for p in participants if p.id not in matched_ids]
 
-    return MatchResult(pairs=chosen, unmatched=unmatched, scorer=scorer_name, algorithm=ALGORITHM)
+    return MatchResult(pairs=chosen, unmatched=unmatched, scorer=scorer_name, algorithm=ALGORITHM, min_score=min_score)
