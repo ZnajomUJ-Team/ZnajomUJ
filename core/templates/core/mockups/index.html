@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Makiety ekranów – ZnajomUJ{% endblock %}
+
+{% block content %}
+  {% include "core/mockups/_bar.html" %}
+  <h1 class="h2 mb-3">Makiety ekranów uczestnika</h1>
+  <p>Statyczne strony z przykładowymi danymi. Służą do uzgodnienia wyglądu, zanim będą gotowe modele i zapis danych.</p>
+  <ul class="list-group mb-3">
+    {% for screen in mockup_screens %}
+      <li class="list-group-item d-flex justify-content-between align-items-center">
+        <a href="{% url screen.name %}">{{ screen.label }}</a>
+        <span class="badge zn-badge">{{ screen.task }}</span>
+      </li>
+    {% endfor %}
+    <li class="list-group-item d-flex justify-content-between align-items-center">
+      <a href="{% url 'core:mockup_questionnaire_closed' %}">Kwestionariusz: pytanie zamknięte</a>
+      <span class="badge zn-badge">T32</span>
+    </li>
+  </ul>
+{% endblock %}

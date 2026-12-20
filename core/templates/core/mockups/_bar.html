@@ -1,0 +1,10 @@
+{# Banner and links between mockup screens. Remove together with the mockups. #}
+<div class="zn-mockup-bar p-2 mb-3">
+  <p class="mb-1 px-1"><strong>Makieta.</strong> Dane są przykładowe i nic nie jest zapisywane.</p>
+  <nav aria-label="Ekrany makiet" class="d-flex flex-wrap gap-1">
+    <a href="{% url 'core:mockup_index' %}">Lista</a>
+    {% for screen in mockup_screens %}
+      <a href="{% url screen.name %}"{% if request.resolver_match.view_name == screen.name %} aria-current="page"{% endif %}>{{ screen.label }}</a>
+    {% endfor %}
+  </nav>
+</div>

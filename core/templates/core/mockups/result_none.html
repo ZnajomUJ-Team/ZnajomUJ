@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Brak pary – ZnajomUJ{% endblock %}
+
+{% block content %}
+  {% include "core/mockups/_bar.html" %}
+
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-6">
+      <section class="text-center py-3" aria-labelledby="none-heading">
+        <h1 class="h2 fw-bold" id="none-heading">Tym razem nie udało się dobrać pary</h1>
+        <p class="lead">To nie jest ocena Twoich odpowiedzi. W tej edycji po prostu zabrakło osoby, która pasowałaby do Twoich preferencji.</p>
+      </section>
+
+      {# Placeholder wording: final text is an open question for the team (T47). #}
+      <section class="zn-card mb-3" aria-labelledby="next-heading">
+        <h2 class="h5" id="next-heading">Co dalej?</h2>
+        <ul class="mb-0">
+          <li>Powiadomimy Cię o następnej edycji, żebyś mogła lub mógł zapisać się ponownie.</li>
+          <li>Możesz poszerzyć preferencje (płeć lub wiek pary) i spróbować ponownie, o ile zapisy jeszcze trwają.</li>
+        </ul>
+      </section>
+
+      <div class="d-grid gap-2">
+        <a class="btn btn-primary" href="{% url 'core:mockup_signup' %}">Zmień preferencje</a>
+        <a class="btn btn-outline-primary" href="{% url 'core:home' %}">Wróć na stronę główną</a>
+      </div>
+    </div>
+  </div>
+{% endblock %}
