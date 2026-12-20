@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Ankieta po edycji – ZnajomUJ{% endblock %}
+
+{% block content %}
+  {% include "core/mockups/_bar.html" %}
+
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-6">
+      <h1 class="h2 mb-1"><span class="zn-mark">Jak trafne</span> było dopasowanie?</h1>
+      <p class="text-body-secondary">Twoja ocena pomoże nam poprawić dobieranie par. Ankieta jest krótka.</p>
+
+      <form novalidate data-mockup data-mockup-message="To makieta: ankieta nie została wysłana.">
+        <fieldset class="mb-4">
+          <legend class="form-label fs-6">Czy Twoja para pasowała do Ciebie?</legend>
+          <div class="d-flex flex-column flex-sm-row gap-2">
+            {% for value, label in scale %}
+              <div class="flex-fill">
+                <input type="radio" class="btn-check" name="rating" id="rating-{{ value }}" value="{{ value }}" required>
+                <label class="btn btn-outline-primary w-100 h-100" for="rating-{{ value }}">{{ value }} · {{ label }}</label>
+              </div>
+            {% endfor %}
+          </div>
+        </fieldset>
+
+        <fieldset class="mb-4">
+          <legend class="form-label fs-6">Czy rozmawiałaś lub rozmawiałeś z parą?</legend>
+          <div class="d-grid gap-2">
+            <label class="zn-choice"><input class="form-check-input mt-0" type="radio" name="contact" value="met" required> Tak, spotkaliśmy się</label>
+            <label class="zn-choice"><input class="form-check-input mt-0" type="radio" name="contact" value="chat"> Tak, ale tylko na czacie</label>
+            <label class="zn-choice"><input class="form-check-input mt-0" type="radio" name="contact" value="none"> Nie</label>
+          </div>
+        </fieldset>
+
+        <div class="mb-4">
+          <label class="form-label" for="comment">Chcesz coś dodać? <span class="text-body-secondary">(opcjonalnie)</span></label>
+          <textarea class="form-control" id="comment" name="comment" rows="4" maxlength="500" aria-describedby="comment-count"></textarea>
+          <div class="form-text text-end" id="comment-count" data-counter-for="comment"></div>
+        </div>
+
+        <div data-mockup-status role="status" aria-live="polite"></div>
+        <button type="submit" class="btn btn-primary w-100">Wyślij ankietę</button>
+      </form>
+    </div>
+  </div>
+{% endblock %}
+
+{% block extra_js %}<script src="{% static 'js/mockups.js' %}"></script>{% endblock %}

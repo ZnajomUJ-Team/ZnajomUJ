@@ -91,3 +91,176 @@ img {
 .navbar-brand .brand-uj {
   color: var(--zn-accent-light);
 }
+
+/* ---- Screen mockups: shared components ---- */
+
+/* Bar with links between mockup screens. */
+.zn-mockup-bar {
+  background-color: var(--zn-surface);
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.zn-mockup-bar a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.75rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+
+.zn-mockup-bar a[aria-current="page"] {
+  background-color: var(--zn-primary);
+  color: #fff;
+}
+
+/* Choice card: a whole label is the tap target for a radio or checkbox. */
+.zn-choice {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 44px;
+  padding: 0.75rem 1rem;
+  border: 2px solid #7D859B;
+  border-radius: 0.75rem;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.zn-choice:has(input:checked) {
+  border-color: var(--zn-primary);
+  background-color: rgba(var(--zn-primary-rgb), 0.07);
+}
+
+.zn-choice:has(input:focus-visible) {
+  outline: 3px solid var(--zn-accent);
+  outline-offset: 2px;
+}
+
+/* Initials in a pink circle (pair avatar). */
+.zn-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  background-color: var(--zn-accent-light);
+  color: var(--zn-primary);
+  font-family: "Nunito", system-ui, sans-serif;
+  font-weight: 900;
+  font-size: 2rem;
+}
+
+/* Edition timeline: state is also written in words, not only in colour. */
+.zn-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.25rem;
+  border-left: 3px solid #7D859B;
+}
+
+.zn-timeline li {
+  position: relative;
+  padding: 0 0 1.25rem 1rem;
+}
+
+.zn-timeline li::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.25rem - 9px);
+  top: 0.3rem;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: #fff;
+  border: 3px solid #7D859B;
+}
+
+.zn-timeline li.is-current::before {
+  background-color: var(--zn-accent-light);
+  border-color: var(--zn-primary);
+}
+
+.zn-state {
+  color: var(--zn-accent-text);
+  font-weight: 700;
+}
+
+.zn-card {
+  background-color: #fff;
+  border: 1px solid var(--zn-surface);
+  border-radius: 1rem;
+  padding: 1.25rem;
+}
+
+/* ---- Pink accents (used sparingly, navy stays the main colour) ---- */
+
+.bg-zn-accent {
+  background-color: var(--zn-accent-light) !important;
+}
+
+/* Pink button with navy text, for the one main action on a screen. */
+.btn-accent {
+  --bs-btn-color: var(--zn-primary);
+  --bs-btn-bg: var(--zn-accent-light);
+  --bs-btn-border-color: var(--zn-accent-light);
+  --bs-btn-hover-color: var(--zn-primary);
+  --bs-btn-hover-bg: #FF8AAD;
+  --bs-btn-hover-border-color: #FF8AAD;
+  --bs-btn-active-color: var(--zn-primary);
+  --bs-btn-active-bg: #FF8AAD;
+  --bs-btn-active-border-color: #FF8AAD;
+  --bs-btn-focus-shadow-rgb: 255, 112, 153;
+  font-weight: 700;
+}
+
+/* Marker-style underline under a key word in a heading. */
+.zn-mark {
+  background: linear-gradient(transparent 62%, rgba(255, 112, 153, 0.45) 62%);
+  padding: 0 0.15em;
+}
+
+.zn-badge {
+  background-color: var(--zn-accent-light);
+  color: var(--zn-primary);
+}
+
+/* Pink top line on cards and a pink line above the footer. */
+.zn-card {
+  border-top: 4px solid var(--zn-accent-light);
+}
+
+.zn-card li::marker {
+  color: var(--zn-accent-text);
+}
+
+.site-footer {
+  border-top: 3px solid var(--zn-accent-light);
+}
+
+/* Selected answers get a soft pink tint. */
+.zn-choice:has(input:checked) {
+  background-color: rgba(255, 112, 153, 0.12);
+}
+
+/* Selected rating button: pink with navy text and a navy border. */
+.btn-check:checked + .btn-outline-primary {
+  --bs-btn-active-color: var(--zn-primary);
+  color: var(--zn-primary);
+  background-color: var(--zn-accent-light);
+  border-color: var(--zn-primary);
+  font-weight: 700;
+}
+
+/* Open FAQ item. */
+.accordion {
+  --bs-accordion-active-bg: rgba(255, 112, 153, 0.14);
+  --bs-accordion-active-color: var(--zn-primary);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(255, 112, 153, 0.4);
+}
+
+.accordion-button:not(.collapsed) {
+  box-shadow: inset 0 -1px 0 var(--zn-accent-light);
+}

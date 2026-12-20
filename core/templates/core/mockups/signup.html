@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Zapis na edycję – ZnajomUJ{% endblock %}
+
+{% block content %}
+  {% include "core/mockups/_bar.html" %}
+
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-6">
+      <h1 class="h2 mb-1"><span class="zn-mark">Zapis na edycję</span></h1>
+      <p class="text-body-secondary">{{ edition_name }}. Te dane pomogą nam dobrać Ci parę. Wszystkie pola są wymagane.</p>
+
+      <form novalidate data-mockup data-mockup-message="To makieta: zapis nie został wysłany.">
+        <div class="mb-4">
+          <label class="form-label" for="first-name">Imię</label>
+          <input class="form-control" id="first-name" name="first_name" type="text" autocomplete="given-name" aria-describedby="first-name-help" required>
+          <div class="form-text" id="first-name-help">Tylko to imię zobaczy Twoja para.</div>
+        </div>
+
+        <fieldset class="mb-4">
+          <legend class="form-label fs-6">Twoja płeć</legend>
+          <div class="d-grid gap-2">
+            <label class="zn-choice"><input class="form-check-input mt-0" type="radio" name="gender" value="f" required> Kobieta</label>
+            <label class="zn-choice"><input class="form-check-input mt-0" type="radio" name="gender" value="m"> Mężczyzna</label>
+            <label class="zn-choice"><input class="form-check-input mt-0" type="radio" name="gender" value="x"> Inna lub wolę nie podawać</label>
+          </div>
+        </fieldset>
+
+        <div class="mb-4">
+          <label class="form-label" for="age">Wiek</label>
+          <input class="form-control" id="age" name="age" type="number" inputmode="numeric" min="18" max="99" required>
+        </div>
+
+        <fieldset class="mb-4">
+          <legend class="form-label fs-6">Z kim chcesz zostać dobrana lub dobrany?</legend>
+          <div class="form-text mb-2">Możesz wybrać kilka odpowiedzi.</div>
+          <div class="d-grid gap-2">
+            <label class="zn-choice"><input class="form-check-input mt-0" type="checkbox" name="partner_gender" value="f"> Z kobietą</label>
+            <label class="zn-choice"><input class="form-check-input mt-0" type="checkbox" name="partner_gender" value="m"> Z mężczyzną</label>
+            <label class="zn-choice"><input class="form-check-input mt-0" type="checkbox" name="partner_gender" value="any" checked> Obojętnie</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="mb-4">
+          <legend class="form-label fs-6">Preferowany wiek pary</legend>
+          <div class="row g-2">
+            <div class="col-6">
+              <label class="form-label small" for="age-min">Od</label>
+              <input class="form-control" id="age-min" name="age_min" type="number" inputmode="numeric" min="18" max="99" value="18">
+            </div>
+            <div class="col-6">
+              <label class="form-label small" for="age-max">Do</label>
+              <input class="form-control" id="age-max" name="age_max" type="number" inputmode="numeric" min="18" max="99" value="30">
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form-check mb-4">
+          <input class="form-check-input" type="checkbox" id="consent" name="consent" required>
+          <label class="form-check-label" for="consent">Akceptuję regulamin i zasady przetwarzania danych osobowych.</label>
+        </div>
+
+        <div data-mockup-status role="status" aria-live="polite"></div>
+        <button type="submit" class="btn btn-primary w-100">Zapisz się i przejdź do kwestionariusza</button>
+      </form>
+    </div>
+  </div>
+{% endblock %}
+
+{% block extra_js %}<script src="{% static 'js/mockups.js' %}"></script>{% endblock %}

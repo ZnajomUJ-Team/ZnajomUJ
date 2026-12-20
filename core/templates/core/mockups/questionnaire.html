@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Kwestionariusz – ZnajomUJ{% endblock %}
+
+{% block content %}
+  {% include "core/mockups/_bar.html" %}
+
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-6">
+      <p class="mb-1 fw-bold" id="progress-label">Pytanie {{ current }} z {{ total }}</p>
+      <div class="progress mb-4" role="progressbar" aria-labelledby="progress-label" aria-valuenow="{{ current }}" aria-valuemin="0" aria-valuemax="{{ total }}">
+        <div class="progress-bar bg-zn-accent" style="width: 37.5%"></div>
+      </div>
+
+      <form novalidate data-mockup data-mockup-message="To makieta: odpowiedź nie została zapisana.">
+        <div class="mb-2">
+          <label class="form-label h3 fw-bold" for="answer">{{ question }}</label>
+          <div class="form-text mb-2" id="answer-help">{{ hint }}</div>
+          <textarea class="form-control" id="answer" name="answer" rows="6" maxlength="{{ max_length }}" aria-describedby="answer-help answer-count" required></textarea>
+          <div class="form-text text-end" id="answer-count" data-counter-for="answer"></div>
+        </div>
+
+        <div data-mockup-status role="status" aria-live="polite"></div>
+
+        <div class="d-grid gap-2 mt-3">
+          <button type="submit" class="btn btn-primary">Dalej</button>
+          <div class="d-flex gap-2">
+            <a class="btn btn-outline-primary flex-fill" href="{% url 'core:mockup_questionnaire_closed' %}">Wstecz</a>
+            <button type="submit" class="btn btn-outline-primary flex-fill">Zapisz i wróć później</button>
+          </div>
+        </div>
+      </form>
+
+      <p class="small text-body-secondary mt-3">Odpowiedzi możesz zmieniać do końca zapisów. Nie ma złych odpowiedzi.</p>
+    </div>
+  </div>
+{% endblock %}
+
+{% block extra_js %}<script src="{% static 'js/mockups.js' %}"></script>{% endblock %}
