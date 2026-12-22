@@ -44,8 +44,18 @@ docker compose down
 
 ## Tests
 
+With `.env` configured, run all Django and matching tests with pytest.
+
 ```sh
-docker compose exec web python manage.py test
+docker compose run --rm --build test
+```
+
+After the first run, you can skip `--build` unless the Dockerfile or dependencies change.
+
+To run tests for a specific module, pass its directory to pytest.
+
+```sh
+docker compose run --rm test python -m pytest matching/
 ```
 
 ## Accounts
@@ -69,6 +79,15 @@ docker compose up -d --build
 docker compose exec web python manage.py migrate
 ```
 
+## Templates and static files
+
+- Project-wide templates live in `templates/` (`base.html`, `partials/`).
+  App-specific templates live in `<app>/templates/<app>/`.
+- Every page extends `base.html`. Available blocks: `title`, `extra_head`, `content`, `extra_js`.
+- Static files live in `static/` (site styles in `static/css/site.css`). Use `{% static %}` in templates.
+- Bootstrap 5 and HTMX are loaded from a CDN.
+- Brand colours are CSS variables at the top of `static/css/site.css`.
+
 ## Authors
 
 - [Julia Łapiuk](https://github.com/LapiukJulia)
@@ -80,11 +99,3 @@ docker compose exec web python manage.py migrate
 
 TBD.
 
-## Templates and static files
-
-- Project-wide templates live in `templates/` (`base.html`, `partials/`).
-  App-specific templates live in `<app>/templates/<app>/`.
-- Every page extends `base.html`. Available blocks: `title`, `extra_head`, `content`, `extra_js`.
-- Static files live in `static/` (site styles in `static/css/site.css`). Use `{% static %}` in templates.
-- Bootstrap 5 and HTMX are loaded from a CDN.
-- Brand colours are CSS variables at the top of `static/css/site.css`.
