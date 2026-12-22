@@ -68,6 +68,8 @@ docker compose run --rm test python -m pytest matching/
 - `createsuperuser` asks for an e-mail address instead of a username.
 - Registration is available at [http://localhost:8000/konto/rejestracja/](http://localhost:8000/konto/rejestracja/).
   Only addresses in the domain set in `REGISTRATION_EMAIL_DOMAIN` (`student.uj.edu.pl`) are accepted.
+- Login is available at [http://localhost:8000/konto/logowanie/](http://localhost:8000/konto/logowanie/).
+  Logout works only with a POST request (the "Wyloguj się" button in the navbar).
 
 If you ran `migrate` before the custom user model was added, reset your local database once:
 

@@ -1,7 +1,9 @@
-from django.contrib.auth import authenticate, get_user_model
+from django.conf import settings
+from django.contrib.auth import SESSION_KEY, authenticate, get_user_model
 from django.core.exceptions import FieldDoesNotExist
 from django.db import IntegrityError
-from django.test import TestCase, override_settings
+from django.shortcuts import resolve_url
+from django.test import Client, TestCase, override_settings
 from django.urls import reverse
 
 from accounts.forms import RegistrationForm
@@ -238,3 +240,162 @@ class RegistrationViewTests(TestCase):
     def test_navbar_links_to_registration(self):
         response = self.client.get(reverse("core:home"))
         self.assertContains(response, f'href="{self.url}"')
+
+    def test_registration_pages_link_to_login(self):
+        login_url = reverse("accounts:login")
+        for url in [self.url, reverse("accounts:registration_done")]:
+            with self.subTest(url=url):
+                self.assertContains(self.client.get(url), f'href="{login_url}"')
+
+
+class LoginViewTests(TestCase):
+    url = reverse("accounts:login")
+
+    def setUp(self):
+        self.user = User.objects.create_user(
+            email="jan@student.uj.edu.pl", password=PASSWORD, is_active=True
+        )
+
+    def login(self, email="jan@student.uj.edu.pl", password=PASSWORD, **extra):
+        return self.client.post(self.url, {"username": email, "password": password, **extra})
+
+    def assertLoggedIn(self, user):
+        self.assertEqual(self.client.session.get(SESSION_KEY), str(user.pk))
+
+    def assertNotLoggedIn(self):
+        self.assertNotIn(SESSION_KEY, self.client.session)
+
+    def test_page_is_available_at_polish_url(self):
+        self.assertEqual(self.url, "/konto/logowanie/")
+
+    def test_login_url_setting_points_to_login_page(self):
+        self.assertEqual(resolve_url(settings.LOGIN_URL), self.url)
+
+    def test_get_shows_form(self):
+        response = self.client.get(self.url)
+        self.assertEqual(response.status_code, 200)
+        self.assertTemplateUsed(response, "accounts/login.html")
+        self.assertTemplateUsed(response, "base.html")
+        self.assertContains(response, 'type="email"')
+        self.assertContains(response, 'name="username"')
+        self.assertContains(response, 'name="password"')
+        self.assertContains(response, "csrfmiddlewaretoken")
+        self.assertContains(response, f'href="{reverse("accounts:register")}"')
+
+    def test_valid_login_redirects_to_home(self):
+        response = self.login()
+        self.assertRedirects(response, reverse("core:home"))
+        self.assertLoggedIn(self.user)
+
+    def test_login_is_case_insensitive(self):
+        response = self.login(email="  JAN@Student.UJ.edu.pl ")
+        self.assertRedirects(response, reverse("core:home"))
+        self.assertLoggedIn(self.user)
+
+    def test_wrong_password_shows_error(self):
+        response = self.login(password="zle-haslo")
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, "Nieprawidłowy adres e-mail lub hasło.")
+        self.assertNotLoggedIn()
+
+    def test_unknown_email_shows_the_same_error(self):
+        response = self.login(email="nikt@student.uj.edu.pl")
+        self.assertContains(response, "Nieprawidłowy adres e-mail lub hasło.")
+        self.assertNotLoggedIn()
+
+    def test_inactive_user_cannot_log_in(self):
+        self.user.is_active = False
+        self.user.save()
+        response = self.login()
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, "Nieprawidłowy adres e-mail lub hasło.")
+        self.assertNotLoggedIn()
+
+    def test_password_is_not_sent_back_after_error(self):
+        response = self.login(password="zle-haslo")
+        self.assertNotContains(response, "zle-haslo")
+
+    def test_redirects_to_next_after_login(self):
+        next_url = reverse("accounts:registration_done")
+        response = self.login(next=next_url)
+        self.assertRedirects(response, next_url)
+
+    def test_next_is_kept_in_form(self):
+        next_url = reverse("accounts:registration_done")
+        response = self.client.get(self.url, {"next": next_url})
+        self.assertContains(response, f'name="next" value="{next_url}"')
+
+    def test_external_next_is_ignored(self):
+        response = self.login(next="https://example.com/")
+        self.assertRedirects(response, reverse("core:home"))
+
+    def test_logged_in_user_is_redirected_to_home(self):
+        self.client.force_login(self.user)
+        response = self.client.get(self.url)
+        self.assertRedirects(response, reverse("core:home"))
+
+    def test_logged_in_user_with_next_to_login_page_is_redirected_to_home(self):
+        self.client.force_login(self.user)
+        response = self.client.get(self.url, {"next": self.url})
+        self.assertRedirects(response, reverse("core:home"))
+
+
+class LogoutViewTests(TestCase):
+    url = reverse("accounts:logout")
+
+    def setUp(self):
+        self.user = User.objects.create_user(
+            email="jan@student.uj.edu.pl", password=PASSWORD, is_active=True
+        )
+        self.client.force_login(self.user)
+
+    def test_page_is_available_at_polish_url(self):
+        self.assertEqual(self.url, "/konto/wyloguj/")
+
+    def test_get_is_not_allowed(self):
+        response = self.client.get(self.url)
+        self.assertEqual(response.status_code, 405)
+        self.assertIn(SESSION_KEY, self.client.session)
+
+    def test_post_logs_out_and_redirects_to_home(self):
+        response = self.client.post(self.url)
+        self.assertRedirects(response, reverse("core:home"))
+        self.assertNotIn(SESSION_KEY, self.client.session)
+
+    def test_message_is_shown_after_logout(self):
+        response = self.client.post(self.url, follow=True)
+        self.assertContains(response, "Wylogowano.")
+
+    def test_next_is_ignored(self):
+        for next_url in [self.url, reverse("accounts:register"), "https://example.com/"]:
+            with self.subTest(next=next_url):
+                self.client.force_login(self.user)
+                response = self.client.post(self.url, {"next": next_url})
+                self.assertRedirects(response, reverse("core:home"))
+
+    def test_post_without_csrf_token_is_rejected(self):
+        client = Client(enforce_csrf_checks=True)
+        client.force_login(self.user)
+        response = client.post(self.url)
+        self.assertEqual(response.status_code, 403)
+        self.assertIn(SESSION_KEY, client.session)
+
+
+class NavbarTests(TestCase):
+    def test_guest_sees_login_and_registration_links(self):
+        response = self.client.get(reverse("core:home"))
+        self.assertContains(response, f'href="{reverse("accounts:login")}"')
+        self.assertContains(response, f'href="{reverse("accounts:register")}"')
+        self.assertNotContains(response, reverse("accounts:logout"))
+
+    def test_logged_in_user_sees_email_and_logout_button(self):
+        user = User.objects.create_user(
+            email="jan@student.uj.edu.pl", password=PASSWORD, is_active=True
+        )
+        self.client.force_login(user)
+        response = self.client.get(reverse("core:home"))
+        self.assertContains(response, "jan@student.uj.edu.pl")
+        self.assertContains(response, f'action="{reverse("accounts:logout")}"')
+        self.assertContains(response, "Wyloguj się")
+        self.assertNotContains(response, f'href="{reverse("accounts:login")}"')
+        self.assertNotContains(response, f'href="{reverse("accounts:register")}"')

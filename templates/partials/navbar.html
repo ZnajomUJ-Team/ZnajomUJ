@@ -9,9 +9,19 @@
         <li class="nav-item"><a class="nav-link" href="{% url 'core:home' %}">Strona główna</a></li>
       </ul>
       <ul class="navbar-nav">
-        {# TODO(T15): replace "#" with the real login URL #}
-        <li class="nav-item"><a class="nav-link" href="#">Zaloguj się</a></li>
-        <li class="nav-item"><a class="nav-link" href="{% url 'accounts:register' %}">Zarejestruj się</a></li>
+        {% if user.is_authenticated %}
+          <li class="nav-item"><span class="navbar-text text-break me-md-3">{{ user.email }}</span></li>
+          <li class="nav-item">
+            {# Wylogowanie tylko przez POST z tokenem CSRF (Django 5). #}
+            <form method="post" action="{% url 'accounts:logout' %}">
+              {% csrf_token %}
+              <button type="submit" class="nav-link">Wyloguj się</button>
+            </form>
+          </li>
+        {% else %}
+          <li class="nav-item"><a class="nav-link" href="{% url 'accounts:login' %}">Zaloguj się</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'accounts:register' %}">Zarejestruj się</a></li>
+        {% endif %}
       </ul>
     </div>
   </div>
