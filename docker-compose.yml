@@ -11,7 +11,9 @@ services:
       retries: 10
 
   web:
-    build: .
+    build:
+      context: .
+      target: web
     env_file: .env
     volumes:
       - .:/app
@@ -20,6 +22,19 @@ services:
     depends_on:
       db:
         condition: service_healthy
+
+  test:
+    build:
+      context: .
+      target: test
+    env_file: .env
+    volumes:
+      - .:/app
+    depends_on:
+      db:
+        condition: service_healthy
+    profiles:
+      - test
 
 volumes:
   db_data:
