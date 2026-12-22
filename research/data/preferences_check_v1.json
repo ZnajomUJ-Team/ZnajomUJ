@@ -1,0 +1,246 @@
+{
+  "dataset_id": "preferences_check_v1",
+  "description": "Syntetyczny test po wyborze instrukcji. Każde pytanie ma jedną wspólną odpowiedź odniesienia i dwa porównania. Mierzymy podobieństwo deklaracji, w tym roli.",
+  "questions": [
+    {
+      "id": "outing_order",
+      "text": "Jak chcesz zacząć wspólne popołudnie po zajęciach?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Zacznijmy od obiadu w barze mlecznym, a na rolki chodźmy dopiero potem. Po zajęciach zwykle mam ochotę na jedno i drugie."
+        },
+        {
+          "id": "a2",
+          "text": "Zacznijmy od rolek, a na obiad do baru mlecznego chodźmy dopiero potem. Po zajęciach zwykle mam ochotę na jedno i drugie."
+        },
+        {
+          "id": "a3",
+          "text": "Po wykładach najpierw muszę coś zjeść. Kiedy już razem wciągniemy po talerzu zupy, zakładamy rolki i ruszamy nad rzekę."
+        },
+        {
+          "id": "a4",
+          "text": "Tuż po wykładach zakładamy rolki i ruszamy nad rzekę. Dopiero po takiej przejażdżce mam apetyt na porządny posiłek."
+        },
+        {
+          "id": "a5",
+          "text": "Po zajęciach najpierw obiad w barze mlecznym, dopiero potem rolki. Tak bym ułożyła nasze wspólne popołudnie."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a3",
+          "lower": "a2",
+          "case": "Kolejność – podobne słowa przy przeciwnym znaczeniu"
+        },
+        {
+          "anchor": "a1",
+          "higher": "a5",
+          "lower": "a4",
+          "case": "Kolejność – podobne słowa przy zgodnym znaczeniu"
+        }
+      ]
+    },
+    {
+      "id": "friendship_advice",
+      "text": "Czego oczekujesz od przyjaciela, gdy opowiadasz o kłopocie?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Kiedy opowiadam o kłopocie, chcę usłyszeć radę, nawet jeśli o nią nie poproszę. Tak rozumiem wsparcie ze strony przyjaciela."
+        },
+        {
+          "id": "a2",
+          "text": "Kiedy opowiadam o kłopocie, nie chcę usłyszeć rady, jeśli o nią nie poproszę. Tak rozumiem wsparcie ze strony przyjaciela."
+        },
+        {
+          "id": "a3",
+          "text": "Bardzo mi pomaga, gdy ktoś z własnej inicjatywy podsuwa mi rozwiązanie. Nie musi czekać, aż zapytam, co robić."
+        },
+        {
+          "id": "a4",
+          "text": "Wystarczy mnie wysłuchać. Z podpowiedziami najlepiej się wstrzymać do chwili, gdy sam zapytam, jak z tego wybrnąć."
+        },
+        {
+          "id": "a5",
+          "text": "Chcę usłyszeć radę przyjaciela, gdy mówię o swoim kłopocie. Nawet jeśli nie poproszę o nią wprost, takie wsparcie mi służy."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a3",
+          "lower": "a2",
+          "case": "Zakres negacji – podobne słowa przy przeciwnym znaczeniu"
+        },
+        {
+          "anchor": "a1",
+          "higher": "a5",
+          "lower": "a4",
+          "case": "Zakres negacji – podobne słowa przy zgodnym znaczeniu"
+        }
+      ]
+    },
+    {
+      "id": "theatre",
+      "text": "Co Cię najbardziej interesuje w teatrze studenckim?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "W teatrze studenckim najbardziej lubię grać w przedstawieniach. Oglądanie ich z widowni daje mi dużo mniej frajdy."
+        },
+        {
+          "id": "a2",
+          "text": "W teatrze studenckim najbardziej lubię oglądać przedstawienia z widowni. Granie w nich daje mi dużo mniej frajdy."
+        },
+        {
+          "id": "a3",
+          "text": "Najlepiej czuję się na scenie. Wkuwam kwestie, wchodzę w postać i kiedy podnosi się kurtyna, mogę wreszcie pokazać, co umiem."
+        },
+        {
+          "id": "a4",
+          "text": "Kupuję bilet, siadam w pierwszym rzędzie i chłonę każdy gest aktorów. Samemu występować zupełnie mi się nie chce."
+        },
+        {
+          "id": "a5",
+          "text": "Najwięcej frajdy daje mi granie w przedstawieniach teatru studenckiego. Samo oglądanie z widowni cieszy mnie mniej."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a3",
+          "lower": "a2",
+          "case": "Udział lub obserwacja – podobne słowa przy przeciwnym znaczeniu"
+        },
+        {
+          "anchor": "a1",
+          "higher": "a5",
+          "lower": "a4",
+          "case": "Udział lub obserwacja – podobne słowa przy zgodnym znaczeniu"
+        }
+      ]
+    },
+    {
+      "id": "repair_club",
+      "text": "Po co przychodzisz do rowerowej grupy samopomocy?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Szukam kogoś, kto nauczy mnie wymieniać dętkę."
+        },
+        {
+          "id": "a2",
+          "text": "Szukam kogoś, kogo nauczę wymieniać dętkę."
+        },
+        {
+          "id": "a3",
+          "text": "Złapałem gumę i przyda mi się instruktaż od kogoś bardziej doświadczonego."
+        },
+        {
+          "id": "a4",
+          "text": "Mogę pokazać początkującym, jak sobie poradzić z kapciem."
+        },
+        {
+          "id": "a5",
+          "text": "Chcę, żeby ktoś nauczył mnie wymieniać dętkę."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a3",
+          "lower": "a2",
+          "case": "Rola – podobne słowa przy przeciwnym znaczeniu"
+        },
+        {
+          "anchor": "a1",
+          "higher": "a5",
+          "lower": "a4",
+          "case": "Rola – podobne słowa przy zgodnym znaczeniu"
+        }
+      ]
+    },
+    {
+      "id": "karaoke",
+      "text": "Jak reagujesz na zaproszenie na karaoke?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "jak piszą „karaoke dziś?” to nagle mam pilne pranie xd"
+        },
+        {
+          "id": "a2",
+          "text": "jak piszą „karaoke dziś?” to nawet pilne pranie poczeka xd"
+        },
+        {
+          "id": "a3",
+          "text": "śpiewanie do mikrofonu w knajpie odpada, wykręcam się jak mogę"
+        },
+        {
+          "id": "a4",
+          "text": "wystarczy hasło i już lecę drzeć się do mikrofonu"
+        },
+        {
+          "id": "a5",
+          "text": "„karaoke dziś?” a ja jak zwykle się wykręcam pilnym praniem xd"
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a3",
+          "lower": "a2",
+          "case": "Pośrednia odmowa – podobne słowa przy przeciwnym znaczeniu"
+        },
+        {
+          "anchor": "a1",
+          "higher": "a5",
+          "lower": "a4",
+          "case": "Pośrednia odmowa – podobne słowa przy zgodnym znaczeniu"
+        }
+      ]
+    },
+    {
+      "id": "quiet_study",
+      "text": "W jakich warunkach najchętniej uczysz się z drugą osobą?",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Wolę, żebyśmy podczas nauki rozmawiali."
+        },
+        {
+          "id": "a2",
+          "text": "Wolę, żebyśmy podczas nauki nie rozmawiali."
+        },
+        {
+          "id": "a3",
+          "text": "Nie lubię siedzieć w ciszy nad książkami. Przegadajmy materiał."
+        },
+        {
+          "id": "a4",
+          "text": "Najlepiej mi się pracuje w milczeniu, każdy nad swoim podręcznikiem."
+        },
+        {
+          "id": "a5",
+          "text": "Wolę rozmawiać z drugą osobą podczas nauki."
+        }
+      ],
+      "expected_rankings": [
+        {
+          "anchor": "a1",
+          "higher": "a3",
+          "lower": "a2",
+          "case": "Negacja zachowująca preferencję – podobne słowa przy przeciwnym znaczeniu"
+        },
+        {
+          "anchor": "a1",
+          "higher": "a5",
+          "lower": "a4",
+          "case": "Negacja zachowująca preferencję – podobne słowa przy zgodnym znaczeniu"
+        }
+      ]
+    }
+  ]
+}

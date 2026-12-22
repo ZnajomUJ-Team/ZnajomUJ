@@ -74,6 +74,19 @@ def write_analysis_workbook(
             ]
             ranking_columns = [column for column in df.columns if column not in score_columns]
             df.to_excel(writer, sheet_name="expected_rankings", columns=ranking_columns + score_columns, index=False)
+
+            sheet = writer.sheets["expected_rankings"]
+            positive_fill = PatternFill(fill_type="solid", fgColor="FFC6EFCE")
+            negative_fill = PatternFill(fill_type="solid", fgColor="FFFFC7CE")
+            for header in sheet[1]:
+                if not header.value.startswith("difference - "):
+                    continue
+
+                for cell in sheet[header.column_letter][1:]:
+                    if cell.value in (None, "", 0):
+                        continue
+
+                    cell.fill = positive_fill if cell.value > 0 else negative_fill
         
         # k_nearest
         neighbors_by_answer = {}
