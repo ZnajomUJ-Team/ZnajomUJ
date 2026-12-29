@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Link nie działa – ZnajomUJ{% endblock %}
+
+{% block content %}
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-6">
+      <h1 class="h2 mb-3">Ten link nie działa</h1>
+      <p>Link aktywacyjny jest nieprawidłowy, wygasł albo został już użyty.</p>
+      <p>Jeśli Twoje konto jest już aktywne, możesz się <a href="{% url 'accounts:login' %}">zalogować</a>.</p>
+      <a class="btn btn-primary w-100" href="{% url 'accounts:activation_resend' %}">Wyślij nowy link</a>
+    </div>
+  </div>
+{% endblock %}

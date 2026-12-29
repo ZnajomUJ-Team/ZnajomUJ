@@ -1,0 +1,12 @@
+{% autoescape off %}Cześć!
+
+Ktoś założył konto w ZnajomUJ na ten adres e-mail. Jeśli to Ty, otwórz link i potwierdź adres:
+
+{{ activation_url }}
+
+Link działa jeden raz i jest ważny do {{ expires_at|date:"j E Y, H:i" }}.
+
+Jeśli to nie Ty, zignoruj tę wiadomość. Konto pozostanie nieaktywne.
+
+Zespół ZnajomUJ
+{% endautoescape %}
