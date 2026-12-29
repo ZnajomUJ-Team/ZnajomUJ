@@ -36,7 +36,7 @@ class UserAdmin(BaseUserAdmin):
                 ),
             },
         ),
-        ("Ważne daty", {"fields": ("last_login", "date_joined")}),
+        ("Ważne daty", {"fields": ("last_login", "date_joined", "email_confirmed_at")}),
     )
     add_fieldsets = (
         (
@@ -47,7 +47,7 @@ class UserAdmin(BaseUserAdmin):
             },
         ),
     )
-    readonly_fields = ("last_login", "date_joined")
+    readonly_fields = ("last_login", "date_joined", "email_confirmed_at")
     list_display = ("email", "is_active", "is_staff", "date_joined")
     list_filter = ("is_active", "is_staff", "is_superuser", "groups")
     search_fields = ("email",)

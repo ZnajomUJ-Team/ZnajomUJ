@@ -94,6 +94,9 @@ LOGIN_URL = "accounts:login"
 LOGIN_REDIRECT_URL = "core:home"
 LOGOUT_REDIRECT_URL = "core:home"
 
+# Ważność linków wysyłanych e-mailem: aktywacja konta (T14) i reset hasła (T16), w sekundach.
+PASSWORD_RESET_TIMEOUT = 3 * 24 * 60 * 60
+
 # Hasła haszujemy algorytmem Argon2 (NF-01).
 PASSWORD_HASHERS = [
     "django.contrib.auth.hashers.Argon2PasswordHasher",
@@ -159,6 +162,8 @@ EMAIL_PORT = env.int("EMAIL_PORT", default=587)
 EMAIL_HOST_USER = env("EMAIL_HOST_USER", default="")
 EMAIL_HOST_PASSWORD = env("EMAIL_HOST_PASSWORD", default="")
 EMAIL_USE_TLS = env.bool("EMAIL_USE_TLS", default=True)
+# Niedostępny serwer pocztowy nie może blokować strony (NF-20).
+EMAIL_TIMEOUT = env.int("EMAIL_TIMEOUT", default=10)
 DEFAULT_FROM_EMAIL = env(
     "DEFAULT_FROM_EMAIL",
     default="ZnajomUJ <noreply@znajomuj.local>",

@@ -14,7 +14,7 @@
         <button type="submit" class="btn btn-primary w-100">Zaloguj się</button>
       </form>
 
-      <p class="mt-3">Nowe konto trzeba najpierw aktywować linkiem wysłanym na adres e-mail.</p>
+      <p class="mt-3">Nowe konto trzeba najpierw aktywować linkiem wysłanym na adres e-mail. <a href="{% url 'accounts:activation_resend' %}">Wyślij link ponownie</a></p>
       <p class="mb-0">Nie masz konta? <a href="{% url 'accounts:register' %}">Zarejestruj się</a></p>
     </div>
   </div>

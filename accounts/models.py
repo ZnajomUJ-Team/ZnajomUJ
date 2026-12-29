@@ -64,6 +64,14 @@ class User(AbstractBaseUser, PermissionsMixin):
         default=False,
         help_text="Konto staje się aktywne po potwierdzeniu adresu e-mail (T14).",
     )
+    # Osobno od is_active: konto zablokowane przez administratora też jest nieaktywne,
+    # ale ma tę datę, więc link aktywacyjny go nie odblokuje (US-29).
+    email_confirmed_at = models.DateTimeField(
+        "potwierdzenie adresu e-mail",
+        null=True,
+        blank=True,
+        help_text="Data kliknięcia linku aktywacyjnego albo aktywacji przez administratora.",
+    )
     date_joined = models.DateTimeField("data rejestracji", default=timezone.now)
 
     objects = UserManager()
@@ -82,4 +90,18 @@ class User(AbstractBaseUser, PermissionsMixin):
 
     def save(self, *args, **kwargs):
         self.email = normalize_email(self.email)
+        # Konto, które choć raz było aktywne, nie czeka już na potwierdzenie adresu.
+        if self.is_active and self.email_confirmed_at is None:
+            self.email_confirmed_at = timezone.now()
+            if kwargs.get("update_fields") is not None:
+                kwargs["update_fields"] = {*kwargs["update_fields"], "email_confirmed_at"}
         super().save(*args, **kwargs)
+
+    @property
+    def is_waiting_for_activation(self):
+        return not self.is_active and self.email_confirmed_at is None
+
+    def activate(self):
+        """Activate the account after the user has confirmed the e-mail address."""
+        self.is_active = True
+        self.save(update_fields=["is_active"])

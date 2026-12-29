@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}Aktywacja konta – ZnajomUJ{% endblock %}
+
+{% block content %}
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-6">
+      <h1 class="h2 mb-3">Aktywuj konto</h1>
+      <p>Potwierdzasz adres <strong class="text-break">{{ account.email }}</strong>. Po aktywacji możesz się zalogować.</p>
+
+      {# Aktywacja przez POST: skanery poczty otwierają linki, ale nie wysyłają formularzy. #}
+      <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-primary w-100">Aktywuj konto</button>
+      </form>
+
+      <p class="mt-3 mb-0">Jeśli to nie Ty zakładasz konto, zamknij tę stronę.</p>
+    </div>
+  </div>
+{% endblock %}

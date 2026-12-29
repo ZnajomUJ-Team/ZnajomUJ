@@ -50,6 +50,16 @@ class RegistrationForm(BaseUserCreationForm):
         return user
 
 
+class ActivationResendForm(forms.Form):
+    """Prośba o ponowne wysłanie linku aktywacyjnego (T14)."""
+
+    email = forms.EmailField(
+        label="Adres e-mail",
+        max_length=254,
+        widget=forms.EmailInput(attrs={"autocomplete": "email"}),
+    )
+
+
 class LoginForm(AuthenticationForm):
     """Logowanie adresem e-mail i hasłem (US-03).
 

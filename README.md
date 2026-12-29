@@ -64,7 +64,12 @@ docker compose run --rm test python -m pytest matching/
   `get_user_model()` or `settings.AUTH_USER_MODEL`, never `django.contrib.auth.models.User`.
 - Users log in with their e-mail address (case-insensitive); there is no username.
 - Passwords are hashed with Argon2.
-- New accounts are inactive until the e-mail address is confirmed (T14). Superusers are active.
+- New accounts are inactive until the e-mail address is confirmed. Superusers are active.
+- After registration the user gets an activation link, valid for 3 days (`PASSWORD_RESET_TIMEOUT`). Locally e-mails
+  are not sent but printed to the console: `docker compose logs web`.
+- A new link can be requested at [http://localhost:8000/konto/aktywacja/](http://localhost:8000/konto/aktywacja/).
+- `email_confirmed_at` tells an account waiting for activation (empty) from one blocked by an administrator (set).
+  To block an account, clear `is_active`; an activation link will not unlock it.
 - `createsuperuser` asks for an e-mail address instead of a username.
 - Registration is available at [http://localhost:8000/konto/rejestracja/](http://localhost:8000/konto/rejestracja/).
   Only addresses in the domain set in `REGISTRATION_EMAIL_DOMAIN` (`student.uj.edu.pl`) are accepted.
